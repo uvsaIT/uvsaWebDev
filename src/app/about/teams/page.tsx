@@ -1,24 +1,22 @@
-import Link from "next/link";
 import React from "react";
+import Headline from "./aboutSections/Headline";
+import Directory from "./aboutSections/Directory";
+import ExecutiveBoard from "./aboutSections/ExecutiveBoard";
+import GeneralStaff from "./aboutSections/GeneralStaff";
+import BoardOfDirectors from "./aboutSections/BoardOfDirectors";
 
 type Props = {};
 
-const Teams = (props: Props) => {
-	return (
-		<div className='flex flex-col items-center justify-center m-6 h-screen'>
-			<h1 className='mb-8 text-xl'>**temporary nav for Teams page</h1>
-			<ul>
-				{["webdev-team"].map((name, index) => (
-					<li
-						key={index}
-						className='cursor-pointer mb-4 text-blue-600'
-					>
-						<Link href={`/about/teams/${name}`}>{name}</Link>
-					</li>
-				))}
-			</ul>
-		</div>
-	);
-};
+function TeamsPage(props: Props) {
+  return (
+    <main className="bg-white scroll-smooth">
+      <Headline />
+      <Directory />
+      <ExecutiveBoard />
+      <GeneralStaff />
+      <BoardOfDirectors />
+    </main>
+  );
+}
 
-export default Teams;
+export default TeamsPage;
