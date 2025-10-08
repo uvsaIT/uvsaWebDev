@@ -24,7 +24,7 @@ const ProfileCard: React.FC<ProfileCardProps> = ({ profile }) => {
       </div>
       
       {/* Position */}
-      <div className="w-44 text-center text-black text-3xl font-normal font-['Inter']">
+      <div className="w-44 text-center text-black text-3xl italic font-['Inter']">
         {profile.position}
       </div>
       
