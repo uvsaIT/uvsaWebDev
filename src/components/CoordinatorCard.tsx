@@ -17,14 +17,14 @@ function CoordinatorCard({ name, role, email, photo }: CoordinatorCardProps) {
         hover:scale-105 transition-transform duration-300
       "
     >
-      {/* full image */}
+      {/* image */}
       <img
         src={photo}
         alt={name}
         className="absolute inset-0 h-full w-full object-cover"
       />
 
-      {/* bottom-only gradient (text background) */}
+      {/* gradient */}
       <div className="absolute bottom-0 left-0 w-full h-[45%] bg-gradient-to-t from-[rgba(241,149,22,1)] to-[rgba(241,149,22,0)] pointer-events-none" />
 
       {/* text */}
