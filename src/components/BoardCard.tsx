@@ -17,14 +17,14 @@ function BoardCard({ name, role, email, imgSrc }: BoardCardProps) {
         hover:scale-105 transition-transform duration-300
       "
     >
-      {/* Full image */}
+      {/* Image */}
       <img
         src={imgSrc}
         alt={name}
         className="absolute inset-0 h-full w-full object-cover"
       />
 
-    {/* Red gradient overlay */}
+    {/* Red gradient */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
