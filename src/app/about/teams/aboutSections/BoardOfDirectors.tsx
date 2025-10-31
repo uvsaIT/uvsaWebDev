@@ -71,7 +71,7 @@ function BoardOfDirectors(props: Props) {
           </p>
         </div>
 
-        {/* 4 description */}
+        {/* Descriptions */}
         <div className="absolute left-[39px] top-[430px] inline-flex items-start justify-start gap-10">
           <p className="w-52 text-xl font-normal text-zinc-900 font-['Bona_Nova']">
             From the Executive Board, the President and Secretary. Officers are
