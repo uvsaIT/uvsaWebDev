@@ -110,14 +110,14 @@ function OpenPositions() {
           </a>
         </div>
 
-        {/* Right column: accordion using <details>/<summary> */}
+        {/* Right column */}
         <div className="col-span-12 lg:col-span-7 space-y-6">
           {POSITIONS.map((item) => (
             <details
               key={item.id}
               className="group rounded-md bg-white outline outline-1 outline-offset-[-1px] outline-lime-700 open:shadow-[0_0_0_2px_rgba(124,166,113,0.35)] transition-all"
             >
-              {/* Summary Header */}
+              {/* Summary */}
               <summary
                 className="list-none grid w-full grid-cols-[1fr_auto] items-center gap-4 px-6 py-5 cursor-pointer"
                 aria-controls={`${item.id}-panel`}
@@ -141,7 +141,7 @@ function OpenPositions() {
                 </span>
               </summary>
 
-              {/* Expanded Panel */}
+              {/* Panel */}
               <div id={`${item.id}-panel`} className="px-6 pb-6">
                 {item.body}
               </div>
