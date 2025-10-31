@@ -85,7 +85,7 @@ function Coordinators(_props: Props) {
     },
   ];
 
-  // Split into rows of 5 for manual centering of last row
+
   const rows = [];
   for (let i = 0; i < MEMBERS.length; i += 5) {
     rows.push(MEMBERS.slice(i, i + 5));
@@ -93,7 +93,7 @@ function Coordinators(_props: Props) {
 
   return (
     <section className="relative mx-auto w-[1440px]">
-      {/* Title + blurb */}
+      {/* Title + description */}
       <div className="mx-auto max-w-[1246px] px-4">
         <h2 className="text-center font-['Bona_Nova_SC'] text-3xl font-bold text-lime-700">
           CABINET STAFF - Coordinators
@@ -116,7 +116,7 @@ function Coordinators(_props: Props) {
         </h3>
       </div>
 
-      {/* Rows of cards */}
+
       <div className="mt-8 mb-24 space-y-10">
         {rows.map((row, i) => (
           <div
