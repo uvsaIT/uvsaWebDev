@@ -17,7 +17,7 @@ function TeamCard({ title, imgSrc, alt = "", href }: TeamCardProps) {
         boxShadow: "0px 2.657px 5.314px 0px rgba(0,0,0,0.25)",
       }}
     >
-      {/* Background image (optional) */}
+      {/* Background image */}
       {imgSrc ? (
         <Image
           src={imgSrc}
@@ -30,7 +30,7 @@ function TeamCard({ title, imgSrc, alt = "", href }: TeamCardProps) {
         <div className="absolute inset-0 bg-neutral-300" />
       )}
 
-      {/* Amber gradient overlay */}
+      {/* gradient */}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-amber-500/0 via-amber-500/40 to-amber-500/80" />
 
       {/* Title */}
