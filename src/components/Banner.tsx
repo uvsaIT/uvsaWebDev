@@ -22,7 +22,7 @@ const Banner = ({
 
   return (
     <section className="w-full">
-      <div className="relative mx-auto max-w-[1440px]">
+      <div className="relative">
         {/* Flex container for centering */}
         <div className="relative flex min-h-[380px] md:min-h-[520px] items-center justify-center overflow-hidden">
           {/* Photo */}

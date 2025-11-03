@@ -12,7 +12,7 @@ type Props = {};
 function TeamsPage(props: Props) {
   return (
     <main className="bg-white scroll-smooth">
-      <div className="relative mx-auto w-[1440px]">
+      <div className="relative">
         <Headline />
         <ExecutiveBoard />
         <Coordinators />
