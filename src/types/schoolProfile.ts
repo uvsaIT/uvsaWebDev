@@ -1,6 +1,8 @@
 export interface SchoolProfile {
     name: string,
-    image?: any,
+    image: any,
     alt: string,
     description?: string,
+    href: string,
+    link: string,
 }
