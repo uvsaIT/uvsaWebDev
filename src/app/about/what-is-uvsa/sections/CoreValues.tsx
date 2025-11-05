@@ -55,7 +55,7 @@ function CoreValues() {
             </div>
 
             <h2 className="text-5xl font-bold z-10">OUR CORE VALUES</h2>
-            <div className="pt-58 flex text-center z-10">
+            <div className="pt-58 pb-10 flex text-center z-10">
                 {valueInfo.map((card, index) => (
                     <SchoolCard key={index} profile={card} />
                 ))}

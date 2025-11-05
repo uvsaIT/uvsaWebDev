@@ -11,8 +11,8 @@ function Introduction() {
                 UVSA is comprised entirely of unpaid volunteers including students, alumni, 
                 professionals, educators, and community leaders.
             </p>
-            <img className='absolute -translate-x-96 -translate-y-48' src='/whatisuvsa/cornerupperleft.svg' alt='top left corner design' />
-            <img className='absolute translate-x-96 translate-y-52' src='/whatisuvsa/cornerbottomright.svg' alt='bottom right corner design' />
+            <img className='absolute -translate-x-96 -translate-y-48' src='/images/ui/corner-tl.png' alt='top left corner design' />
+            <img className='absolute translate-x-96 translate-y-52' src='/images/ui/corner-br.png' alt='bottom right corner design' />
         </div>
     )
 }
