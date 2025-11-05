@@ -1,18 +1,14 @@
-import React from "react";
+import Banner from "@/components/Banner";
 
-type Props = {};
-
-function Headline(props: Props) {
+export default function Headline() {
   return (
-    <section className="w-full bg-zinc-300">
-      <div className="mx-auto max-w-[1440px] h-[727px] flex flex-col items-center justify-center px-4 text-center">
-        <h1 className="text-black text-6xl font-bold mb-6">Our Teams</h1>
-        <p className="text-black text-2xl font-normal max-w-[1026px]">
-          description of who makes up UVSA instead of contact description?
-        </p>
-      </div>
-    </section>
+    <Banner
+      title="MEET OUR TEAM"
+      subtitle="The Union of Vietnamese Student Associations of Southern California takes pride in being built
+      upon a foundation of student leaders. From our e-board to coordinators to committee members,
+      everyone is welcome to join in growing our mission! We believe in building a team where leadership
+      is shared, voices are heard, and growth is made. We are dedicated to providing opportunities for
+      growth and development to students and young professionals of all ages."
+    />
   );
 }
-
-export default Headline;
