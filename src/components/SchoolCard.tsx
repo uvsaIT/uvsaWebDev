@@ -8,13 +8,13 @@ interface SchoolProfileCardProps {
 
 const SchoolCard: React.FC<SchoolProfileCardProps> = ({profile}) => {
     return(
-        <div className="mx-7 w-81.25 text-center bg-white text-black shadow-md">
+        <div className="mx-7 w-81.25 text-center bg-white text-black shadow-lg">
             <div className="flex flex-col justify-center items-center py-12.5">
                 <Image
                     src={profile.image}
                     alt={profile.alt}
-                    width='150'
-                    height='150'
+                    width={150}
+                    height={150}
                 />
                 <h2 className='pt-6 text-4xl font-bold'>
                     {profile.name}

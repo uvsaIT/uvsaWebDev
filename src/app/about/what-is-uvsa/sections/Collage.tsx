@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 function Collage() {
     return(
         <div className='pt-40 justify-center items-center flex flex-col text-center text-black'>
@@ -15,12 +17,59 @@ function Collage() {
                 creating spaces where our culture can thrive.
             </p>
 
-            {/* Div box placeholders */}
-            <div className='relative flex py-48 justify-center items-center'>
-                <div className='w-96 h-72 translate-x-100 -translate-y-26 -rotate-6 bg-zinc-500 z-0' />
-                <div className='w-142.5 h-96 absolute -translate-x-10 bg-zinc-300 z-10' />
-                <div className='w-64 h-96 absolute origin-top-left translate-x-102 translate-y-30 rotate-[13deg] bg-zinc-400 z-20' />
-                <div className='w-80 h-96 absolute origin-top-left -translate-x-124.5 -translate-y-1 rotate-[-10deg] bg-zinc-400 z-20' />
+            <div className='relative flex py-50 justify-center items-center'>
+                {/* Top Right */}
+                <div className='w-89 h-71 translate-x-96 -translate-y-36 -rotate-6 overflow-hidden z-0'>
+                    <Image 
+                        className="object-none object-center select-none scale-120 translate-x-9"
+                        src="/whatisuvsa/camp.jpg"
+                        alt=""
+                        fill
+                        sizes="360px"
+                    />
+                </div>
+                
+                {/* Center */}
+                <div className='w-157 h-113 absolute -translate-x-10 z-20'>
+                    <Image 
+                        src='/whatisuvsa/allstaff.jpg' 
+                        alt=''
+                        fill
+                    /> 
+                </div>
+                
+                {/* Bottom Right */}
+                <div className='w-67 h-92 absolute origin-top-left translate-x-107 translate-y-32 rotate-[13deg] overflow-hidden z-10'>
+                    <Image 
+                        className="scale-118 translate-x-6"
+                        src="/whatisuvsa/friendship.jpg"
+                        alt=""
+                        fill
+                        sizes="270px"
+                    />
+                </div>
+                
+                {/* Top Left */}
+                <div className='w-71 h-96 absolute origin-top-left -translate-x-124 -translate-y-20 rotate-[-10deg] overflow-hidden z-10'>
+                    <Image 
+                        className="object-none object-center select-none scale-200"
+                        src='/whatisuvsa/david.jpg' 
+                        alt=''
+                        fill
+                        sizes="284px"
+                    /> 
+                </div>
+            
+                {/* Bottom Left */}
+                <div className="w-89 h-71 absolute origin-top-left rotate-[-2.28deg] -translate-x-120 translate-y-55 bg-zinc-500 overflow-hidden z-15">
+                    <Image 
+                        className="object-none object-center select-none scale-127"
+                        src='/whatisuvsa/banquet.jpg' 
+                        alt=''
+                        fill
+                        sizes="360px"
+                    /> 
+                </div>
             </div>
         </div>
     )

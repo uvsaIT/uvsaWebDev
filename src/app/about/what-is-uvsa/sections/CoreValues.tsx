@@ -1,11 +1,12 @@
 import SchoolCard from "@/components/SchoolCard";
 import { SchoolProfile } from "@/types/schoolProfile";
+import Image from "next/image";
 
 function CoreValues() {
     const valueInfo: SchoolProfile[] = [
         {
             name: "Leadership",
-            image: "/whatisuvsa/lightbulb.svg",
+            image: "/whatisuvsa/leadership.svg",
             alt: "",
             description: "We represent the diverse and dynamic Vietnamese youth population by encouraging civic engagement and leadership development.",
             href: "",
@@ -13,7 +14,7 @@ function CoreValues() {
         },
         {
             name: "Culture",
-            image: "/whatisuvsa/lotus.svg",
+            image: "/whatisuvsa/culture.svg",
             alt: "",
             description: "We promote awareness of the Vietnamese culture, language, and history by organizing social, cultural, and educational programs.",
             href: "",
@@ -21,7 +22,7 @@ function CoreValues() {
         },
         {
             name: "Community",
-            image: "/whatisuvsa/snowflake.svg",
+            image: "/whatisuvsa/community.svg",
             alt: "",
             description: "We bring together leaders to build unity and solidarity among Vietnamese American youth in Southern California.",
             href: "",
@@ -29,23 +30,35 @@ function CoreValues() {
         },
     ];
 
-    const bgImages: String[] = [""];
+    const bgImages: string[] = ["/whatisuvsa/value1.jpg", "/whatisuvsa/value2.jpg", "/whatisuvsa/value3.jpg"];
 
     return(
-        <div className='relative pt-40 justify-center items-center flex flex-col text-center text-black'>
-            <h2 className="text-5xl font-bold">OUR CORE VALUES</h2>
-            <div className="relative">
-                <div className="flex">
-                    
+        <div className="relative w-screen overflow-hidden pt-40 flex flex-col items-center text-center text-black">
+            {/* Background Images */}
+            <div className="absolute w-screen pt-22">
+                <div className="grid grid-cols-3 w-screen h-96">
+                    {bgImages.map((src, index) => (
+                        <div key={index} className="relative h-full overflow-hidden">
+                            {/* Individually scaling each image to match the design is annoying
+                                so for now each image will have the same scale (crop) */}
+                            <Image
+                                src={src}
+                                alt=""
+                                fill
+                                className="scale-x-125 scale-y-[122%]"
+                                sizes="36vw"
+                            />
+                            <div className="absolute inset-0 bg-[#F19516] opacity-45" />
+                        </div>
+                    ))}
                 </div>
+            </div>
 
-                <div className='pt-32 flex text-center'>
-                    {valueInfo.map((card, index) => {
-                        return (
-                            <SchoolCard key={index} profile={card}/>
-                        );
-                    })}
-                </div>
+            <h2 className="text-5xl font-bold z-10">OUR CORE VALUES</h2>
+            <div className="pt-58 flex text-center z-10">
+                {valueInfo.map((card, index) => (
+                    <SchoolCard key={index} profile={card} />
+                ))}
             </div>
         </div>
     )
