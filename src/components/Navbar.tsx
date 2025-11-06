@@ -60,7 +60,7 @@ const navItems: NavItem[] = [
 
 const Navbar = () => {
 	return (
-		<header className='flex items-center justify-between w-full h-20 sticky top-0 z-50'>
+		<header className='flex items-center justify-between w-full h-20 sticky top-0 z-50 bg-background'>
 			{/* Logo */}
 			<Link href='/' className='flex items-center ml-[100px]'>
 				<Image
