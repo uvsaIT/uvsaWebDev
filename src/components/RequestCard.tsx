@@ -1,0 +1,63 @@
+import React from "react";
+
+interface RequestCardProps {
+  title?: string;
+  description?: string;
+  buttonText?: string;
+  link?: string;
+  image?: string;
+}
+
+const RequestCard: React.FC<RequestCardProps> = ({
+  title,
+  description,
+  buttonText,
+  link,
+  image,
+
+}) => {
+  return (
+      <div className="bg-white overflow-hidden rounded-lg shadow-lg p-6 w-full max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center gap-6">
+      
+      {/* Computer Image */}
+      <div className="hidden md:block w-20 h-20 relative">
+        <img
+          src={image}
+          alt="Computer"
+          className="w-full h-full object-contain"
+        />
+      </div>
+
+      {/* Text content */}
+      <div className="flex-1 flex flex-col gap-2">
+        <h2 className="text-lime-700 text-2xl md:text-3xl font-bold font-['Bona_Nova_SC']">
+          {title}
+        </h2>
+        <p className="text-black text-base md:text-xl font-normal font-['Bona_Nova']">
+          {description}
+        </p>
+      </div>
+
+      {/* Button */}
+      <div>
+        {link ? (
+          <a
+            href={link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-50 transition"
+          >
+            {buttonText}
+          </a>
+        ) : (
+          <button className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-50 transition">
+            {buttonText}
+          </button>
+        )}
+      </div>
+    </div>
+  );
+   
+};
+
+export default RequestCard;

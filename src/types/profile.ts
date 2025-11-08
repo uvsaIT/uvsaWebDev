@@ -1,6 +1,8 @@
 export interface Profile {
     name: string;
     position: string;
-    contact?: string;
+    schoolAndMajor: string;
+    dreamJob: string;
+    year: string;
     imageUrl: string;
 }
