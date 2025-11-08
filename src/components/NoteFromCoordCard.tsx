@@ -1,3 +1,8 @@
+/*
+This component can be used for the coordinator section on the web dev, media, and pr team pages. 
+*/
+
+
 import React from "react";
 
 interface NoteFromCoordCardProps {
@@ -19,6 +24,26 @@ const NoteFromCoordCard: React.FC<NoteFromCoordCardProps> = ({
   message,
 
 }) => {
+    // Function to parse message and convert emails to links
+    const parseMessageWithEmail = (text: string) => {
+        const emailRegex = /([a-zA-Z0-9._-]+@[a-zA-Z0-9._-]+\.[a-zA-Z0-9_-]+)/gi;
+        const parts = text.split(emailRegex);
+        
+        return parts.map((part, index) => {
+        if (part.match(emailRegex)) {
+            return (
+            <a
+                key={index}
+                href={`mailto:${part}`}
+                className="text-pink-500"
+            >
+                {part}
+            </a>
+            );
+        }
+        return <span key={index}>{part}</span>;
+        });
+    };
   return (
     <div className="relative p-6 sm:p-8 max-w-6xl mx-auto flex flex-col md:flex-row gap-6 md:gap-8">
         {/* Top-left corner image */}
@@ -32,7 +57,7 @@ const NoteFromCoordCard: React.FC<NoteFromCoordCardProps> = ({
         <img
             src="/images/ui/corner-br.png"
             alt="decorative bottom-right"
-            className="absolute bottom-0 right-0 w-24 h-28"
+            className="absolute -bottom-4 -right-4 w-24 h-28"
         />
 
         {/* Image */}
@@ -45,7 +70,7 @@ const NoteFromCoordCard: React.FC<NoteFromCoordCardProps> = ({
         </div>
 
         {/* Coordinator Info + Message */}
-        <div className="flex-1 flex flex-col gap-4">
+        <div className="flex-1 flex flex-col gap-2">
             <div className="text-center md:text-left">
             <h3 className="text-red-800 text-2xl sm:text-3xl md:text-3xl font-bold font-['Bona_Nova_SC']">
                 {name}
@@ -61,8 +86,8 @@ const NoteFromCoordCard: React.FC<NoteFromCoordCardProps> = ({
             </p>
             </div>
 
-            <p className="text-zinc-900 text-base sm:text-lg font-normal font-['Bona_Nova'] mt-4">
-            {message}
+            <p className="text-zinc-900 text-base sm:text-lg font-normal font-['Bona_Nova']">
+            {parseMessageWithEmail(message)}
             </p>
         </div>
     </div>

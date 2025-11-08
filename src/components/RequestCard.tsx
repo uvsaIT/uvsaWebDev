@@ -1,3 +1,8 @@
+/*
+This component can be used for the request section on the web dev, media, and pr team pages. 
+*/
+
+
 import React from "react";
 
 interface RequestCardProps {
