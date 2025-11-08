@@ -152,8 +152,8 @@ export default function WebDevTeamPage() {
 			 <RequestCard
 				title="IT Request Form"
 				description="Use this if you have any requests for the System Admin."
-				buttonText="Fill Out Form"
-				link="https://docs.google.com/forms/u/0/?tgif=d"
+				buttonText="Fill Out Form →"
+				link="https://docs.google.com/forms/d/e/1FAIpQLSdtXHefgbJ2tsHtn8yIrhFNk2wOUdCc2FH-u2wbWK0ZdsE3PQ/viewform"
 				image="/images/ui/ComputerLogo.png"
 			/>
 			</div>

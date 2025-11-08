@@ -50,12 +50,14 @@ const RequestCard: React.FC<RequestCardProps> = ({
             href={link}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-50 transition"
+            className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-500 
+            transition hover:bg-pink-500 hover:text-white"
           >
             {buttonText}
           </a>
         ) : (
-          <button className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-50 transition">
+          <button className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-500 
+          transition hover:bg-pink-500 hover:text-white">
             {buttonText}
           </button>
         )}
