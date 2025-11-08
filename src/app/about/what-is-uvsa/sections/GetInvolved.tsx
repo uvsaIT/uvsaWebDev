@@ -29,22 +29,49 @@ function GetInvolved() {
                 in making an impact. 
             </h2>
 
-            {/* Screenwide gradient elements */}
+            {/* Screenwide Gradient */}
             <div className="flex pt-8 min-w-screen">
+                {/* Left Side */}
                 <div className="relative w-[50%] h-128 flex flex-col items-center bg-gradient-to-b from-white from-30% to-amber-500/75">
-                    <h3 className="pt-8 text-4xl text-slate-600 font-bold">Student Engagement</h3>
-
+                    <h3 className="pt-7 text-3xl text-slate-600 font-bold">Student Engagement</h3>
+                    
                     {leftBoxText.map((item, index) => {
                         return (
-                            <div key={index} className="pt-8 text-2xl w-[80%]">
-                                <p className="font-bold">{item.bold}</p>
+                            <div key={index} className="pt-4 text-xl w-[80%]">
+                                <p className="font-bold text-red-800">{item.bold}</p>
                                 <p>{item.content}</p>
                             </div>
                         );
                     })}
                 </div>
-                <div className="relative w-[50%] h-128 bg-gradient-to-b from-amber-500/75 to-70% to-white">
-                
+
+                {/* Right Side */}
+                <div className="relative w-[50%] h-128 flex flex-col items-center bg-gradient-to-b from-amber-500/75 to-70% to-white">
+                    <h3 className="pt-7 text-3xl text-slate-600 font-bold">Donations and Sponsors</h3>
+
+                    <p className="text-xl pt-4 w-[80%]">
+                        Our work is made possible through the support of donors and sponsors 
+                        who believe in our mission. Your support enables us to continue hosting 
+                        meaningful events that empower youth, celebrate culture, and strengthen 
+                        community connections! By partnering with UVSA, you help us create
+                        impacts and ensure our events remain accessible and fulfilling for those 
+                        we serve.
+                    </p>
+                    <p className="text-xl pt-4 text-red-800 font-bold">
+                        Join us in sustaining UVSA’s mission and programs!
+                    </p>
+
+                    <button className="w-44 h-12 my-8 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 flex justify-center items-center gap-3.5 text-pink-500 text-xl">
+                        Support Us!
+                    </button>
+
+                    <p className="text-xl w-[80%]">
+                        To learn more about becoming a sponsor, please email us at <a 
+                        className="text-pink-500 text-xl font-normal font-['Bona_Nova'] underline"
+                        href="contact@uvsa.org"
+                        >
+                            contact@uvsa.org</a>
+                    </p>
                 </div>
             </div>
         </div>
