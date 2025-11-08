@@ -1,6 +1,6 @@
 function Introduction() {
     return(
-        <div className='relative py-52 justify-center items-center flex flex-col text-center text-black'>
+        <div className='relative pt-52 justify-center items-center flex flex-col text-center text-black'>
             <h1 className='text-8xl font-bold'>WHAT IS UVSA?</h1>
             <p className='pt-8 text-2xl lg:w-3xl'>
                 We are a 501(c)(3) non-profit, non-partisan, community-based and youth-oriented 

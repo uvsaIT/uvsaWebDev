@@ -2,8 +2,32 @@ import Image from "next/image";
 
 function Collage() {
     return(
-        <div className='pt-40 justify-center items-center flex flex-col text-center text-black'>
-            <h2 className=' text-5xl font-bold'>WE ARE UVSA SOCAL!</h2>
+        <div className='relative justify-center items-center flex flex-col text-center text-black'>
+            {/* Above Image Content */}
+            <Image 
+                src="/whatisuvsa/line-left.svg"
+                alt=""
+                className="absolute inset-0 pt-30 -translate-x-53"
+                width={320}
+                height={384}
+            />
+            <Image 
+                src="/whatisuvsa/line-right.png"
+                alt=""
+                className="absolute inset-0 pt-30 translate-x-53"
+                width={320}
+                height={240}
+            />
+            <Image 
+                src="/whatisuvsa/lanterns.png"
+                alt="lanterns"
+                className="absolute inset-y-0 pt-60"
+                width={208}
+                height={112}
+            />
+            
+            {/* Header and Text */}
+            <h2 className='pt-104 text-5xl font-bold'>WE ARE UVSA SOCAL!</h2>
             <p className='pt-8 text-2xl lg:w-5xl'>
                 Committed to leadership development, cultural awareness, civic engagement, and 
                 community service, UVSA is comprised entirely of unpaid volunteers including 
