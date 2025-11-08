@@ -116,7 +116,7 @@ const webDevProfiles: Profile[] = [
 
 export default function WebDevTeamPage() {
 	return (
-		<div className='bg-orange-50 overflow-hidden scroll-smooth'>
+		<div className='bg-orange-50 overflow-hidden scroll-smooth pb-30'>
 			<Banner
       		title="WEBSITE DEVELOPMENT TEAM"
     		/>
@@ -148,7 +148,7 @@ export default function WebDevTeamPage() {
 			</section>
 
 			{/* Request Form */}
-			<div className="mx-auto px-4 py-20 max-w-[1000px]">
+			<div className="mx-auto px-4 pt-10 pb-20 max-w-[1000px] flex justify-center">
 			 <RequestCard
 				title="IT Request Form"
 				description="Use this if you have any requests for the System Admin."
@@ -159,7 +159,7 @@ export default function WebDevTeamPage() {
 			</div>
 
 			{/* Note from Coordinator */}
-			<div className="mx-auto px-4 py-20 max-w-[1000px]">
+			<div className="mx-auto px-4 py-24 max-w-[1000px]">
 			{/* Title */}
 			<h2 className="text-center text-lime-700 text-4xl font-bold font-['Bona_Nova_SC'] mb-10">
 				NOTE FROM THE COORDINATOR
@@ -180,7 +180,7 @@ export default function WebDevTeamPage() {
 			/>
 			</div>
 
-			<div className="flex flex-col items-center gap-[25px] pt-20">
+			<div className="flex flex-col items-center gap-[25px] pt-24">
 			<div className="text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">
 				TEAM MEMBERS
 			</div>

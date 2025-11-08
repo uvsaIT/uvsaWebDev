@@ -22,7 +22,7 @@ const RequestCard: React.FC<RequestCardProps> = ({
 
 }) => {
   return (
-      <div className="bg-white overflow-hidden rounded-lg shadow-lg p-6 w-full max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center gap-6">
+      <div className="bg-white overflow-hidden p-6 w-full max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center gap-6">
       
       {/* Computer Image */}
       <div className="hidden md:block w-20 h-20 relative">
