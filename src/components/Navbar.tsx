@@ -18,11 +18,6 @@ const navItems: NavItem[] = [
 	{
 		title: "Support Us",
 		link: "/support",
-		subItems: [
-			{ title: "Make a Donation", link: "/support/donation" },
-			{ title: "Become a Sponsor", link: "/support/become-sponsor" },
-			{ title: "Sponors/Donors Display", link: "/support/sponsors" },
-		],
 	},
 	{
 		title: "About",
@@ -34,12 +29,16 @@ const navItems: NavItem[] = [
 				link: "/about/mission-bylaws",
 			},
 			{
-				title: "Constituent Schools",
+				title: "Member Schools",
 				link: "/about/constituent-schools-and-iccs",
 			},
-			{ title: "BOD Directory", link: "/about/teams" },
-			{ title: "E-Board Directory", link: "/about/e-board" },
-			{ title: "General Staff Directory", link: "/about/general-staff" },
+			{ title: "Main Staff", link: "/about/teams" },
+			{
+				title: "Website Development Team",
+				link: "/about/teams/webdev-team",
+			},
+			{ title: "Media Team", link: "/about/teams/media-team" },
+			{ title: "PR Team", link: "/about/teams/pr-team" },
 		],
 	},
 	{
@@ -49,12 +48,6 @@ const navItems: NavItem[] = [
 	{
 		title: "Resources",
 		link: "/resources",
-		subItems: [
-			{ title: "Alumni Network", link: "/events/alumni-network" },
-			{ title: "Newsletter", link: "/events/newsletter" },
-			{ title: "Forms", link: "/events/forms" },
-			{ title: "Contact Us", link: "/events/contact" },
-		],
 	},
 ];
 
