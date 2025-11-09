@@ -41,7 +41,7 @@ function ImageCarouselWithDots({
   return (
     <div className='flex flex-col justify-center items-center'>
       {/* Image Container */}
-      <div className='w-120 h-110 overflow-hidden relative'>
+      <div className='w-full max-w-[500px] h-[440px] sm:w-125 sm:h-110 overflow-hidden relative'>
         {images.map((image, index) => (
           <img 
             key={index}

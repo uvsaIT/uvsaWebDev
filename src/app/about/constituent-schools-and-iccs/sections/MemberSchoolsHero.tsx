@@ -17,13 +17,13 @@ function MemberSchoolsHero(props: Props) {
 
   return (
     <>
-        <div className="w-full h-screen bg-[#F19516E5] flex flex-row">
+        <div className="w-full min-h-[60vh] md:min-h-[75vh] lg:min-h-[85vh] bg-[#F19516E5] flex flex-row">
             <div className='flex justify-center flex-col'>
                 <div className='ms-24 mb-4 text-8xl font-bold text-red-800'>
                     <h1>MEMBER</h1>
                     <h1>SCHOOLS</h1>
                 </div>
-                <p className='ms-24 me-12 text-2xl'>Representing the Vietnamese collegiate community from various colleges across Southern California, Vietnamese Student Associations continue to strive towards their specific missions. UVSA provides a space for these organizations to collaborate through the Inter-Collegiate Council. Each member organization assigns 1-2 representatives to assist in the coordination of inter-collegiate events. Membership into the Inter-Collegiate Council is voted upon and approved with simple majority of existing council representatives in office.</p>
+                <p className='ms-24 me-24 text-2xl'>Representing the Vietnamese collegiate community from various colleges across Southern California, Vietnamese Student Associations continue to strive towards their specific missions. UVSA provides a space for these organizations to collaborate through the Inter-Collegiate Council. Each member organization assigns 1-2 representatives to assist in the coordination of inter-collegiate events. Membership into the Inter-Collegiate Council is voted upon and approved with simple majority of existing council representatives in office.</p>
             </div>
             {/* Carousel */}
             <div className='flex me-24'>
