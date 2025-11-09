@@ -8,7 +8,7 @@ const Banner = (props: Props) => {
 			<h1 className='font-bold text-[96px] text-[#9C0400]'>
 				MISSION STATEMENT
 			</h1>
-			<p className='max-w-[1240px] font-[400] text-[24px]'>
+			<p className='max-w-[1240px] font-[400]'>
 				The Union of Vietnamese Student Associations of Southern
 				California’s mission is to bring together Vietnamese American
 				students and young professionals across Southern California to
