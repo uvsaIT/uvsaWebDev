@@ -20,7 +20,7 @@ function GetInvolved() {
     ];
 
     return(
-        <div className='py-48 text-black flex flex-col justify-center items-center text-center'>
+        <div className='pt-48 text-black flex flex-col justify-center items-center text-center'>
             <h1 className='text-5xl font-bold'>HOW TO GET INVOLVED</h1>
             <h2 className='pt-8 text-2xl lg:w-5xl'>
                 There are countless opportunities to get involved with UVSA throughout the year! 
