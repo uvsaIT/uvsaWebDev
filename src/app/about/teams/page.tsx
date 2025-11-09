@@ -1,20 +1,25 @@
 import React from "react";
 import Headline from "./aboutSections/Headline";
-import Directory from "./aboutSections/Directory";
 import ExecutiveBoard from "./aboutSections/ExecutiveBoard";
-import GeneralStaff from "./aboutSections/GeneralStaff";
+import Coordinators from "./aboutSections/Coordinators";
+import CabinetStaffTeams from "./aboutSections/CabinetStaffTeams";
 import BoardOfDirectors from "./aboutSections/BoardOfDirectors";
+import OpenPositions from "./aboutSections/OpenPositions";
+import Footer from "@/components/Footer";
 
 type Props = {};
 
 function TeamsPage(props: Props) {
   return (
-    <main className="bg-white scroll-smooth">
-      <Headline />
-      <Directory />
-      <ExecutiveBoard />
-      <GeneralStaff />
-      <BoardOfDirectors />
+    <main className="bg-orange-50 scroll-smooth pb-30">
+      <div className="relative">
+        <div><Headline /></div>
+        <div className="py-12"><ExecutiveBoard /></div>
+        <div className="py-12"><Coordinators /></div>
+        <div className="py-12"><CabinetStaffTeams /></div>
+        <div className="py-12"><BoardOfDirectors /></div>
+        <div className="py-12"><OpenPositions /></div>
+      </div>
     </main>
   );
 }
