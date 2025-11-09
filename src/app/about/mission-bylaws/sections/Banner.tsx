@@ -4,7 +4,7 @@ type Props = {};
 
 const Banner = (props: Props) => {
 	return (
-		<section className='h-[428px] flex flex-col items-center justify-center text-center bg-[#F19516E5]'>
+		<section className='h-[428px] flex flex-col items-center justify-center text-center bg-[#F19516E5] py-[12rem]'>
 			<h1 className='font-bold text-[96px] text-[#9C0400]'>
 				MISSION STATEMENT
 			</h1>

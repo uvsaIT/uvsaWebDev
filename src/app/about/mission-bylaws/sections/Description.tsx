@@ -12,7 +12,7 @@ const uvsaActivites = [
 
 const Description = () => {
 	return (
-		<section className='w-full flex items-center justify-center mb-[3rem]'>
+		<section className='w-full flex items-center justify-center mb-[4rem]'>
 			<div className='relative w-[75%] max-w-[1260px] py-[6rem] m-[3rem] flex flex-col items-center justify-center'>
 				<Image
 					src='/images/ui/corner-tl.png'

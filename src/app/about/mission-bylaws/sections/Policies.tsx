@@ -60,7 +60,7 @@ const policyItems = [
 
 const Policies = () => {
 	return (
-		<section className='flex items-center justify-center'>
+		<section className='flex items-center justify-center pb-[5rem]'>
 			<div className='flex flex-col items-center justify-center max-w-[1000px]'>
 				<h1 className='font-bold text-[96px] text-[#9C0400] mb-2'>
 					POLICIES
@@ -87,7 +87,7 @@ const Policies = () => {
 				>
 					{policyItems.map((pol, index) => (
 						<AccordionItem value={`item-${index}`} key={index}>
-							<AccordionTrigger className='text-[24px] text-[#364E63]'>
+							<AccordionTrigger className='text-[24px] text-[#364E63] font-bold'>
 								{pol.title}
 							</AccordionTrigger>
 							<AccordionContent className='text-[20px]'>
