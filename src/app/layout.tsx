@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Bona_Nova, Bona_Nova_SC } from "next/font/google";
+import { Geist, Geist_Mono, Inter, Bona_Nova, Bona_Nova_SC } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -16,6 +16,19 @@ const bonaNovaSC = Bona_Nova_SC({
 	weight: ["400", "700"],
 });
 
+const bonaNova = Bona_Nova({
+	variable: "--font-bona-nova",
+	subsets: ["latin"],
+	weight: ["400", "700"],
+});
+
+const bonaNovaSC = Bona_Nova_SC({
+	variable: "--font-bona-nova-sc",
+	subsets: ["latin"],
+	weight: ["400", "700"],
+});
+
+
 export const metadata: Metadata = {
 	title: "UVSA",
 };
@@ -28,7 +41,7 @@ export default function RootLayout({
 	return (
 		<html lang='en'>
 			<body
-				className={`${bonaNova.className} ${bonaNovaSC.variable} antialiased`}
+				className={`${geistSans.variable} ${geistMono.variable} ${bonaNova.variable} ${bonaNovaSC.variable} antialiased`}
 			>
 				<Navbar />
 				{children}
