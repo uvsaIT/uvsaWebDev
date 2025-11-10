@@ -20,9 +20,9 @@ function GetInvolved() {
     ];
 
     return(
-        <div className='pt-48 text-black flex flex-col justify-center items-center text-center'>
-            <h1 className='text-5xl font-bold'>HOW TO GET INVOLVED</h1>
-            <h2 className='pt-8 text-2xl lg:w-5xl'>
+        <div className='mt-50 flex flex-col justify-center items-center text-center'>
+            <h1 className='text-5xl font-bold font-["Bona_Nova_SC"] text-lime-700'>HOW TO GET INVOLVED</h1>
+            <h2 className='mt-8 text-xl lg:w-[883px]'>
                 There are countless opportunities to get involved with UVSA throughout the year! 
                 Whether you’re a student looking to immerse yourself in Vietnamese culture or a 
                 community member looking for ways to support us, we welcome everyone to take part 
@@ -30,14 +30,14 @@ function GetInvolved() {
             </h2>
 
             {/* Screenwide Gradient */}
-            <div className="flex pt-8 min-w-screen">
+            <div className="flex mt-12 min-w-screen">
                 {/* Left Side */}
                 <div className="relative w-[50%] h-128 flex flex-col items-center bg-gradient-to-b from-white from-30% to-amber-500/75">
-                    <h3 className="pt-7 text-3xl text-slate-600 font-bold">Student Engagement</h3>
+                    <h3 className="mt-7 text-3xl text-slate-600 font-bold font-['Bona_Nova_SC']">Student Engagement</h3>
                     
                     {leftBoxText.map((item, index) => {
                         return (
-                            <div key={index} className="pt-4 text-xl w-[80%]">
+                            <div key={index} className="mt-4 text-xl w-[611px]">
                                 <p className="font-bold text-red-800">{item.bold}</p>
                                 <p>{item.content}</p>
                             </div>
@@ -47,9 +47,9 @@ function GetInvolved() {
 
                 {/* Right Side */}
                 <div className="relative w-[50%] h-128 flex flex-col items-center bg-gradient-to-b from-amber-500/75 to-70% to-white">
-                    <h3 className="pt-7 text-3xl text-slate-600 font-bold">Donations and Sponsors</h3>
+                    <h3 className="mt-7 text-3xl text-slate-600 font-bold font-['Bona_Nova_SC']">Donations and Sponsors</h3>
 
-                    <p className="text-xl pt-4 w-[80%]">
+                    <p className="text-xl mt-4 w-[611px]">
                         Our work is made possible through the support of donors and sponsors 
                         who believe in our mission. Your support enables us to continue hosting 
                         meaningful events that empower youth, celebrate culture, and strengthen 
@@ -57,11 +57,12 @@ function GetInvolved() {
                         impacts and ensure our events remain accessible and fulfilling for those 
                         we serve.
                     </p>
-                    <p className="text-xl pt-4 text-red-800 font-bold">
+                    <p className="text-xl mt-4 text-red-800 font-bold">
                         Join us in sustaining UVSA’s mission and programs!
                     </p>
 
-                    <button className="w-44 h-12 my-8 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 flex justify-center items-center gap-3.5 text-pink-500 text-xl">
+                    <button className="w-44 h-12 my-8 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 flex justify-center items-center gap-3.5 text-pink-500 text-xl cursor-pointer
+                                    hover:bg-pink-500 hover:text-background transition-colors duration-300">
                         Support Us!
                     </button>
 

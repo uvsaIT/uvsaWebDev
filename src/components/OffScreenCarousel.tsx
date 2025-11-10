@@ -12,23 +12,23 @@ type Props = {
 
 export default function OffScreenCarousel({ images }: Props) {
   const [index, setIndex] = useState(0);
-  const count = images.length;
+  const count: number = images.length;
   if (count === 0) return <div>No images</div>;
 
   const prev = () => setIndex(i => (i - 1 + count) % count);
   const next = () => setIndex(i => (i + 1) % count);
 
-  const SHIFT_PERCENT = 200;
+  const SHIFT_PERCENT: number = 200;
 
   return (
     <div className="relative w-screen h-[550px] overflow-hidden">
         {images.map((item, i) => {
-            let offset = (i - index + count) % count;
+            let offset: number = (i - index + count) % count;
             if (offset > count / 2) offset -= count;
-            const isActive = offset === 0;
+            const isActive: boolean = offset === 0;
 
-            const width = isActive ? 550 : 550 * 0.7;
-            const height = width;
+            const width:  number = isActive ? 550 : 550 * 0.7;
+            const height: number = width;
 
             return (
             <div

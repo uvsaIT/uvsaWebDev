@@ -7,14 +7,14 @@ function Collage() {
             <Image 
                 src="/whatisuvsa/line-left.svg"
                 alt=""
-                className="absolute inset-0 pt-30 left-0"
+                className="absolute inset-y-0 pt-30 left-0"
                 width={320}
                 height={384}
             />
             <Image 
-                src="/whatisuvsa/line-right.png"
+                src="/whatisuvsa/clouds.svg"
                 alt=""
-                className="absolute inset-0 pt-30 translate-x-53"
+                className="absolute inset-y-0 pt-52 right-0"
                 width={320}
                 height={240}
             />
@@ -27,13 +27,13 @@ function Collage() {
             />
             
             {/* Header and Text */}
-            <h2 className='pt-104 text-5xl font-bold'>WE ARE UVSA SOCAL!</h2>
-            <p className='pt-8 text-2xl lg:w-5xl'>
+            <h2 className='mt-104 text-5xl font-bold text-lime-700 font-["Bona_Nova_SC"]'>WE ARE UVSA SOCAL!</h2>
+            <p className='mt-8 text-xl lg:w-[883px]'>
                 Committed to leadership development, cultural awareness, civic engagement, and 
                 community service, UVSA is comprised entirely of unpaid volunteers including 
                 students, alumni, professionals, educators, and community leaders.
             </p>
-            <p className='pt-8 text-2xl lg:w-5xl'>
+            <p className='mt-8 text-xl lg:w-[883px]'>
                 Through collaborative programming, mentorship, and cultural initiatives, we proudly 
                 serve 13 Vietnamese Student Associations across Southern California, empowering campus 
                 leaders and strengthening inter-school connections. Beyond the students, we extend our 
@@ -41,9 +41,9 @@ function Collage() {
                 creating spaces where our culture can thrive.
             </p>
 
-            <div className='relative flex py-50 justify-center items-center'>
+            <div className='relative flex my-50 justify-center items-center'>
                 {/* Top Right */}
-                <div className='w-89 h-71 translate-x-96 -translate-y-36 -rotate-6 overflow-hidden z-0'>
+                <div className='w-89 h-71 translate-x-106 -translate-y-36 -rotate-6 overflow-hidden z-0'>
                     <Image 
                         className="object-none object-center select-none scale-120 translate-x-9"
                         src="/whatisuvsa/camp.jpg"
@@ -54,7 +54,7 @@ function Collage() {
                 </div>
                 
                 {/* Center */}
-                <div className='w-157 h-113 absolute -translate-x-10 z-20'>
+                <div className='w-157 h-113 absolute z-20'>
                     <Image 
                         src='/whatisuvsa/allstaff.jpg' 
                         alt=''
@@ -63,7 +63,7 @@ function Collage() {
                 </div>
                 
                 {/* Bottom Right */}
-                <div className='w-67 h-92 absolute origin-top-left translate-x-107 translate-y-32 rotate-[13deg] overflow-hidden z-10'>
+                <div className='w-67 h-92 absolute origin-top-left translate-x-117 translate-y-32 rotate-[13deg] overflow-hidden z-10'>
                     <Image 
                         className="scale-118 translate-x-6"
                         src="/whatisuvsa/friendship.jpg"
@@ -74,7 +74,7 @@ function Collage() {
                 </div>
                 
                 {/* Top Left */}
-                <div className='w-71 h-96 absolute origin-top-left -translate-x-124 -translate-y-20 rotate-[-10deg] overflow-hidden z-10'>
+                <div className='w-71 h-96 absolute origin-top-left -translate-x-114 -translate-y-20 rotate-[-10deg] overflow-hidden z-10'>
                     <Image 
                         className="object-none object-center select-none scale-200"
                         src='/whatisuvsa/david.jpg' 
@@ -85,7 +85,7 @@ function Collage() {
                 </div>
             
                 {/* Bottom Left */}
-                <div className="w-89 h-71 absolute origin-top-left rotate-[-2.28deg] -translate-x-120 translate-y-55 bg-zinc-500 overflow-hidden z-15">
+                <div className="w-89 h-71 absolute origin-top-left rotate-[-2.28deg] -translate-x-110 translate-y-55 bg-zinc-500 overflow-hidden z-15">
                     <Image 
                         className="object-none object-center select-none scale-127"
                         src='/whatisuvsa/banquet.jpg' 

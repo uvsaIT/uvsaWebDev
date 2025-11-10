@@ -33,9 +33,9 @@ function CoreValues() {
     const bgImages: string[] = ["/whatisuvsa/value1.jpg", "/whatisuvsa/value2.jpg", "/whatisuvsa/value3.jpg"];
 
     return(
-        <div className="relative w-screen overflow-hidden pt-40 flex flex-col items-center text-center text-black">
+        <div className="relative w-screen overflow-hidden mt-40 flex flex-col items-center text-center">
             {/* Background Images */}
-            <div className="absolute w-screen pt-22">
+            <div className="absolute w-screen mt-22">
                 <div className="grid grid-cols-3 w-screen h-96">
                     {bgImages.map((src, index) => (
                         <div key={index} className="relative h-full overflow-hidden">
@@ -54,7 +54,7 @@ function CoreValues() {
                 </div>
             </div>
 
-            <h2 className="text-5xl font-bold z-10">OUR CORE VALUES</h2>
+            <h2 className="text-5xl font-bold font-['Bona_Nova_SC] text-lime-700 z-10">OUR CORE VALUES</h2>
             <div className="pt-58 pb-10 flex text-center z-10">
                 {valueInfo.map((card, index) => (
                     <SchoolCard key={index} profile={card} />
