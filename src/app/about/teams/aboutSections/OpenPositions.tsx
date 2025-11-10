@@ -82,7 +82,7 @@ function OpenPositions() {
         width={180}
         height={180}
         aria-hidden
-        className="pointer-events-none select-none absolute right-0 bottom-0 z-0 hidden lg:block"
+        className="pointer-events-none select-none absolute right-0 bottom-20 z-0 hidden lg:block"
       />
 
       {/* Main Content */}

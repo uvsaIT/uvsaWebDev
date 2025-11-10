@@ -11,14 +11,14 @@ type Props = {};
 
 function TeamsPage(props: Props) {
   return (
-    <main className="bg-white scroll-smooth">
+    <main className="bg-orange-50 scroll-smooth pb-30">
       <div className="relative">
-        <Headline />
-        <ExecutiveBoard />
-        <Coordinators />
-        <CabinetStaffTeams />
-        <BoardOfDirectors />
-        <OpenPositions />
+        <div><Headline /></div>
+        <div className="py-12"><ExecutiveBoard /></div>
+        <div className="py-12"><Coordinators /></div>
+        <div className="py-12"><CabinetStaffTeams /></div>
+        <div className="py-12"><BoardOfDirectors /></div>
+        <div className="py-12"><OpenPositions /></div>
       </div>
     </main>
   );
