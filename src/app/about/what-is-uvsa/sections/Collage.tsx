@@ -2,12 +2,12 @@ import Image from "next/image";
 
 function Collage() {
     return(
-        <div className='relative justify-center items-center flex flex-col text-center text-black'>
+        <div className='relative w-screen justify-center items-center flex flex-col text-center text-black'>
             {/* Above Image Content */}
             <Image 
                 src="/whatisuvsa/line-left.svg"
                 alt=""
-                className="absolute inset-0 pt-30 -translate-x-53"
+                className="absolute inset-0 pt-30 left-0"
                 width={320}
                 height={384}
             />
