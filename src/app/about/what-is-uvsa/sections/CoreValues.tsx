@@ -6,7 +6,7 @@ function CoreValues() {
     const valueInfo: SchoolProfile[] = [
         {
             name: "Leadership",
-            image: "/whatisuvsa/leadership.svg",
+            image: "/images/about/whatisuvsa/leadership.svg",
             alt: "",
             description: "We represent the diverse and dynamic Vietnamese youth population by encouraging civic engagement and leadership development.",
             href: "",
@@ -14,7 +14,7 @@ function CoreValues() {
         },
         {
             name: "Culture",
-            image: "/whatisuvsa/culture.svg",
+            image: "/images/about/whatisuvsa/culture.svg",
             alt: "",
             description: "We promote awareness of the Vietnamese culture, language, and history by organizing social, cultural, and educational programs.",
             href: "",
@@ -22,7 +22,7 @@ function CoreValues() {
         },
         {
             name: "Community",
-            image: "/whatisuvsa/community.svg",
+            image: "/images/about/whatisuvsa/community.svg",
             alt: "",
             description: "We bring together leaders to build unity and solidarity among Vietnamese American youth in Southern California.",
             href: "",
@@ -30,7 +30,7 @@ function CoreValues() {
         },
     ];
 
-    const bgImages: string[] = ["/whatisuvsa/value1.jpg", "/whatisuvsa/value2.jpg", "/whatisuvsa/value3.jpg"];
+    const bgImages: string[] = ["/images/about/whatisuvsa/value1.jpg", "/images/about/whatisuvsa/value2.jpg", "/images/about/whatisuvsa/value3.jpg"];
 
     return(
         <div className="relative w-screen overflow-hidden mt-40 flex flex-col items-center text-center">

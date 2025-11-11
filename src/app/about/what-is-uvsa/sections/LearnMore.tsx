@@ -2,12 +2,12 @@ import Image from "next/image";
 
 function LearnMore() {
     const tiles = [
-        { src: '/whatisuvsa/ProjectLEADCard.svg', title: 'Member Schools', href: '' },
-        { src: '/whatisuvsa/ProjectLEADCard.svg', title: 'UVSA Staff', href: '' },
-        { src: '/whatisuvsa/ProjectLEADCard.svg', title: 'Our History', href: '' },
-        { src: '/whatisuvsa/ProjectLEADCard.svg', title: 'Events', href: '' },
-        { src: '/whatisuvsa/ProjectLEADCard.svg', title: 'Alumni Corner', href: '' },
-        { src: '/whatisuvsa/ProjectLEADCard.svg', title: 'Support Us', href: '' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Member Schools', href: '' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'UVSA Staff', href: '' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Our History', href: '' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Events', href: '' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Alumni Corner', href: '' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Support Us', href: '' },
     ];
 
     return(

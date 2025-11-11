@@ -60,7 +60,7 @@ export default function OffScreenCarousel({ images }: Props) {
 
         {/* Left arrow */}
         <Image
-            src="/whatisuvsa/chevron-left.svg"
+            src="/images/ui/chevron-left.svg"
             alt="left button"
             className="absolute left-[20%] top-1/2 -translate-y-1/2 z-30 cursor-pointer"
             width={50}
@@ -70,7 +70,7 @@ export default function OffScreenCarousel({ images }: Props) {
 
         {/* Right arrow */}
         <Image
-            src="/whatisuvsa/chevron-right.svg"
+            src="/images/ui/chevron-right.svg"
             alt="right button"
             className="absolute right-[20%] top-1/2 -translate-y-1/2 z-30 cursor-pointer"
             width={50}

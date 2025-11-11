@@ -3,19 +3,19 @@ import OffScreenCarousel from "@/components/OffScreenCarousel";
 function Carousel() {
     const images = [
         {
-            src: '/whatisuvsa/allstaff.jpg',
+            src: '/images/about/whatisuvsa/allstaff.jpg',
             alt: '',
         },
         {
-            src: '/whatisuvsa/banquet.jpg',
+            src: '/images/about/whatisuvsa/banquet.jpg',
             alt: '',
         },
         {
-            src: '/whatisuvsa/camp.jpg',
+            src: '/images/about/whatisuvsa/camp.jpg',
             alt: '',
         },
         {
-            src: '/whatisuvsa/david.jpg',
+            src: '/images/about/whatisuvsa/david.jpg',
             alt: '',
         },
     ]
