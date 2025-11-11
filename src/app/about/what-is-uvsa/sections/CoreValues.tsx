@@ -1,9 +1,9 @@
-import SchoolCard from "@/components/SchoolCard";
-import { SchoolProfile } from "@/types/schoolProfile";
+import CoreValueCard from "@/components/CoreValueCard";
+import { CoreValue } from "@/types/corevalue";
 import Image from "next/image";
 
 function CoreValues() {
-    const valueInfo: SchoolProfile[] = [
+    const valueInfo: CoreValue[] = [
         {
             name: "Leadership",
             image: "/images/about/whatisuvsa/leadership.svg",
@@ -54,10 +54,10 @@ function CoreValues() {
                 </div>
             </div>
 
-            <h2 className="text-5xl font-bold font-['Bona_Nova_SC] text-lime-700 z-10">OUR CORE VALUES</h2>
+            <h2 className="text-5xl font-bold font-['Bona_Nova_SC] text-[#587432] z-10">OUR CORE VALUES</h2>
             <div className="pt-58 pb-10 flex text-center z-10">
                 {valueInfo.map((card, index) => (
-                    <SchoolCard key={index} profile={card} />
+                    <CoreValueCard key={index} profile={card} />
                 ))}
             </div>
         </div>

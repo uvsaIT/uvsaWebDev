@@ -21,7 +21,7 @@ function GetInvolved() {
 
     return(
         <div className='mt-50 flex flex-col justify-center items-center text-center'>
-            <h1 className='text-5xl font-bold font-["Bona_Nova_SC"] text-lime-700'>HOW TO GET INVOLVED</h1>
+            <h1 className='text-5xl font-bold font-["Bona_Nova_SC"] text-[#587432]'>HOW TO GET INVOLVED</h1>
             <h2 className='mt-8 text-xl lg:w-[883px]'>
                 There are countless opportunities to get involved with UVSA throughout the year! 
                 Whether you’re a student looking to immerse yourself in Vietnamese culture or a 

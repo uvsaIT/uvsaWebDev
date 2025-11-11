@@ -12,7 +12,7 @@ function LearnMore() {
 
     return(
         <div className="my-50 justify-center items-center flex flex-col text-center text-black">
-            <h2 className="text-5xl font-bold font-['Bona_Nova_SC'] text-lime-700">LEARN MORE!</h2>
+            <h2 className="text-5xl font-bold font-['Bona_Nova_SC'] text-[#587432]">LEARN MORE!</h2>
             <p className="pt-8 text-xl lg:w-5xl">
                 Check out more about our organization by visiting our other pages!
             </p>

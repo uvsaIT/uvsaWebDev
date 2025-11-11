@@ -22,7 +22,7 @@ function Carousel() {
     
     return(
         <div className="mt-60 justify-center items-center flex flex-col text-center text-black"> 
-            <h2 className="text-5xl font-bold font-['Bona_Nova_SC'] text-lime-700">WHAT WE DO</h2>
+            <h2 className="text-5xl font-bold font-['Bona_Nova_SC'] text-[#587432]">WHAT WE DO</h2>
             <p className="mt-8 mb-[35px] text-xl lg:w-[860px]">
                 UVSA is in charge of hosting a variety of events and programs that celebrate our 
                 culture and foster leadership skills. Each initiative offers a unique way to give 

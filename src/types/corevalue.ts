@@ -1,4 +1,4 @@
-export interface SchoolProfile {
+export interface CoreValue {
     name: string,
     image: any,
     alt: string,
