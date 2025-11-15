@@ -11,7 +11,9 @@ const Bylaws = () => {
 	return (
 		<section className='flex items-start mx-[7rem] gap-2 mb-[11rem]'>
 			<div className='flex-1 flex flex-col items-center justify-center'>
-				<h1 className='font-bold text-[96px] text-[#9C0400]'>BYLAWS</h1>
+				<h1 className='font-bona-nova-sc font-bold text-[96px] text-[#9C0400]'>
+					BYLAWS
+				</h1>
 				<p className='max-w-[540px] text-center mb-[3rem]'>
 					Founded in 1982, the Bylaws of UVSA have undergone major
 					changes in the years 2000 and then again in 2016 as the

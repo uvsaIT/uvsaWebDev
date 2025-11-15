@@ -62,10 +62,10 @@ const Policies = () => {
 	return (
 		<section className='flex items-center justify-center pb-[5rem]'>
 			<div className='flex flex-col items-center justify-center max-w-[1000px]'>
-				<h1 className='font-bold text-[96px] text-[#9C0400] mb-2'>
+				<h1 className='font-bona-nova-sc font-bold text-[96px] text-[#9C0400] mb-2'>
 					POLICIES
 				</h1>
-				<h2 className='font-bold text-[40px] text-[#587432] mb-1'>
+				<h2 className='font-bona-nova-sc font-bold text-[40px] text-[#587432] mb-1'>
 					Policy Scope
 				</h2>
 				<p className='text-center'>
