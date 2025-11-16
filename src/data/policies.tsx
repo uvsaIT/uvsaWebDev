@@ -262,13 +262,13 @@ export const policyItems: PolicyItem[] = [
 					UVSA adheres to all protections offered by the State of
 					California to whistleblowers and extends such protections to
 					UVSA volunteers. See below for the full excerpt from{" "}
-					<Link
+					<a
 						href='https://www.dir.ca.gov/dlse/WhistleblowersNotice.pdf'
-						className='text-[#D75B82] hover:underline '
+						className='text-[#D75B82] hover:underline'
 						target='_blank'
 					>
 						California Department of Industrial Relations
-					</Link>{" "}
+					</a>{" "}
 					website.
 				</p>
 				<div className='my-4'>—</div>
@@ -383,7 +383,63 @@ export const policyItems: PolicyItem[] = [
 		title: "Confidentiality Agreement",
 		content: (
 			<>
-				<p></p>
+				<h3 className='mb-5'>General Information</h3>
+				<p className='mb-5'>
+					All information concerning clients, former clients, our
+					staff, volunteers, and financial data, and business records
+					of UVSA is confidential. “Confidential” means that you are
+					free to talk about UVSA and about your program and your
+					position, but you are not permitted to disclose clients’
+					names or talk about them in ways that will make their
+					identity known. No information may be released without
+					appropriate authorization. This is a basic component of
+					client care and business ethics. UVSA and our clients rely
+					on volunteer staff to conform to this rule of
+					confidentiality.
+				</p>
+				<p className='mb-5'>
+					UVSA expects you to respect the privacy of clients and to
+					maintain their personal and financial information as
+					confidential. All records dealing with specific clients must
+					be treated as confidential. General information, policy
+					statements or statistical material that is not identified
+					with any individual or family is not classified as
+					confidential. Staff members are responsible for maintaining
+					the confidentiality of information relating to other staff
+					members and volunteers, in addition to clients.
+				</p>
+				<p className='mb-5'>
+					Failure to maintain confidentiality may result in
+					termination of your position, or other corrective action.
+					This policy is intended to protect you as well as UVSA
+					because in extreme cases, violations of this policy also may
+					result in personal liability.
+				</p>
+				<h3 className='mb-5'>Rationale</h3>
+				<p className='mb-5'>
+					Confidentiality is the preservation of privileged
+					information. By necessity, personal and private information
+					is disclosed in a professional working relationship. Part of
+					what you learn is necessary to provide services to the
+					applicant or client; other information is shared within the
+					development of a helping, trusting relationship. Therefore,
+					most information gained about individual clients through an
+					assignment is confidential in terms of the law, and
+					disclosure could make you legally liable. Disclosure could
+					also damage your relationship with the client and make it
+					difficult to help the person.
+				</p>
+				<p>
+					Before you begin your assignment as a staff
+					member/volunteer, you should be aware of the laws and
+					penalties for breaching confidentiality. Although UVSA is
+					liable for your acts within the scope of your duty, giving
+					information to an unauthorized person could result in the
+					UVSA’s refusal to support you in the event of legal action.
+					Violation of the state statutes regarding confidentiality of
+					records is punishable upon conviction by fines or by
+					imprisonment or by both.
+				</p>
 			</>
 		),
 	},
@@ -391,7 +447,31 @@ export const policyItems: PolicyItem[] = [
 		title: "Signatories Agreement",
 		content: (
 			<>
-				<p></p>
+				<p className='mb-5'>
+					Documents which legally bind UVSA may only be signed by
+					members of the Executive Board or Board of Directors with
+					approval in meeting minutes. This policy is to ensure that
+					liability of activating any agreement falls within the
+					respective authority of the aforementioned groups and any
+					resulting legal repercussions do not fall upon a
+					non-authorized signer. As such, legally binding documents
+					signed by any unauthorized volunteer shall be automatically
+					deemed null and void.
+				</p>
+				<p className='mb-5'>
+					For documents which activate in the scope of 1 year, the
+					Executive Board may authorize a volunteer to proxy sign. For
+					documents which exceed the scope of 1 year, the Board of
+					Directors may authorize a volunteer to proxy sign. All such
+					authorizations must be approved in meeting minutes.
+				</p>
+				<p>
+					If there is any question about the authority of signing a
+					contract, you can request that the Board of Directors
+					provide documents establishing that you have power of
+					attorney which delegates you legal authority to sign and
+					execute said contract.
+				</p>
 			</>
 		),
 	},
@@ -399,7 +479,99 @@ export const policyItems: PolicyItem[] = [
 		title: "Cash Handling Personal Liability Policy",
 		content: (
 			<>
-				<p></p>
+				<p className='mb-5'>
+					UVSA restricts the handling of cash (including checks, money
+					orders, drafts, credit card, gift card, and negotiable
+					instruments) to personnel authorized by the Treasurer in
+					writing. In addition to written authorization by the
+					Treasurer, volunteers will need to sign a separate Cash
+					Handling Authorization Form prior to handling UVSA cash.
+					This policy extends to gifts, tangible and intangible, which
+					UVSA may receive at any given time.
+				</p>
+				<h3 className='font-bold text-gray-600 mb-5'>
+					Personal Liability
+				</h3>
+				<p className='mb-5'>
+					Volunteers who are not authorized to handle cash or gifts
+					will be held personally liable for loss of cash or gifts.
+					Volunteers who are authorized to handle cash may not spend
+					cash they collect for any reason and all cash received must
+					be delivered to the Treasurer or authorized agent for
+					deposit into UVSA bank accounts.
+				</p>
+				<p className='mb-5'>
+					Additionally, volunteers are not permitted to accept
+					contributions to their personal bank or digital accounts
+					such as PayPal, Venmo, Facebook, etc even if those funds are
+					later given back to UVSA. Receiving or depositing UVSA cash
+					to a personal bank or digital account, cashing checks issued
+					to UVSA to a non-UVSA bank account, and spending of UVSA
+					cash which has yet to be deposited into a UVSA bank account
+					are considered theft, fraud, or misappropriation which are
+					all criminal offenses and will be reported to the Garden
+					Grove Police Department, California Attorney General, and
+					Internal Revenue Service.
+				</p>
+				<h3 className='font-bold text-gray-600 mb-5'>Rationale</h3>
+				<p className='mb-5'>
+					Cash handling procedures are important to protect UVSA from
+					fraud, theft, embezzlement, to protect volunteers from
+					accusations of dishonesty, and to assure donors that their
+					donations and gifts are used for the purpose which they were
+					given.
+				</p>
+				<p className='mb-5'>
+					This policy applies to, but is not limited to, cash handled
+					under the following circumstances:
+				</p>
+				<ol className='list-decimal list-inside marker:text-2xl mb-5'>
+					<li>
+						Cash Boxes and Starting Cash – Cash handling agents will
+						be assigned by the Treasurer to count and manage cash
+						boxes and starting cash in relation to the sales of
+						goods or services.
+					</li>
+					<li>
+						External Fundraisers – Fundraisers which only involve
+						the exchange of cash with a vendor who will be providing
+						a contribution to UVSA based on sales quota need to be
+						first approved by the Executive Board prior to
+						activation and execution of said fundraiser. Once the
+						fundraiser is completed, the Treasurer may assign an
+						agent to receive the contribution from the vendor.
+					</li>
+					<li>
+						Internal Fundraisers – Fundraisers in which UVSA sells
+						goods or services are overseen by the Treasurer.
+						Reselling of goods require sales receipts of original
+						goods from a vendor with an Expense Authorization Form
+						in the form of a reimbursement and then managed through
+						UVSA’s point-of-sales or online-sales systems. No sales
+						of goods and services may be made outside the scope of
+						existing UVSA sales systems. Any cash handling must be
+						by an authorized cash handling agent.
+					</li>
+					<li>
+						Sponsorship and Charitable Solicitation – UVSA
+						volunteers may be asked to solicit for sponsorships and
+						charitable contributions for UVSA activities by doing
+						door-to-door at physical stores, applying using online
+						forms, or meeting with potential sponsors. The Treasurer
+						may authorize such volunteers to solicit as well as
+						receive and handle cash from such sponsors for a limited
+						time period from which said volunteers must return cash
+						to the Treasurer or authorized agent each day that
+						monies are collected. Note that receipt of cash or gifts
+						may be rejected by UVSA and returned to the contributor.
+					</li>
+				</ol>
+				<p>
+					If there is any question about your authority to request or
+					handle UVSA monies or gifts, you can request that the Board
+					of Directors provide documents establishing that you have
+					such authorization.
+				</p>
 			</>
 		),
 	},
@@ -407,7 +579,73 @@ export const policyItems: PolicyItem[] = [
 		title: "Non-Profit Tax ID Usage Policy",
 		content: (
 			<>
-				<p></p>
+				<p className='mb-5'>
+					Use of UVSA’s 501(c)(3) status to solicit for any
+					contribution, fundraiser, or gift must be approved the
+					Executive Board in writing. Unauthorized use of UVSA’s
+					nonprofit status for the solicitation of cash or gifts,
+					including the offering tax-deductions, will result in
+					removal/dismissal from UVSA with a written notice to the
+					Internal Revenue Service (IRS) outlining the unauthorized
+					use.
+				</p>
+				<p className='mb-5'>
+					UVSA also prohibits the receipt of cash and gifts for the
+					purpose of distributing said cash and gifts to a non-exempt
+					organization.
+				</p>
+				<h3 className='font-bold text-gray-600 mb-5'>Rationale</h3>
+				<p className='mb-5'>
+					UVSA receives federal tax exemption under Internal Revenue
+					Code Section 501(c)(3). The Board of Directors oversees use
+					of UVSA’s tax ID to ensure that volunteers do not perform
+					actions which jeopardize its 501(c)(3) status.
+				</p>
+				<h3 className='font-bold text-gray-600 mb-5'>
+					Publicly Available Information
+				</h3>
+				<p className='mb-5'>
+					UVSA’s tax ID and charitable status are available on the IRS
+					website:{" "}
+					<a
+						href='https://apps.irs.gov/app/eos/'
+						className='text-[#D75B82] hover:underline'
+						target='_blank'
+					>
+						https://apps.irs.gov/app/eos/
+					</a>
+				</p>
+				<p className='mb-5'>
+					UVSA’s federal income tax returns can be found at
+					<a
+						href='https://www.guidestar.org/'
+						className='text-[#D75B82] hover:underline'
+						target='_blank'
+					>
+						https://www.guidestar.org/
+					</a>
+				</p>
+				<h3 className='font-bold text-gray-600 mb-5'>
+					Request for Taxpayer Information
+				</h3>
+				<p>
+					If a request is made for UVSA’s tax information, such as
+					completing a taxpayer identification form or an IRS W9 form,
+					forward the request to{" "}
+					<a
+						href='mailto:treasurer@uvsa.org'
+						className='text-[#D75B82]'
+					>
+						treasurer@uvsa.org
+					</a>{" "}
+					and cc{" "}
+					<a
+						href='mailto:finance@uvsa.org'
+						className='text-[#D75B82]'
+					>
+						finance@uvsa.org
+					</a>
+				</p>
 			</>
 		),
 	},
@@ -415,7 +653,16 @@ export const policyItems: PolicyItem[] = [
 		title: "Interaction with Minors",
 		content: (
 			<>
-				<p></p>
+				<p>
+					Policy is available to view on{" "}
+					<a
+						href='https://docs.google.com/document/d/1bsu60VCrmYqKqDgQIHRBRpn6NCG7UC2aqKI7DnoxL94/edit?tab=t.0'
+						className='text-[#D75B82] hover:underline'
+						target='_blank'
+					>
+						google docs
+					</a>
+				</p>
 			</>
 		),
 	},
@@ -423,7 +670,309 @@ export const policyItems: PolicyItem[] = [
 		title: "COVID-19 Vaccinations",
 		content: (
 			<>
-				<p></p>
+				<h3 className='font-bold text-gray-600 my-5'>
+					POLICY CONCERNING THE COVID-19 VACCINATIONS
+				</h3>
+				<p className='mb-5'>
+					Due to the COVID-19 pandemic, the Union of Vietnamese
+					Student Associations (UVSA) has canceled all in-person
+					events, including its summer camps, inter-collegiate events,
+					and Tet Festival and transitioned to online-only events. As
+					COVID-19 vaccines become more readily available and Southern
+					California counties begin moving up the State of
+					California’s county risk tiers, UVSA has adopted a policy to
+					ensure the safety of its staff and volunteers as it begins
+					to transition back to in-person activities and programs.
+					UVSA will continue to comply with all requirements and
+					recommendations from the Centers for Disease Control and
+					Prevention, California Department of Public Health, and the
+					Orange County Health Care Agency.
+				</p>
+				<p className='mb-5'>
+					The California Department of Public Health expects that
+					vaccines shall become available to all Californians ages 12
+					and older. This policy shall be valid starting June 1, 2021
+					and shall not expire until the Department of Public Health
+					declares that California has reached herd immunity.
+				</p>
+				<h3 className='font-bold text-gray-600 my-5'>
+					POLICY STATEMENT
+				</h3>
+				<p className='mb-5'>
+					Until government health and safety agencies have deemed that
+					California has achieved herd immunity, UVSA will require all
+					of its volunteer staff, officers, and directors to be adhere
+					to the following before being permitted to volunteer for
+					in-person activity or program:
+				</p>
+				<ol className='list-decimal list-inside marker:text-2xl mb-5'>
+					<li>
+						Be fully vaccinated according to the CDC
+						<ul className='list-disc pl-6 mt-2 space-y-1'>
+							<li>
+								2 weeks after their second dose in a 2-dose
+								series, such as the Pfizer or Moderna vaccines,
+								or
+							</li>
+							<li>
+								2 weeks after a single-dose vaccine, such as
+								Johnson & Johnson’s Janssen vaccine
+							</li>
+						</ul>
+					</li>
+					<li>
+						Have a temperature under 100 degrees F (37.8 degrees C)
+					</li>
+				</ol>
+				<p className='mb-5'>
+					During the activity or program, volunteer must:
+				</p>
+				<ol className='list-decimal list-inside marker:text-2xl mb-5'>
+					<li>Wear a well-fitted mask at all times</li>
+					<li>
+						Practice hand hygiene, which involves using hand
+						sanitizer or hand wash frequently
+					</li>
+					<li>
+						Physically distance when engaging with the public or
+						non-vaccinated individuals
+					</li>
+					<li>
+						Avoid all direct physical contact with others, such as
+						handshakes and hugging
+					</li>
+				</ol>
+				<p className='mb-5'>
+					Additionally, should any of its personnel develop COVID-19
+					symptoms, they shall be immediately dismissed from their
+					volunteer duties. Per the CDC lists the following as
+					symptoms of COVID-19:
+				</p>
+				<ol className='list-decimal list-inside marker:text-2xl mb-5'>
+					<li>Fever or chills</li>
+					<li>Cough</li>
+					<li>Shortness of breath or difficulty breathing</li>
+					<li>Fatigue</li>
+					<li>Muscle or body aches</li>
+					<li>Headache</li>
+					<li>New loss of taste or smell</li>
+					<li>Sore throat</li>
+					<li>Congestion or runny nose</li>
+					<li>Nausea or vomiting</li>
+					<li>Diarrhea</li>
+				</ol>
+				<h3 className='font-bold text-gray-600 my-5'> POLICY SCOPE</h3>
+				<p className='mb-5'>
+					This policy applies to all UVSA personnel, including:
+				</p>
+				<ol className='list-decimal list-inside marker:text-2xl mb-5'>
+					<li>
+						Volunteer staff (committee member, event coordinator,
+						project lead, advisors, etc)
+					</li>
+					<li>Executive Board Officers</li>
+					<li>Board of Directors</li>
+				</ol>
+				<p className='mb-5'>
+					This policy applies in all the following locations:
+				</p>
+				<ol className='list-decimal list-inside marker:text-2xl mb-5'>
+					<li>At all times at the UVSA Office</li>
+					<li>
+						For any other rented, leased, or borrowed property,
+						during the times which the property is rented, leased,
+						or borrowed
+					</li>
+				</ol>
+				<h3 className='font-bold text-gray-600 my-5'>PROCEDURES</h3>
+				<p className='mb-5'>
+					To confirm that a volunteer staff, officer, or director has
+					been vaccinated, UVSA has adopted the following procedures:
+				</p>
+				<ol className='list-decimal list-inside marker:text-2xl mb-[3rem]'>
+					<li>
+						Prior to volunteering to perform any in-person volunteer
+						task, the volunteer must check-in at the event or
+						program
+					</li>
+					<li>
+						Volunteer must sign a liability waiver form in-person if
+						one was not already submitted digitally
+					</li>
+					<li>
+						Volunteer must display their COVID-19 Vaccination Card
+						to any two of the following individuals:
+						<ol className='list-decimal list-inside marker:text-2xl pl-6'>
+							<li>Event or Program Coordinator</li>
+							<li>Officer</li>
+							<li>Director</li>
+						</ol>
+					</li>
+					<li>
+						Event or Program Coordinators, Officers, or Directors
+						must confirm that the volunteer is fully vaccinated
+						according to the CDC by ensuring that at least 2 weeks
+						have passed since their 2nd dose of Pfizer or Moderna or
+						single dose of Johnson & Johnson vaccine
+					</li>
+					<li>
+						The volunteer must be have their temperature taken with
+						a non-contact thermometer and be measured at less than
+						100.0 F (37.8 C)
+					</li>
+					<li>
+						The volunteer must confirm that they do not have any
+						symptoms of COVID-19
+					</li>
+					<li>
+						The two Event or Program Coordinators, Officers, or
+						Directors shall sign off that the volunteer is fully
+						qualified to perform their in-person assignments
+					</li>
+					<li>
+						UVSA shall only collect data that a volunteer has
+						successfully checked-in and not collect or store any
+						medical information
+					</li>
+					<li>
+						Once a volunteer has successfully checked-in for an
+						event or program, they shall not need to display their
+						COVID-19 Vaccination Card at any future event or program
+					</li>
+					<li>
+						UVSA shall make available all appropriate protective
+						personal equipment and cleaning materials to all of its
+						volunteer staff, officers, and directors, including, but
+						not limited to:
+						<ol className='list-decimal list-inside marker:text-2xl pl-6'>
+							<li>Disposable face masks</li>
+							<li>
+								Hand sanitizer containing at least 60% alcohol
+								(ethanol, ethyl alcohol, isopropanol, or
+								2-propanol)
+							</li>
+							<li>
+								Sanitizing wipes or surface cleaners with paper
+								towels
+							</li>
+							<li>
+								Single use disposable nitrile or latex gloves
+							</li>
+							<li>A non-contact thermometer</li>
+						</ol>
+					</li>
+					<li>
+						For any activity or program which includes access to
+						non-vaccinated individuals, such as a public fundraiser,
+						UVSA shall ensure the following:
+						<ol className='list-decimal list-inside marker:text-2xl pl-6'>
+							<li>
+								Clean and disinfect frequently touched surfaces,
+								such as tables, chairs, and shared mobile
+								devices, after each use
+							</li>
+							<li>
+								When lines are necessary, to create 6 feet
+								separation between individuals or groups using a
+								visible adhesive or signs
+							</li>
+						</ol>
+					</li>
+				</ol>
+				<h3 className='font-bold text-gray-600'>REFERENCES</h3>
+				<ol className='list-decimal list-outside marker:text-2xl mb-5 pl-6'>
+					<li>
+						<a
+							href='https://www.cdc.gov/covid/signs-symptoms/?CDC_AAref_Val=https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/symptoms.html'
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							Symptoms of Coronavirus
+						</a>{" "}
+						by the CDC
+					</li>
+					<li>
+						<a
+							href='https://www.cdc.gov/coronavirus/2019-ncov/prevent-getting-sick/about-face-coverings.html'
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							Guide to Masks
+						</a>{" "}
+						by the CDC
+					</li>
+					<li>
+						<a
+							href='https://occovid19.ochealthinfo.com/wearing-face-covering'
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							Wearing a Face Covering
+						</a>{" "}
+						by the OC Health Care Agency
+					</li>
+					<li>
+						<a
+							href='https://www.cdc.gov/coronavirus/2019-ncov/prevent-getting-sick/hand-sanitizer.html'
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							How to Select and Use Hand Sanitizer
+						</a>{" "}
+						by the CDC
+					</li>
+					<li>
+						<a
+							href='https://www.cdc.gov/coronavirus/2019-ncov/prevent-getting-sick/social-distancing.html'
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							Social Distancing
+						</a>{" "}
+						by the CDC
+					</li>
+					<li>
+						<a
+							href='https://www.cdc.gov/coronavirus/2019-ncov/vaccines/fully-vaccinated.html'
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							When You’ve Been Fully Vaccinated
+						</a>{" "}
+						by the CDC
+					</li>
+					<li>
+						<a
+							href="https://covid19.ca.gov/vaccines/#California's-vaccination-plan"
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							Vaccine Timeline
+						</a>{" "}
+						by the California Department of Public Health
+					</li>
+					<li>
+						<a
+							href='https://occovid19.ochealthinfo.com/what-you-should-know-about-covid-19#StaySafe'
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							Protect Yourself and Those Around You
+						</a>{" "}
+						by the OC Health Care Agency
+					</li>
+					<li>
+						<a
+							href='https://www.cdc.gov/coronavirus/2019-ncov/community/homeless-shelters/screening-clients-respiratory-infection-symptoms.html'
+							className='text-[#D75B82] hover:underline'
+							target='_blank'
+						>
+							Taking a Client’s Temperature Using a Temporal
+							Thermometer
+						</a>{" "}
+						by the CDC
+					</li>
+				</ol>
 			</>
 		),
 	},

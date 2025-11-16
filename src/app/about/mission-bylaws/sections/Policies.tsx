@@ -4,6 +4,7 @@ import {
 	AccordionItem,
 	AccordionTrigger,
 } from "@/components/ui/accordion";
+import { policyItems } from "@/data/policies";
 
 const Policies = () => {
 	return (
