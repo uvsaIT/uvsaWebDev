@@ -20,17 +20,17 @@ const MissionByLaws = () => {
 						<Image
 							src='/images/ui/left-clouds.png'
 							alt='left cloud decoration'
-							width={330}
-							height={330}
+							width={350}
+							height={350}
 						/>
 					</div>
 
-					<div className='absolute right-0 top-0 -translate-y-1/2 pointer-events-none z-0'>
+					<div className='absolute right-0 top-0 -translate-y-[34%] pointer-events-none z-0'>
 						<Image
 							src='/images/ui/right-clouds.png'
 							alt='right cloud decoration'
-							width={300}
-							height={300}
+							width={350}
+							height={350}
 						/>
 					</div>
 				</div>
