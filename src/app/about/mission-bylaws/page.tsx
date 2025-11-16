@@ -10,24 +10,31 @@ const MissionByLaws = () => {
 		<div className='text-[24px]'>
 			<Banner />
 			<Description />
+
 			<div className='relative'>
-				<div className='absolute left-0 top-[41%] transform -translate-y-1/2'>
-					<Image
-						src='/images/ui/left-clouds.png'
-						alt='left cloud decoration'
-						width={330}
-						height={330}
-					/>
-				</div>
-				<div className='absolute right-0 top-[44%] transform -translate-y-1/2'>
-					<Image
-						src='/images/ui/right-clouds.png'
-						alt='right cloud decoration'
-						width={300}
-						height={300}
-					/>
-				</div>
 				<Bylaws />
+
+				{/* Cloud Layer */}
+				<div className='relative w-full h-0 flex justify-between'>
+					<div className='absolute left-0 top-0 -translate-y-1/2 pointer-events-none z-0'>
+						<Image
+							src='/images/ui/left-clouds.png'
+							alt='left cloud decoration'
+							width={330}
+							height={330}
+						/>
+					</div>
+
+					<div className='absolute right-0 top-0 -translate-y-1/2 pointer-events-none z-0'>
+						<Image
+							src='/images/ui/right-clouds.png'
+							alt='right cloud decoration'
+							width={300}
+							height={300}
+						/>
+					</div>
+				</div>
+
 				<Policies />
 			</div>
 		</div>
