@@ -616,7 +616,7 @@ export const policyItems: PolicyItem[] = [
 					</a>
 				</p>
 				<p className='mb-5'>
-					UVSA’s federal income tax returns can be found at
+					UVSA’s federal income tax returns can be found at{" "}
 					<a
 						href='https://www.guidestar.org/'
 						className='text-[#D75B82] hover:underline'
