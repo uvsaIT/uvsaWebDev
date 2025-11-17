@@ -16,7 +16,6 @@ const bonaNovaSC = Bona_Nova_SC({
 	weight: ["400", "700"],
 });
 
-
 export const metadata: Metadata = {
 	title: "UVSA",
 };
@@ -29,7 +28,7 @@ export default function RootLayout({
 	return (
 		<html lang='en'>
 			<body
-				className={` ${bonaNova.variable} ${bonaNovaSC.variable} antialiased`}
+				className={`${bonaNova.className} ${bonaNova.variable} ${bonaNovaSC.variable} antialiased`}
 			>
 				<Navbar />
 				{children}
