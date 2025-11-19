@@ -167,7 +167,7 @@ const ActiveMembersCard = ({
           </h3>
           
           {/* Description */}
-          <p className="w-full text-left text-zinc-900 text-md font-normal font-['Bona_Nova'] leading-relaxed mb-4 break-words whitespace-normal">
+          <p className="w-full text-left text-zinc-900 text-[18px] font-normal font-['Bona_Nova'] leading-relaxed mb-4 break-words whitespace-normal">
             {description}
           </p>
 
