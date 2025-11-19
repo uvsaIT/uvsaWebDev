@@ -59,9 +59,14 @@ const ActiveMembersCard = ({
   // Measure content height
   useEffect(() => {
     if (contentRef.current) {
-      setContentHeight(contentRef.current.scrollHeight);
+      // Use requestAnimationFrame to ensure DOM is fully rendered
+      requestAnimationFrame(() => {
+        if (contentRef.current) {
+          setContentHeight(contentRef.current.scrollHeight);
+        }
+      });
     }
-  }, [description, schoolName, majorEvents, contact]);
+  }, [description, schoolName, majorEvents, contact, isExpanded]);
 
   // Start transition immediately on hover
   useEffect(() => {
@@ -87,8 +92,10 @@ const ActiveMembersCard = ({
   }, [isHovering, filteredPhotos.length, hasFinished]);
 
   const handleCardClick = (e: React.MouseEvent) => {
-    // Prevent toggling when clicking on links
-    if ((e.target as HTMLElement).tagName === 'A') {
+    // Prevent toggling when clicking on links or inside links
+    const target = e.target as HTMLElement;
+    const isLink = target.tagName === 'A' || target.closest('a');
+    if (isLink) {
       return;
     }
     setIsExpanded(!isExpanded);
@@ -100,13 +107,13 @@ const ActiveMembersCard = ({
       <div 
         className="relative overflow-hidden transition-all duration-500 ease-in-out cursor-pointer"
         style={{
-          height: isExpanded ? `${contentHeight + 60}px` : '466px'
+          height: isExpanded ? `${contentHeight + 80}px` : '466px'
         }}
         onClick={handleCardClick}
       >
         <div 
           ref={contentRef}
-          className="pl-8 pr-8"
+          className="pl-8 pr-8 pb-8"
           style={{
             scrollbarWidth: 'thin',
           }}
@@ -182,29 +189,29 @@ const ActiveMembersCard = ({
 
           {/* Contact Section */}
           {contact && (
-            <div className="mb-4">
+            <div className="mb-4 p-4 -m-2" onClick={(e) => e.stopPropagation()}>
               <h4 className="text-zinc-900 text-base font-bold font-['Bona_Nova'] mb-2">
                 Contact
               </h4>
               <ul className="list-none">
                 {contact.instagram && (
-                  <li className="text-md font-normal font-['Bona_Nova'] mb-1">
-                    • <a href={contact.instagram} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline">Instagram</a>
+                  <li className="text-md font-normal font-['Bona_Nova'] mb-1 py-0.5">
+                    • <a href={contact.instagram} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline" onClick={(e) => e.stopPropagation()}>Instagram</a>
                   </li>
                 )}
                 {contact.facebook && (
-                  <li className="text-md font-normal font-['Bona_Nova'] mb-1">
-                    • <a href={contact.facebook} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline">Facebook</a>
+                  <li className="text-md font-normal font-['Bona_Nova'] mb-1 py-0.5">
+                    • <a href={contact.facebook} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline" onClick={(e) => e.stopPropagation()}>Facebook</a>
                   </li>
                 )}
                 {contact.website && (
-                  <li className="text-md font-normal font-['Bona_Nova'] mb-1">
-                    • <a href={contact.website} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline">Website</a>
+                  <li className="text-md font-normal font-['Bona_Nova'] mb-1 py-0.5">
+                    • <a href={contact.website} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline" onClick={(e) => e.stopPropagation()}>Website</a>
                   </li>
                 )}
                 {contact.email && (
-                  <li className="text-md font-normal font-['Bona_Nova'] mb-1">
-                    • <a href={`mailto:${contact.email}`} className="text-pink-500 underline">Email</a>
+                  <li className="text-md font-normal font-['Bona_Nova'] mb-1 py-0.5">
+                    • <a href={`mailto:${contact.email}`} className="text-pink-500 underline" onClick={(e) => e.stopPropagation()}>Email</a>
                   </li>
                 )}
               </ul>

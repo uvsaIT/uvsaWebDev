@@ -15,8 +15,7 @@ function ActiveMembers(props: Props) {
       ],
       contact: {
         instagram: "https://www.instagram.com/chapmanvsa/",
-        facebook: "https://www.facebook.com/chapmanvsa/",
-        email: "chapmanvsa@gmail.com"
+        email: "chapman.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/Chapman Photos/Chapman Logo.jpg",
@@ -36,10 +35,9 @@ function ActiveMembers(props: Props) {
         "Vietnamese Culture Night"
       ],
       contact: {
-        instagram: "https://www.instagram.com/cppvsa/",
-        facebook: "https://www.facebook.com/cppvsa/",
-        website: "https://www.cppvsa.com/",
-        email: "cppvsa@gmail.com"
+        instagram: "https://www.instagram.com/cpp.vsa/",
+        website: "https://cppvsa.weebly.com/",
+        email: "cpp.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/CPP Photos/CPP VSA Logo.jpg",
@@ -61,8 +59,8 @@ function ActiveMembers(props: Props) {
         "Winter Formal"
       ],
       contact: {
-        instagram: "https://www.instagram.com/cpslovsa/",
-        email: "cpslovsa@gmail.com"
+        instagram: "https://www.instagram.com/calpolyvsa/",
+        email: "cpslo.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/CPSLO Photos/CPSLO Logo.png",
@@ -75,7 +73,7 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/CSUF Photos/CSUF Logo.jpeg",
-      schoolName: "CSUF VSA",
+      schoolName: "CSU FULLERTON VSA",
       description: "We are the California State University, Fullerton Vietnamese Student Association. Our mission is to promote and preserve the Vietnamese culture and identity in our community through fun, educational, and philanthropic events. We welcome all who want to join us no matter their, race, religion, ethnicity, age, gender, sexual orientation, or disability.",
       majorEvents: [
         "Get to the Point",
@@ -83,9 +81,8 @@ function ActiveMembers(props: Props) {
       ],
       contact: {
         instagram: "https://www.instagram.com/csufvsa/",
-        facebook: "https://www.facebook.com/csufvsa/",
-        website: "https://www.csufvsa.com/",
-        email: "csufvsa@gmail.com"
+        website: "https://csufvsa.weebly.com/",
+        email: "csuf.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/CSUF Photos/CSUF Logo.jpeg",
@@ -98,17 +95,15 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/CSULB Photos/CSULB Logo.jpg",
-      schoolName: "CSULB VSA",
+      schoolName: "CSU LONG BEACH VSA",
       description: "The Vietnamese Student Association (VSA) of California State University Long Beach (CSULB) is formed on the idea of uniting individuals with a common interest in education, social involvement and cultural development of the Vietnamese community. Although a Vietnamese cultural club, we do not discriminate. We are very open-minded and diverse in membership, because we believe every person is unique and worth getting to know. We make sure everyone feels welcomed and that they know they can belong within our family as well.",
       majorEvents: [
         "Long Beach Lip Sync",
         "Vietnamese Culture Night"
       ],
       contact: {
-        instagram: "https://www.instagram.com/csulbvsa/",
-        facebook: "https://www.facebook.com/csulbvsa/",
-        website: "https://www.csulbvsa.com/",
-        email: "csulbvsa@gmail.com"
+        instagram: "https://www.instagram.com/lbvsa/",
+        email: "csulb.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/CSULB Photos/CSULB Logo.jpg",
@@ -121,7 +116,7 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/CSUN Photos/CSUN Logo.jpg",
-      schoolName: "CSUN VSA",
+      schoolName: "CSU NORTHRIDGE VSA",
       description: "The Vietnamese Student Association (VSA) of California State University, Northridge is a non-profit student organization that aims to provide a safe space for individuals to create a network of support, friendships, and leaderships. We anticipate to educate our peers about the traditions of Vietnam to preserve and create a greater presence at CSUN. By striving to maintain a safe environment, we deliver social connections and cultural parallelisms through interpersonal relationships, outreaches in Asian Pacific Islander and Southeast Asian Communities, and a culture show. VSA aspires to expand the different characteristics of the Vietnamese Culture to create a stronger understanding of who we are, our values and traditions within and beyond the CSUN community.",
       majorEvents: [
         "Cinemania",
@@ -129,9 +124,7 @@ function ActiveMembers(props: Props) {
       ],
       contact: {
         instagram: "https://www.instagram.com/csunvsa/",
-        facebook: "https://www.facebook.com/csunvsa/",
-        website: "https://www.csunvsa.org/",
-        email: "csunvsa@gmail.com"
+        email: "csun.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/CSUN Photos/CSUN Logo.jpg",
@@ -144,7 +137,7 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/CSUSM Photos/CSUSM Logo.jpg",
-      schoolName: "CSUSM VSA",
+      schoolName: "CSU SAN MARCOS VSA",
       description: "The Vietnamese Student Association at California State University San Marcos strives to share and preserve Vietnamese-American culture on campus and in the local community. We also strive to create a safe space for all college students and to ensure the academic success of our members.",
       majorEvents: [
         "Gettin' Hot",
@@ -152,9 +145,7 @@ function ActiveMembers(props: Props) {
       ],
       contact: {
         instagram: "https://www.instagram.com/csusmvsa/",
-        facebook: "https://www.facebook.com/csusmvsa/",
-        website: "https://www.csusmvsa.org/",
-        email: "csusmvsa@gmail.com"
+        email: "csusm.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/CSUSM Photos/CSUSM Logo.jpg",
@@ -167,7 +158,7 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/SDSU Photos/SDSU Logo.jpg",
-      schoolName: "SDSU VSA",
+      schoolName: "SAN DIEGO STATE VSA",
       description: "The mission of the Vietnamese Student Association on the San Diego State University campus is to promote, educate, and preserve the Vietnamese culture. We execute events such as social and cultural celebrations to become an active organization to serve the larger Vietnamese community.",
       majorEvents: [
         "Back to the Jamprov!",
@@ -175,9 +166,8 @@ function ActiveMembers(props: Props) {
       ],
       contact: {
         instagram: "https://www.instagram.com/sdsuvsa/",
-        facebook: "https://www.facebook.com/sdsuvsa/",
-        website: "https://www.sdsuvsa.org/",
-        email: "sdsuvsa@gmail.com"
+        website: "https://www.vsa-sdsu.org/",
+        email: "sdsu.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/SDSU Photos/SDSU Logo.jpg",
@@ -190,7 +180,7 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/UCI Photos/UCI Logo.png",
-      schoolName: "UCI VSA",
+      schoolName: "UC IRVINE VSA",
       description: "Since 1979 the Vietnamese Student Association at the University of California Irvine strives to educate both the student body at UCI and the local community about the Vietnamese American culture. Our organization continually provides students with the opportunity to learn and to participate in community efforts. VSA promotes the Vietnamese culture at UCI through creative and entertaining weekly meetings, as well as by offering a wide range of social and cultural activities geared towards varying member talents and interests. VSA members can partake in various activities such as intramural sports, modern dance, traditional dance, lion dance, choir, acting, and much more. Major events hosted annually include the annual Rose Pageant and Vietnamese Culture Night, open to all students and surrounding communities.",
       majorEvents: [
         "Rose Pageant",
@@ -198,9 +188,8 @@ function ActiveMembers(props: Props) {
         "Vietnamese Culture Night"
       ],
       contact: {
-        instagram: "https://www.instagram.com/ucivsa/",
-        facebook: "https://www.facebook.com/ucivsa/",
-        email: "ucivsa@gmail.com"
+        instagram: "https://www.instagram.com/vsauci/",
+        email: "uci.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/UCI Photos/UCI Logo.png",
@@ -213,7 +202,7 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/UCR Photos/UCR Logo.jpg",
-      schoolName: "UCR VSA",
+      schoolName: "UC RIVERSIDE VSA",
       description: "The Vietnamese Student Association at University of California Riverside aims to build a strong community to promote and preserve the culture of Viet Nam on campus. For the past 34 years that the organization has existed, we have opened arms to and provided a home away from home to many students here at UC Riverside and is open to anyone interested in the Vietnamese culture. In recent years, VSA at UCR aims towards the idea of \"come as friends, stay as family.\"",
       majorEvents: [
         "Viet Idol",
@@ -221,9 +210,7 @@ function ActiveMembers(props: Props) {
       ],
       contact: {
         instagram: "https://www.instagram.com/ucrvsa/",
-        facebook: "https://www.facebook.com/ucrvsa/",
-        website: "https://www.ucrvsa.com/",
-        email: "ucrvsa@gmail.com"
+        email: "ucr.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/UCR Photos/UCR Logo.jpg",
@@ -236,7 +223,7 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/UCSB Photos/UCSB Logo.jpg",
-      schoolName: "UCSB VSA",
+      schoolName: "UC SANTA BARBARA VSA",
       description: "The Vietnamese Student Association at University of California, Santa Barbara strives to build a strong community to preserve and share the Vietnamese heritage among our members and campus. For the past 25 years (est. 1997), we have welcomed countless students into our intimate family and provided a voice for Vietnamese American and Asian American youths here at UCSB. Our organization is open to anyone interested in learning about our Vietnamese culture!",
       majorEvents: [
         "Pho King",
@@ -245,9 +232,8 @@ function ActiveMembers(props: Props) {
       ],
       contact: {
         instagram: "https://www.instagram.com/ucsbvsa/",
-        facebook: "https://www.facebook.com/ucsbvsa/",
-        website: "https://www.ucsbvsa.org/",
-        email: "ucsbvsa@gmail.com"
+        website: "https://www.ucsbvsa.com/",
+        email: "ucsb.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/UCSB Photos/UCSB Logo.jpg",
@@ -260,7 +246,7 @@ function ActiveMembers(props: Props) {
     },
     {
       logo: "/images/about/constituent-schools-and-iccs/UCSD Photos/UCSD Logo.png",
-      schoolName: "UCSD VSA",
+      schoolName: "UC SAN DIEGO VSA",
       description: "The Vietnamese Student Association at UCSD, established in 1977, has grown and progressed into an organization that exposes the Vietnamese culture through academics, social, cultural, and community events. Each year UCSD VSA strives to educate and help its members find an interest in the Vietnamese culture and encourage them to get involved with the community.",
       majorEvents: [
         "La Jolla S'mores Bonfire",
@@ -268,10 +254,9 @@ function ActiveMembers(props: Props) {
         "Vietnamese Culture Night"
       ],
       contact: {
-        instagram: "https://www.instagram.com/ucsdvsa/",
-        facebook: "https://www.facebook.com/ucsdvsa/",
-        website: "https://www.ucsdvsa.org/",
-        email: "ucsdvsa@gmail.com"
+        instagram: "https://www.instagram.com/vsaatucsd/",
+        website: "https://vsaatucsandiego9.wixsite.com/vsaatucsandiego",
+        email: "ucsd.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/UCSD Photos/UCSD Logo.png",
@@ -288,9 +273,8 @@ function ActiveMembers(props: Props) {
       ],
       contact: {
         instagram: "https://www.instagram.com/uscvsa/",
-        facebook: "https://www.facebook.com/uscvsa/",
-        website: "https://www.uscvsa.com/",
-        email: "uscvsa@gmail.com"
+        website: "https://uscvsa.weebly.com/",
+        email: "usc.icc@uvsa.org"
       },
       photos: [
         "/images/about/constituent-schools-and-iccs/USC Photos/USC Logo.jpg",
