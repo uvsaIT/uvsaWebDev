@@ -1,13 +1,14 @@
 import Image from "next/image";
+import Link from "next/link";
 
 function LearnMore() {
     const tiles = [
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Member Schools', href: '' },
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'UVSA Staff', href: '' },
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Our History', href: '' },
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Events', href: '' },
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Alumni Corner', href: '' },
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Support Us', href: '' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Member Schools', href: '/constituent-schools-and-iccs' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'UVSA Staff', href: '/teams' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Our History', href: '/mission-bylaws' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Events', href: '/events' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Alumni Corner', href: '' }, // Add link when page is added
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Support Us', href: '/support' },
     ];
 
     return(
@@ -20,7 +21,7 @@ function LearnMore() {
             <div className="pt-8 grid grid-cols-3 gap-8 gap-y-16">
                 {tiles.map((item, index) => {
                     return (
-                        <a 
+                        <Link 
                             key={index} 
                             href={item.href} 
                             className="relative shadow-[0px_4px_8px_0px_rgba(0,0,0,0.25)] hover:scale-105 duration-300">
@@ -31,7 +32,7 @@ function LearnMore() {
                                 height={295}
                             />
                             <h3 className="absolute inset-0 grid place-items-center mx-auto text-4xl text-white font-bold font-['Bona_Nova_SC']">{item.title}</h3>
-                        </a>
+                        </Link>
                     );
                 })}
             </div>

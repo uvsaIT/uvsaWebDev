@@ -1,6 +1,7 @@
 import React from "react";
 import { CoreValue } from "@/types/corevalue";
 import Image from "next/image";
+import Link from "next/link";
 
 interface CoreValueCardProps {
     profile: CoreValue;
@@ -16,13 +17,20 @@ const CoreValueCard: React.FC<CoreValueCardProps> = ({profile}) => {
                     width={150}
                     height={150}
                 />
+
                 <h2 className='mt-6 text-4xl font-bold font-["Bona_Nova_SC"] text-slate-600'>
                     {profile.name}
                 </h2>
-                <p className='mt-6 text-xl w-[80%] h-40 mx-auto'>{profile.description}</p>
-                <a href={profile.href}>
-                    <p className="text-xl text-[#D75B82] mx-auto">{profile.link}</p>
-                </a>
+
+                <p className='mt-6 text-xl w-[80%] h-40 mx-auto'>
+                    {profile.description}
+                </p>
+
+                <Link href={profile.href}>
+                    <p className="text-xl text-[#D75B82] mx-auto hover:font-bold hover:underline">
+                        {profile.link}
+                    </p>
+                </Link>
             </div>
         </div>
     )

@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 function GetInvolved() {
 	const leftBoxText = [
 		{
@@ -74,22 +76,24 @@ function GetInvolved() {
 						Join us in sustaining UVSA’s mission and programs!
 					</p>
 
-					<button
+					<Link
 						className='w-44 h-12 my-8 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 flex justify-center items-center gap-3.5 text-pink-500 text-xl cursor-pointer
                                     hover:bg-pink-500 hover:text-background transition-colors duration-300'
+						href="/support"
 					>
 						Support Us!
-					</button>
+					</Link>
 
 					<p className='text-xl w-[80%]'>
 						To learn more about becoming a sponsor, please email us
 						at{" "}
-						<a
+						<Link
 							className="text-pink-500 text-xl font-normal font-['Bona_Nova'] underline"
-							href='contact@uvsa.org'
+							href='mailto:contact@uvsa.org'
+							target="_blank"
 						>
 							contact@uvsa.org
-						</a>
+						</Link>
 					</p>
 				</div>
 			</div>
