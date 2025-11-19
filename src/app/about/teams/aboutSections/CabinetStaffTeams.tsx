@@ -22,35 +22,36 @@ function CabinetStaffTeams() {
             page!
             <br />
             <br />
-            <span className="text-slate-600 text-xl font-bold font-['Bona_Nova']">
+            {/* Separated section */}
+            <div className="text-slate-600 text-xl font-bold font-['Bona_Nova'] mt-6">
               Interested in joining a team?
-            </span>{" "}
-            <span className="text-zinc-900 text-xl font-normal font-['Bona_Nova']">
+            </div>
+            <div className="text-zinc-900 text-xl font-normal font-['Bona_Nova']">
               We’re always looking for dedicated volunteers who want to grow,
               collaborate, and make an impact. Whether you’re new to UVSA or a
               returning member, there’s a place for you! Reach out to a current
               staff member to learn more about how to get involved or view our
               open positions{" "}
-            </span>
-            <Link
-              href="#open-positions"
-              className="text-pink-500 text-xl font-bold font-['Bona_Nova'] underline decoration-pink-500/50 underline-offset-2"
-            >
-              here.
-            </Link>
+              <Link
+                href="#open-positions"
+                className="text-pink-500 text-xl font-bold font-['Bona_Nova'] underline decoration-pink-500/50 underline-offset-2"
+              >
+                here.
+              </Link>
+            </div>
           </div>
         </div>
 
         {/* Section headers */}
-        <div className="absolute left-[44px] top-[324px] w-[984px] text-center text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
+        <div className="absolute left-[44px] top-[364px] w-[984px] text-center text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
           General Staff
         </div>
-        <div className="absolute left-[44px] top-[647px] w-[984px] text-center text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
+        <div className="absolute left-[44px] top-[687px] w-[984px] text-center text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
           Event Staff
         </div>
 
         {/* General Staff */}
-        <div className="absolute left-0 top-[382px] grid w-[1072px] grid-cols-4 place-items-center gap-x-[22px]">
+        <div className="absolute left-0 top-[422px] grid w-[1072px] grid-cols-4 place-items-center gap-x-[22px]">
           <TeamCard
             href="/about/constituent-schools-and-iccs"
             imgSrc="/images/about/general-staff/iccs.jpg"
@@ -88,7 +89,7 @@ function CabinetStaffTeams() {
         </div>
 
         {/* Event Staff */}
-        <div className="absolute left-[270px] top-[705px] grid grid-cols-2 gap-x-[22px]">
+        <div className="absolute left-[270px] top-[745px] grid grid-cols-2 gap-x-[22px]">
           <TeamCard
             href="/project-lead" // Change link
             imgSrc="/images/about/general-staff/Project LEAD.jpg"
