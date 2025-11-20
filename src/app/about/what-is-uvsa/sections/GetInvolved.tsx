@@ -59,7 +59,7 @@ function GetInvolved() {
 
 				{/* Right Side */}
 				<div className='relative w-[50%] h-128 flex flex-col items-center bg-gradient-to-b from-amber-500/75 to-70% to-white'>
-					<h3 className="mt-7 text-3xl text-[364E63] font-bold font-['Bona_Nova_SC']">
+					<h3 className="mt-7 text-3xl text-[#364E63] font-bold font-['Bona_Nova_SC']">
 						Donations and Sponsors
 					</h3>
 
@@ -79,7 +79,7 @@ function GetInvolved() {
 					<Link
 						className='w-44 h-12 my-8 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 flex justify-center items-center gap-3.5 text-pink-500 text-xl cursor-pointer
                                     hover:bg-pink-500 hover:text-background transition-colors duration-300'
-						href="/support"
+						href='/support'
 					>
 						Support Us!
 					</Link>
@@ -90,7 +90,7 @@ function GetInvolved() {
 						<Link
 							className="text-pink-500 text-xl font-normal font-['Bona_Nova'] underline"
 							href='mailto:contact@uvsa.org'
-							target="_blank"
+							target='_blank'
 						>
 							contact@uvsa.org
 						</Link>
