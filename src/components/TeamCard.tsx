@@ -4,18 +4,26 @@ import Link from "next/link";
 
 type TeamCardProps = {
   title: React.ReactNode;
-  imgSrc?: string; //  background image
+  imgSrc?: string;
   alt?: string;
-  href?: string; // link URL
+  href?: string;
 };
 
 function TeamCard({ title, imgSrc, alt = "", href }: TeamCardProps) {
+  const amberGradient =
+    "linear-gradient(180deg, rgba(245,158,11,0) 10%, rgba(245,158,11,0.4) 40%, rgba(245,158,11,0.8) 80%)";
+
   const Card = (
     <div
-      className="relative h-56 w-64 overflow-hidden"
-      style={{
-        boxShadow: "0px 2.657px 5.314px 0px rgba(0,0,0,0.25)",
-      }}
+      className="
+    relative w-64 h-56 overflow-hidden
+    shadow-[0px_2.657px_5.314px_rgba(0,0,0,0.25)]
+    transition-all duration-300
+    origin-top-left
+    hover:scale-[1.10]
+    hover:translate-x-[8px] hover:translate-y-[8px]
+    hover:shadow-[0px_4px_14px_rgba(0,0,0,0.28)]
+  "
     >
       {/* Background image */}
       {imgSrc ? (
@@ -23,30 +31,30 @@ function TeamCard({ title, imgSrc, alt = "", href }: TeamCardProps) {
           src={imgSrc}
           alt={alt}
           fill
-          priority={false}
           className="object-cover"
+          priority={false}
         />
       ) : (
         <div className="absolute inset-0 bg-neutral-300" />
       )}
 
-      {/* gradient */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-amber-500/0 via-amber-500/40 to-amber-500/80" />
+      {/* Amber gradient */}
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{ backgroundImage: amberGradient }}
+      />
 
       {/* Title */}
       <div className="absolute inset-0 grid place-items-center text-center">
-        <div className="text-white text-2xl font-bold font-['Bona_Nova_SC'] leading-snug">
+        <p className="text-white text-2xl font-bold font-['Bona_Nova_SC'] leading-snug">
           {title}
-        </div>
+        </p>
       </div>
     </div>
   );
 
   return href ? (
-    <Link
-      href={href}
-      className="block focus:outline-none focus:ring-2 focus:ring-amber-500/60 rounded-sm"
-    >
+    <Link href={href} className="block">
       {Card}
     </Link>
   ) : (

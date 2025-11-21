@@ -69,7 +69,7 @@ function CabinetStaffTeams() {
             title={<>Media Team</>}
           />
           <TeamCard
-            href="/pr-team" // Change link
+            href="/pr-team" // Change link for pr-team page
             imgSrc="/images/about/general-staff/PR Team.jpg"
             title={<>PR Team</>}
           />
@@ -91,12 +91,12 @@ function CabinetStaffTeams() {
         {/* Event Staff */}
         <div className="absolute left-[270px] top-[745px] grid grid-cols-2 gap-x-[22px]">
           <TeamCard
-            href="/project-lead" // Change link
+            href="/project-lead" // Change link for project lead page
             imgSrc="/images/about/general-staff/Project LEAD.jpg"
             title={<>Project LEAD</>}
           />
           <TeamCard
-            href="/tet-fest" // Change link
+            href="/tet-fest" // Change link for tet fest page
             imgSrc="/images/about/general-staff/Tet Festival.jpg"
             title={<>Tết Festival</>}
           />
