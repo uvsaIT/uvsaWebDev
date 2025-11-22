@@ -9,7 +9,7 @@ function CoreValues() {
             image: "/images/about/whatisuvsa/leadership.svg",
             alt: "",
             description: "We represent the diverse and dynamic Vietnamese youth population by encouraging civic engagement and leadership development.",
-            href: "",
+            href: "/support", // Should this redirect to /support or somewhere else?
             link: "Get Involved",
         },
         {
@@ -17,7 +17,7 @@ function CoreValues() {
             image: "/images/about/whatisuvsa/culture.svg",
             alt: "",
             description: "We promote awareness of the Vietnamese culture, language, and history by organizing social, cultural, and educational programs.",
-            href: "",
+            href: "/events",
             link: "Upcoming Events",
         },
         {
@@ -25,7 +25,7 @@ function CoreValues() {
             image: "/images/about/whatisuvsa/community.svg",
             alt: "",
             description: "We bring together leaders to build unity and solidarity among Vietnamese American youth in Southern California.",
-            href: "",
+            href: "/about/constituent-schools-and-iccs",
             link: "Member Schools",
         },
     ];

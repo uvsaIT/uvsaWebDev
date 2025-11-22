@@ -3,9 +3,9 @@ import Link from "next/link";
 
 function LearnMore() {
     const tiles = [
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Member Schools', href: '/constituent-schools-and-iccs' },
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'UVSA Staff', href: '/teams' },
-        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Our History', href: '/mission-bylaws' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Member Schools', href: '/about/constituent-schools-and-iccs' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'UVSA Staff', href: '/about/teams' },
+        { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Our History', href: '/about/mission-bylaws' }, // Change href when history page is added
         { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Events', href: '/events' },
         { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Alumni Corner', href: '' }, // Add link when page is added
         { src: '/images/about/whatisuvsa/ProjectLEADCard.svg', title: 'Support Us', href: '/support' },
