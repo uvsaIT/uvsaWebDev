@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import React, { useState, useEffect, useRef } from 'react'
+import React, { useState, useEffect, useRef } from "react";
 
 type Props = {
   logo?: string;
@@ -16,17 +16,17 @@ type Props = {
     website?: string;
     email?: string;
   };
-}
+};
 
-const ActiveMembersCard = ({ 
+const ActiveMembersCard = ({
   logo,
-  schoolName = 'SCHOOL NAME',
-  description = 'description here description here description here description here description here description here ',
-  buttonText = 'Read More',
-  photoDirectory = '',
+  schoolName = "SCHOOL NAME",
+  description = "description here description here description here description here description here description here ",
+  buttonText = "Read More",
+  photoDirectory = "",
   photos = [],
   majorEvents = [],
-  contact
+  contact,
 }: Props) => {
   const [currentPhotoIndex, setCurrentPhotoIndex] = useState(-1);
   const [isHovering, setIsHovering] = useState(false);
@@ -39,7 +39,7 @@ const ActiveMembersCard = ({
   // Filter out the logo from photos array and add logo at the end
   useEffect(() => {
     if (photos.length > 0 && logo) {
-      const filtered = photos.filter(photo => photo !== logo);
+      const filtered = photos.filter((photo) => photo !== logo);
       setFilteredPhotos([...filtered, logo]);
     }
   }, [photos, logo]);
@@ -72,7 +72,7 @@ const ActiveMembersCard = ({
   useEffect(() => {
     if (isHovering && filteredPhotos.length > 0 && !hasFinished) {
       setCurrentPhotoIndex(0);
-      
+
       const interval = setInterval(() => {
         setCurrentPhotoIndex((prev) => {
           const next = prev + 1;
@@ -94,7 +94,7 @@ const ActiveMembersCard = ({
   const handleCardClick = (e: React.MouseEvent) => {
     // Prevent toggling when clicking on links or inside links
     const target = e.target as HTMLElement;
-    const isLink = target.tagName === 'A' || target.closest('a');
+    const isLink = target.tagName === "A" || target.closest("a");
     if (isLink) {
       return;
     }
@@ -104,55 +104,57 @@ const ActiveMembersCard = ({
   return (
     <div className="w-full max-w-[396px] bg-white relative">
       {/* Fixed height container when collapsed */}
-      <div 
+      <div
         className="relative overflow-hidden transition-all duration-500 ease-in-out cursor-pointer"
         style={{
-          height: isExpanded ? `${contentHeight + 80}px` : '466px'
+          height: isExpanded ? `${contentHeight + 80}px` : "466px",
         }}
         onClick={handleCardClick}
       >
-        <div 
+        <div
           ref={contentRef}
           className="pl-8 pr-8 pb-8"
           style={{
-            scrollbarWidth: 'thin',
+            scrollbarWidth: "thin",
           }}
         >
           {/* Logo/Image Container with hover carousel */}
-          <div 
+          <div
             className="w-full h-72 relative overflow-hidden mb-3 bg-white"
             onMouseEnter={() => setIsHovering(true)}
             onMouseLeave={() => setIsHovering(false)}
           >
             {/* Logo - shown when currentPhotoIndex is -1 */}
             {logo && (
-              <img 
-                src={logo} 
+              <img
+                src={logo}
                 alt={schoolName}
                 className="absolute inset-0 w-full h-full object-contain pt-4"
                 style={{
                   opacity: currentPhotoIndex === -1 ? 1 : 0,
-                  transition: 'opacity 1000ms ease-in-out',
-                  pointerEvents: currentPhotoIndex === -1 ? 'auto' : 'none'
+                  transition: "opacity 1000ms ease-in-out",
+                  pointerEvents: currentPhotoIndex === -1 ? "auto" : "none",
                 }}
               />
             )}
-            
+
             {/* Carousel photos */}
-            {filteredPhotos.length > 0 && filteredPhotos.map((photo, index) => (
-              <img 
-                key={index}
-                src={photo} 
-                alt={`${schoolName} photo ${index + 1}`}
-                className="absolute inset-0 w-full h-full object-contain"
-                style={{
-                  opacity: currentPhotoIndex === index ? 1 : 0,
-                  transition: 'opacity 1000ms ease-in-out',
-                  pointerEvents: currentPhotoIndex === index ? 'auto' : 'none'
-                }}
-              />
-            ))}
-            
+            {filteredPhotos.length > 0 &&
+              filteredPhotos.map((photo, index) => (
+                <img
+                  key={index}
+                  src={photo}
+                  alt={`${schoolName} photo ${index + 1}`}
+                  className="absolute inset-0 w-full h-full object-contain"
+                  style={{
+                    opacity: currentPhotoIndex === index ? 1 : 0,
+                    transition: "opacity 1000ms ease-in-out",
+                    pointerEvents:
+                      currentPhotoIndex === index ? "auto" : "none",
+                  }}
+                />
+              ))}
+
             {/* Placeholder if no images */}
             {!logo && filteredPhotos.length === 0 && (
               <div className="absolute inset-0 w-full h-full bg-gray-300 flex items-center justify-center">
@@ -160,26 +162,29 @@ const ActiveMembersCard = ({
               </div>
             )}
           </div>
-          
+
           {/* School Name */}
           <h3 className='text-[#364E63] text-xl font-bold font-["Bona_Nova_SC"] text-left uppercase mb-2 leading-tight'>
             {schoolName}
           </h3>
-          
+
           {/* Description */}
-          <p className="w-full text-left text-zinc-900 text-[18px] font-normal font-['Bona_Nova'] leading-relaxed mb-4 break-words whitespace-normal">
+          <p className="w-full text-left text-[#191919] text-[18px] font-normal font-['Bona_Nova'] leading-relaxed mb-4 break-words whitespace-normal">
             {description}
           </p>
 
           {/* Major Events Section */}
           {majorEvents && majorEvents.length > 0 && (
             <div className="mb-4">
-              <h4 className="text-zinc-900 text-base font-bold font-['Bona_Nova'] mb-2">
+              <h4 className="text-[#191919] text-base font-bold font-['Bona_Nova'] mb-2">
                 Major Events
               </h4>
               <ul className="list-none">
                 {majorEvents.map((event, index) => (
-                  <li key={index} className="text-zinc-900 text-md font-normal font-['Bona_Nova'] mb-1">
+                  <li
+                    key={index}
+                    className="text-[#191919] text-md font-normal font-['Bona_Nova'] mb-1"
+                  >
                     • {event}
                   </li>
                 ))}
@@ -196,51 +201,85 @@ const ActiveMembersCard = ({
               <ul className="list-none">
                 {contact.instagram && (
                   <li className="text-md font-normal font-['Bona_Nova'] mb-1 py-0.5">
-                    • <a href={contact.instagram} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline" onClick={(e) => e.stopPropagation()}>Instagram</a>
+                    •{" "}
+                    <a
+                      href={contact.instagram}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-500 underline"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      Instagram
+                    </a>
                   </li>
                 )}
                 {contact.facebook && (
                   <li className="text-md font-normal font-['Bona_Nova'] mb-1 py-0.5">
-                    • <a href={contact.facebook} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline" onClick={(e) => e.stopPropagation()}>Facebook</a>
+                    •{" "}
+                    <a
+                      href={contact.facebook}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-500 underline"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      Facebook
+                    </a>
                   </li>
                 )}
                 {contact.website && (
                   <li className="text-md font-normal font-['Bona_Nova'] mb-1 py-0.5">
-                    • <a href={contact.website} target="_blank" rel="noopener noreferrer" className="text-pink-500 underline" onClick={(e) => e.stopPropagation()}>Website</a>
+                    •{" "}
+                    <a
+                      href={contact.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-pink-500 underline"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      Website
+                    </a>
                   </li>
                 )}
                 {contact.email && (
                   <li className="text-md font-normal font-['Bona_Nova'] mb-1 py-0.5">
-                    • <a href={`mailto:${contact.email}`} className="text-pink-500 underline" onClick={(e) => e.stopPropagation()}>Email</a>
+                    •{" "}
+                    <a
+                      href={`mailto:${contact.email}`}
+                      className="text-pink-500 underline"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      Email
+                    </a>
                   </li>
                 )}
               </ul>
             </div>
           )}
         </div>
-        
+
         {/* Gradient overlay at bottom of card */}
-        <div 
+        <div
           className="absolute bottom-0 left-0 right-0 h-[30%] pointer-events-none transition-opacity duration-500"
           style={{
-            background: 'linear-gradient(to bottom, transparent, white)',
-            opacity: isExpanded ? 0 : 1
+            background: "linear-gradient(to bottom, transparent, white)",
+            opacity: isExpanded ? 0 : 1,
           }}
         />
-        <div 
+        <div
           className="absolute bottom-0 left-0 right-0 h-[10%] bg-white transition-opacity duration-500"
           style={{
-            opacity: isExpanded ? 0 : 1
+            opacity: isExpanded ? 0 : 1,
           }}
         />
-        
+
         {/* Read More/Read Less Button - Absolute positioned at bottom */}
-        <div className="absolute bottom-2 left-4 text-pink-500 text-lg font-normal font-['Bona_Nova'] pointer-events-none">
-          {isExpanded ? 'Read Less' : buttonText}
+        <div className="absolute bottom-2 left-4 text-[#D75B82] text-lg font-normal font-['Bona_Nova'] pointer-events-none">
+          {isExpanded ? "Read Less" : buttonText}
         </div>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default ActiveMembersCard
+export default ActiveMembersCard;
