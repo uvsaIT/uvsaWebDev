@@ -13,7 +13,7 @@ const ICCProfileCard: React.FC<ICCProfileCardProps> = ({ iccprofile }) => {
         <img
         src={iccprofile.imageURL}
         alt={iccprofile.name}
-        className="w-full h-full object-cover"
+        className="w-full h-full object-cover object-center"
         />
       </div>
     
