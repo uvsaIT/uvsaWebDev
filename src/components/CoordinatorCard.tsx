@@ -1,6 +1,7 @@
 "use client";
-import React, { useState } from "react";
 
+import React, { useState } from "react";
+import Image from "next/image";
 
 type CoordinatorCardProps = {
   name: string;
@@ -19,15 +20,14 @@ function CoordinatorCard({
   photo,
   description,
 }: CoordinatorCardProps) {
-
   const [isFlipped, setIsFlipped] = useState(false);
 
   return (
     <div
       className="group [perspective:1100px] w-52 h-80 cursor-pointer"
-      onClick={() => setIsFlipped((prev) => !prev)}   // Click Behavior
+      onClick={() => setIsFlipped((prev) => !prev)}
     >
-      {/* Flip Wrapper */}
+      {/* Flip Card Wrapper */}
       <div
         className={`
           relative w-full h-full transition-transform duration-700
@@ -35,7 +35,7 @@ function CoordinatorCard({
           ${isFlipped ? "[transform:rotateY(180deg)]" : ""}
         `}
       >
-        {/* Front Card */}
+        {/* Front Card*/}
         <div
           className="
             absolute inset-0 w-52 h-80 overflow-hidden
@@ -44,11 +44,13 @@ function CoordinatorCard({
             rounded-tl-[44px] rounded-br-[44px]
           "
         >
-          {/* Photo */}
-          <img
+          {/* Image */}
+          <Image
             src={photo}
             alt={name}
-            className="absolute inset-0 h-full w-full object-cover"
+            fill
+            sizes="208px"
+            className="object-cover"
           />
 
           {/* Amber gradient */}
@@ -82,14 +84,13 @@ function CoordinatorCard({
         >
           <div className="w-48 mx-auto text-white font-['Bona_Nova'] text-base leading-snug text-left">
 
-            {/* Full title */}
+            {/* Full Title */}
             <p className="font-bold mb-3">{roleFull}</p>
 
-            {/* Back Text Body */}
+            {/* Description */}
             <p className="font-normal whitespace-pre-line text-[0.8rem]">
               {description}
             </p>
-
           </div>
         </div>
       </div>

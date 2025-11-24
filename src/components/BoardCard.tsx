@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 
 type BoardCardProps = {
   name: string;
@@ -23,7 +24,7 @@ function BoardCard({
 
   return (
     <div
-      className="group [perspective:1100px] w-60 h-90 cursor-pointer"
+      className="group [perspective:1100px] w-60 h-89 cursor-pointer"
       onClick={() => setFlipped(!flipped)}
     >
       <div
@@ -44,12 +45,16 @@ function BoardCard({
             shadow-[0px_2px_6px_rgba(0,0,0,0.25)]
           "
         >
-          <img
+          <Image
             src={imgSrc}
             alt={name}
-            className="absolute inset-0 w-full h-full object-cover"
+            fill
+            sizes="240px"
+            className="object-cover"
+            priority={false}
           />
 
+          {/* Red gradient */}
           <div
             className="absolute inset-0 pointer-events-none"
             style={{
@@ -58,6 +63,7 @@ function BoardCard({
             }}
           />
 
+          {/* Text */}
           <div className="absolute bottom-2 left-3 right-3 text-white font-['Bona_Nova'] text-[17px]">
             <p className="font-bold leading-tight">{name}</p>
             <p className="leading-tight">{roleShort}</p>
@@ -80,6 +86,7 @@ function BoardCard({
         >
           <div className="text-white font-['Bona_Nova'] text-base leading-snug text-left">
             <p className="font-bold mb-2">{roleFull}</p>
+
             <p className="whitespace-pre-line">{description}</p>
           </div>
         </div>
