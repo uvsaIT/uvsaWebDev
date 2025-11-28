@@ -119,10 +119,18 @@
 }
 
 @layer base {
-	* {
-		@apply border-border outline-ring/50;
-	}
-	body {
-		@apply bg-background text-foreground;
-	}
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Bona Nova';
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Bona Nova', serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bona Nova SC', serif;
+  }
 }

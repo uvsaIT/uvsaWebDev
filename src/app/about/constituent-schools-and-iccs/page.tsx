@@ -8,7 +8,7 @@ type Props = {};
 
 function ConstituentSchools(props: Props) {
 	return (
-		<div className='bg-orange-50'>
+		<div className='bg-[#FFF9F3]'>
 			<MemberSchoolsHero />
 			<ActiveMembers />
 			<MeetOurICCs />
