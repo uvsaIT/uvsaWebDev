@@ -7,9 +7,9 @@ import "@react-pdf-viewer/core/lib/styles/index.css";
 const PdfViewer = () => {
 	return (
 		<Worker workerUrl='https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js'>
-			<div className='h-[750px] w-[600px] border-[24px] border-[#364E63] rounded-lg shadow-sm overflow-auto'>
+			<div className='h-[800px] w-[650px] border-[24px] border-[#364E63] rounded-lg shadow-sm overflow-auto'>
 				<Viewer
-					fileUrl='/pdfs/temp.pdf'
+					fileUrl='/pdfs/Bylaws of UVSA.pdf'
 					defaultScale={SpecialZoomLevel.PageFit}
 				/>
 			</div>
