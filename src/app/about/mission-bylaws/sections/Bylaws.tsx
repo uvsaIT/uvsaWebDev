@@ -27,21 +27,21 @@ const Bylaws = () => {
 				/>
 				<a
 					className='text-[20px] text-[#D75B82] mb-4 hover:underline cursor-pointer'
-					href='/pdfs/temp.pdf'
+					href='/pdfs/Bylaws of UVSA.pdf'
 					target='_blank'
 				>
 					Printable Version (Current - 2025)
 				</a>
 				<a
 					className='text-[20px] text-[#D75B82] mb-4 hover:underline cursor-pointer'
-					href='/pdfs/temp2.pdf'
+					href='https://docs.google.com/document/d/1AB6u2afsVavpYHhFYAcnRgNVjlUJfur5PJVDh10lxbo/edit?tab=t.0'
 					target='_blank'
 				>
 					Original ByLaws (1982)
 				</a>
 				<a
 					className='text-[20px] text-[#D75B82] mb-4 hover:underline cursor-pointer'
-					href='/pdfs/temp3.pdf'
+					href='https://docs.google.com/document/d/1-caBf_fnT2PdcBML8Ig-gnlNy3bZpsMG4j-d56rnu60/edit?tab=t.0'
 					target='_blank'
 				>
 					Updated ByLaws (2000)
