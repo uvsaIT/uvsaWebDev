@@ -8,7 +8,7 @@ const Footer = (props: Props) => {
   return (
     <footer className="w-full h-96 bg-slate-600 flex flex-col justify-center items-center relative">
       {/* Content wrapper */}
-      <div className="flex justify-between items-start w-[80%] max-w-[1200px]">
+      <div className="flex flex-col md:flex-row justify-between items-center md:items-start w-[90%] max-w-[1200px] gap-12">
         {/* Subscribe section */}
         <div className="flex flex-col justify-start items-center gap-6">
           <div className="text-white text-2xl font-bold font-['Bona_Nova_SC'] leading-[56px] text-center">
