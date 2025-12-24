@@ -4,6 +4,8 @@ import HomeAbout from "./home-sections/HomeAbout";
 import HomeStats from "./home-sections/HomeStats";
 import HomeInitiative from "./home-sections/HomeInitiative";
 import HomeSupport from "./home-sections/HomeSupport";
+import HomeDirectory from "./home-sections/HomeDirectory";
+import HomeTestimonials from "./home-sections/HomeTestimonials";
 
 export default function Home() {
   return (
@@ -15,7 +17,7 @@ export default function Home() {
       />
 
       {/* Wrapper for vertical spacing */}
-      <div className="flex flex-col gap-12 md:gap-48">
+      <div className="flex flex-col gap-12 md:gap-48 pb-[500px]">
         <HomeAbout />
         <HomeStats 
           bgSrc="/images/homepage/home-banner.jpg"
@@ -24,7 +26,11 @@ export default function Home() {
         />
         <HomeInitiative />
         <HomeSupport />
+        <HomeDirectory />
+        {/* add the events component here */}
+        <HomeTestimonials />
       </div>
     </>
   );
 }
+ 
