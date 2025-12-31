@@ -1,10 +1,10 @@
 function Introduction() {
 	return (
-		<div className='relative mt-52 justify-center items-center flex flex-col text-center text-black'>
-			<h1 className='text-8xl text-[#9C0400] font-bold font-["Bona_Nova_SC"]'>
+		<div className='relative w-full mt-52 justify-center items-center flex flex-col text-center text-black'>
+			<h1 className='text-5xl lg:text-8xl text-[#9C0400] font-bold font-["Bona_Nova_SC"]'>
 				WHAT IS UVSA?
 			</h1>
-			<p className='mt-6 text-2xl lg:w-[808px]'>
+			<p className='mt-6 text-xl lg:text-2xl lg:w-[808px]'>
 				The{" "}
 				<span className='font-bold'>
 					Union of Vietnamese Student Associations

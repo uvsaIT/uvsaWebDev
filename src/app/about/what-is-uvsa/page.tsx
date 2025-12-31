@@ -7,7 +7,7 @@ import LearnMore from "./sections/LearnMore";
 
 export default function WhatIsUVSA() {
 	return (
-		<div className='w-full flex flex-col justify-center items-center bg-[#FFF9F3] font-["Bona_Nova"] overflow-hidden'>
+		<div className='w-full flex flex-col justify-center items-center bg-[#FFF9F3] font-["Bona_Nova"] overflow-hidden px-6 lg:px-0'>
 			<Introduction />
 			<Collage />
 			<CoreValues />
