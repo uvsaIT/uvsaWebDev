@@ -5,6 +5,7 @@ import HomeStats from "./home-sections/HomeStats";
 import HomeInitiative from "./home-sections/HomeInitiative";
 import HomeSupport from "./home-sections/HomeSupport";
 import HomeDirectory from "./home-sections/HomeDirectory";
+import HomeEvents from "./home-sections/HomeEvents";
 import HomeTestimonials from "./home-sections/HomeTestimonials";
 
 export default function Home() {
@@ -26,8 +27,8 @@ export default function Home() {
         />
         <HomeInitiative />
         <HomeSupport />
+        <HomeEvents />
         <HomeDirectory />
-        {/* add the events component here */}
         <HomeTestimonials />
       </div>
     </>
