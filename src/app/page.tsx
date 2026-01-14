@@ -12,16 +12,28 @@ export default function Home() {
   return (
     <>
       <HomeBanner
-        bgSrc="/images/about/webdev-team/webdev-banner.jpg"
+        bgSrc="/images/shared/staff banner.jpg" // place holder
         focalX={50}
         focalY={30}
       />
 
-      {/* Wrapper for vertical spacing */}
-      <div className="flex flex-col gap-12 md:gap-48 pb-[500px]">
+        {/* Wrapper for vertical spacing */}
+            <div className="flex flex-col gap-12 md:gap-48 pb-48 md:pb-64 relative">
+              {/* Lotus decoration */}
+              <div className="absolute right-4 md:right-20 lg:right-28 top-[50px] md:top-[40px] lg:top-[25px] w-74 md:w-90 lg:w-120 h-auto pointer-events-none z-0 hidden lg:block">
+                <Image
+                  src="/images/home/lotus.png"
+                  alt=""
+                  width={320}
+                  height={800}
+                  className="w-full h-auto"
+                  priority={false}
+                />
+              </div>
+
         <HomeAbout />
         <HomeStats 
-          bgSrc="/images/homepage/home-banner.jpg"
+          bgSrc="/images/shared/staff banner.jpg"
           focalX={50}
           focalY={25}
         />
@@ -34,4 +46,3 @@ export default function Home() {
     </>
   );
 }
- 

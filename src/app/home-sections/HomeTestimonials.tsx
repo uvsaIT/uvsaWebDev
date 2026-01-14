@@ -1,8 +1,9 @@
 import React from "react";
+import Image from "next/image";
 
 const Card = ({ title, description }: { title: string; description: string }) => {
   return (
-    <div className="w-[772px] mx-auto px-10 py-7 bg-stone-50 rounded-tl-[50px] rounded-tr-[1px] rounded-bl-[1px] rounded-br-[50px] shadow-[0px_0px_4px_4px_rgba(241,149,22,0.25)] outline outline-2 outline-offset-[-2px] outline-amber-500 flex flex-col justify-start items-start gap-3 overflow-hidden">
+    <div className="w-full max-w-[772px] mx-auto px-10 py-7 bg-stone-50 rounded-tl-[50px] rounded-tr-[1px] rounded-bl-[1px] rounded-br-[50px] shadow-[0px_0px_4px_4px_rgba(241,149,22,0.25)] outline outline-2 outline-offset-[-2px] outline-amber-500 flex flex-col justify-start items-start gap-3 overflow-hidden relative z-10">
       
       {/* Title */}
       <div className="text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
@@ -20,19 +21,52 @@ const Card = ({ title, description }: { title: string; description: string }) =>
 const HomeTestimonials = () => {
   return (
     <div className="mt-16 flex flex-col gap-6">
-        <div className="text-center justify-start text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">TESTIMONIALS</div>
+      <div className="text-center justify-start text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">
+        TESTIMONIALS
+      </div>
+      
+      {/* First card with top left fan */}
+      <div className="relative w-full max-w-[772px] mx-auto">
+        <div className="absolute left-0 top-0 -translate-x-[50%] -translate-y-[60%] w-48 sm:w-56 md:w-64 lg:w-80 xl:w-96 h-auto pointer-events-none z-0">
+          <Image
+            src="/images/home/fan.png"
+            alt=""
+            width={400}
+            height={250}
+            className="w-full h-auto"
+            priority={false}
+          />
+        </div>
+        
+        <Card
+          title="Post Title"
+          description="Post Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. "
+        />
+      </div>
+      
       <Card
         title="Post Title"
         description="Post Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. "
       />
-      <Card
-        title="Post Title"
-        description="Post Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. "
-      />
-      <Card
-        title="Post Title"
-        description="Post Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. "
-      />
+      
+      {/* Last card with bottom right fan */}
+      <div className="relative w-full max-w-[772px] mx-auto">
+        <div className="absolute right-0 bottom-0 translate-x-[60%] translate-y-[60%] w-48 sm:w-56 md:w-64 lg:w-80 xl:w-96 h-auto pointer-events-none z-0 rotate-35">
+          <Image
+            src="/images/home/fan.png"
+            alt=""
+            width={400}
+            height={250}
+            className="w-full h-auto"
+            priority={false}
+          />
+        </div>
+        
+        <Card
+          title="Post Title"
+          description="Post Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. "
+        />
+      </div>
     </div>
   );
 };
