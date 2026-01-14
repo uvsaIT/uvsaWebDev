@@ -3,7 +3,7 @@ import React from "react";
 
 const HomeSupport = () => {
   return (
-    <div className="flex flex-col items-center mt-8 sm:mt-12 md:mt-16 px-4 md:px-0">
+    <div className="relative flex flex-col items-center mt-8 sm:mt-12 md:mt-16 px-4 md:px-0">
       {/* Orange box */}
       <div className="w-full md:w-[1064px] md:h-[505px] bg-[#F39F2D] flex flex-col items-center px-4 sm:px-6 md:px-6 py-8 sm:py-10 md:py-10 text-center">
         {/* Heading */}
@@ -45,6 +45,23 @@ const HomeSupport = () => {
         src="/images/home/Lanterns.png"
         alt="Support Decorative"
         className="mt-0 w-full md:w-auto h-auto"
+      />
+
+      {/* Ribbons/Strokes in the background */}
+      <img 
+        src="/images/home/VerticalRedStroke.svg"
+        alt="Red Stroke"
+        className="absolute mt-[-935px] z-[-5] left-0"
+      />
+      <img 
+        src="/images/home/VerticalYellowStroke.svg"
+        alt="Red Stroke"
+        className="absolute mt-[-800px] z-[-5] left-0"
+      />
+      <img 
+        src="/images/home/VerticalOrangeStroke.svg"
+        alt="Red Stroke"
+        className="absolute mt-[-890px] z-[-5] left-0"
       />
     </div>
   );

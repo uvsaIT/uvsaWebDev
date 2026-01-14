@@ -1,5 +1,8 @@
 import React from "react";
 import Image from "next/image";
+import HorizontalRedStroke from "/public/images/home/HorizontalRedStroke.svg";
+import HorizontalYellowStroke from "/public/images/home/HorizontalYellowStroke.svg";
+import HorizontalOrangeStroke from "/public/images/home/HorizontalOrangeStroke.svg";
 
 const Card = ({ title, description }: { title: string; description: string }) => {
   return (
@@ -20,7 +23,7 @@ const Card = ({ title, description }: { title: string; description: string }) =>
 
 const HomeTestimonials = () => {
   return (
-    <div className="mt-16 flex flex-col gap-6">
+    <div className="relative mt-16 mb-40 flex flex-col gap-6">
       <div className="text-center justify-start text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">
         TESTIMONIALS
       </div>
@@ -66,6 +69,25 @@ const HomeTestimonials = () => {
           title="Post Title"
           description="Post Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. "
         />
+      </div>
+
+      {/* Background Strokes; images are imported locally to retain original dimensions */}
+      <div className="relative w-full">
+        <Image 
+        src={HorizontalRedStroke}
+        alt=""
+        className="absolute mt-[-230px] z-[-5]"
+      />
+      <Image 
+        src={HorizontalYellowStroke}
+        alt=""
+        className="absolute mt-[-210px] z-[-5]"
+      />
+      <Image 
+        src={HorizontalOrangeStroke}
+        alt=""
+        className="absolute mt-[-205px] z-[-5]"
+      />
       </div>
     </div>
   );
