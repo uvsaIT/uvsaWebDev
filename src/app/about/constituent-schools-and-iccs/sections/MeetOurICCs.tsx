@@ -4,6 +4,18 @@ import { ICCProfile } from "@/types/iccprofile";
 
 const iccProfiles: ICCProfile[] = [
   {
+    imageURL: "/images/icc-profiles/vuong-mai-csulb-icc.png",
+    name: "Vuong Mai**",
+    school: "CSU Long Beach",
+    email: "cslub.icc@uvsa.org"
+  },
+  {
+    imageURL: "/images/icc-profiles/theo-truong-usc-icc.png",
+    name: "Theo Truong*",
+    school: "USC",
+    email: "usc.icc@uvsa.org",
+  },
+  {
     imageURL: "/images/icc-profiles/tri-an-pham-cpslo-icc.png",
     name: "Tri-An Pham",
     school: "Cal Poly San Luis Obispo",
@@ -38,18 +50,6 @@ const iccProfiles: ICCProfile[] = [
     name: "Jean-Luc Nguyen",
     school: "CSU Fullerton",
     email: "csuf.icc@uvsa.org",
-  },
-  {
-    imageURL: "/images/icc-profiles/solavi-seng-csuf-icc.png",
-    name: "Solavi Seng",
-    school: "CSU Fullerton",
-    email: "csuf.icc@uvsa.org",
-  },
-  {
-    imageURL: "/images/icc-profiles/vuong-mai-csulb-icc.png",
-    name: "Vuong Mai",
-    school: "CSU Long Beach",
-    email: "cslub.icc@uvsa.org"
   },
   {
     imageURL: "/images/icc-profiles/adrian-huynh-csun-icc.png",
@@ -141,12 +141,6 @@ const iccProfiles: ICCProfile[] = [
     school: "USC",
     email: "usc.icc@uvsa.org",
   },
-  {
-    imageURL: "/images/icc-profiles/theo-truong-usc-icc.png",
-    name: "Theo Truong",
-    school: "USC",
-    email: "usc.icc@uvsa.org",
-  },
 ];
 
 type Props = {}
@@ -167,10 +161,19 @@ function MeetOurICCs(props: Props) {
         </div>
 
       {/* Profiles Grid */}
-			<div className='max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-16 my-20 px-4'>
-				{iccProfiles.map((profile, index) => (
-					<ICCProfileCard key={index} iccprofile={profile} />
-				))}
+			<div className='max-w-[1440px] mx-auto my-20 px-4'>
+				<div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-16'>
+					{iccProfiles.slice(0, 20).map((profile, index) => (
+						<ICCProfileCard key={index} iccprofile={profile} />
+					))}
+				</div>
+        
+      {/* Last row */}
+				<div className='grid grid-cols-3 gap-8 mt-16 justify-items-center max-w-[1100px] mx-auto'>
+					{iccProfiles.slice(20).map((profile, index) => (
+						<ICCProfileCard key={index + 20} iccprofile={profile} />
+					))}
+				</div>
 			</div>
 
     </>

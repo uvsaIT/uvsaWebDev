@@ -25,7 +25,7 @@ const ICCProfileCard: React.FC<ICCProfileCardProps> = ({ iccprofile }) => {
         {iccprofile.school}
       </div>
 
-      <div className="self-stretch text-center justify-start text-black text-2xl font-normal font-['Inter']">
+      <div className="self-stretch text-center justify-start text-black text-2xl font-normal italic font-['Inter']">
         {iccprofile.email}
       </div>
     </div>
