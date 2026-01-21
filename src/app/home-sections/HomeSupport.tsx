@@ -51,17 +51,17 @@ const HomeSupport = () => {
       <img 
         src="/images/home/VerticalRedStroke.svg"
         alt="Red Stroke"
-        className="absolute mt-[-935px] z-[-5] left-0"
+        className="absolute mt-[-935px] z-[-5] left-0 w-screen max-w-none"
       />
       <img 
         src="/images/home/VerticalYellowStroke.svg"
-        alt="Red Stroke"
-        className="absolute mt-[-800px] z-[-5] left-0"
+        alt="Yellow Stroke"
+        className="absolute mt-[-800px] z-[-5] left-0 w-screen max-w-none"
       />
       <img 
         src="/images/home/VerticalOrangeStroke.svg"
-        alt="Red Stroke"
-        className="absolute mt-[-890px] z-[-5] left-0"
+        alt="Orange Stroke"
+        className="absolute mt-[-890px] z-[-5] left-0 w-screen max-w-none"
       />
     </div>
   );

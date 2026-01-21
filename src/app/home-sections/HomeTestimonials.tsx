@@ -71,23 +71,23 @@ const HomeTestimonials = () => {
         />
       </div>
 
-      {/* Background Strokes; images are imported locally to retain original dimensions */}
+    {/* Background Strokes; images are imported locally to retain original dimensions */}
       <div className="relative w-full">
         <Image 
-        src={HorizontalRedStroke}
-        alt=""
-        className="absolute mt-[-230px] z-[-5]"
-      />
-      <Image 
-        src={HorizontalYellowStroke}
-        alt=""
-        className="absolute mt-[-210px] z-[-5]"
-      />
-      <Image 
-        src={HorizontalOrangeStroke}
-        alt=""
-        className="absolute mt-[-205px] z-[-5]"
-      />
+          src={HorizontalRedStroke}
+          alt=""
+          className="absolute mt-[-230px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
+        />
+        <Image 
+          src={HorizontalYellowStroke}
+          alt=""
+          className="absolute mt-[-210px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
+        />
+        <Image 
+          src={HorizontalOrangeStroke}
+          alt=""
+          className="absolute mt-[-205px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
+        />
       </div>
     </div>
   );
