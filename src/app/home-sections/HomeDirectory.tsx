@@ -1,12 +1,15 @@
 import React from "react";
+import Link from "next/link";
 
-const Card = ({ image, text }) => {
+const Card = ({ image, text, link }) => {
   return (
-    <div
+    <Link
+      href={link}
       className="
         relative h-[500px] overflow-hidden group
         flex-[1] hover:flex-[2]
         transition-[flex-grow] duration-700 ease-out
+        cursor-pointer
       "
     >
       {/* Background image */}
@@ -23,10 +26,12 @@ const Card = ({ image, text }) => {
       <div
         className="
           absolute inset-0
-          bg-gradient-to-b from-amber-500/0 to-amber-500
           transition-transform duration-700 ease-out
           group-hover:translate-y-40
         "
+        style={{
+          background: 'linear-gradient(to bottom, transparent 0%, #F19516 100%)'
+        }}
       />
 
       {/* Centered text */}
@@ -42,7 +47,7 @@ const Card = ({ image, text }) => {
       >
         {text}
       </div>
-    </div>
+    </Link>
   );
 };
 
@@ -54,14 +59,17 @@ const HomeDirectory = () => {
         <Card
           image="/images/about/general-staff/Tet Festival.jpg"
           text="Project Lead"
+          link="/events"
         />
         <Card
           image="/images/about/general-staff/Tet Festival.jpg"
           text="Tết Festival"
+          link="/events"
         />
         <Card
           image="/images/about/general-staff/Tet Festival.jpg"
           text="School Events"
+          link="/events"
         />
       </div>
     </div>

@@ -8,13 +8,13 @@ const HomeAbout = () => {
 
       {/* Section title */}  
       <div className="relative inline-block mx-auto z-10">
-        <h2 className="text-center text-lime-700 text-3xl sm:text-4xl font-bold font-['Bona_Nova_SC']">
+        <h2 className="text-center text-[#587432] text-3xl sm:text-4xl font-bold font-['Bona_Nova_SC']">
           ABOUT US
         </h2>
       </div>
 
       {/* Main paragraph */}
-      <div className="w-full max-w-[816px] text-lg sm:text-xl md:text-2xl font-['Bona_Nova'] text-zinc-900 leading-relaxed text-center mt-4 sm:mt-6 relative z-10 px-4">
+      <div className="w-full max-w-[816px] text-lg sm:text-xl md:text-2xl font-['Bona_Nova'] text-[#191919] leading-relaxed text-center mt-4 sm:mt-6 relative z-10 px-4">
         <span className="font-normal">The</span>
         <span className="font-bold"> Union of Vietnamese Student Associations</span>
         <span className="font-normal">
@@ -28,7 +28,7 @@ const HomeAbout = () => {
       <div className="relative z-10">
         <Link
           href="/about/what-is-uvsa"
-          className="w-40 h-11 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 text-pink-500 hover:bg-pink-500 hover:text-white transition-colors duration-300 inline-flex justify-center items-center gap-3.5 cursor-pointer text-lg sm:text-xl"
+          className="w-40 h-11 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-[#D75B82] text-[#D75B82] hover:bg-[#D75B82] hover:text-[#FFF9F3] transition-colors duration-300 inline-flex justify-center items-center gap-3.5 cursor-pointer text-lg sm:text-xl"
         >
           Learn More
         </Link>

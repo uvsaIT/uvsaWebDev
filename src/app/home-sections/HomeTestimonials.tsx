@@ -6,15 +6,15 @@ import HorizontalOrangeStroke from "/public/images/home/HorizontalOrangeStroke.s
 
 const Card = ({ title, description }: { title: string; description: string }) => {
   return (
-    <div className="w-full max-w-[772px] mx-auto px-10 py-7 bg-stone-50 rounded-tl-[50px] rounded-tr-[1px] rounded-bl-[1px] rounded-br-[50px] shadow-[0px_0px_4px_4px_rgba(241,149,22,0.25)] outline outline-2 outline-offset-[-2px] outline-amber-500 flex flex-col justify-start items-start gap-3 overflow-hidden relative z-10">
+    <div className="w-full max-w-[772px] mx-auto px-10 py-7 bg-stone-50 rounded-tl-[50px] rounded-tr-[1px] rounded-bl-[1px] rounded-br-[50px] shadow-[0px_0px_4px_4px_rgba(241,149,22,0.25)] outline outline-2 outline-offset-[-2px] outline-[#F19516] flex flex-col justify-start items-start gap-3 overflow-hidden relative z-10">
       
       {/* Title */}
-      <div className="text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
+      <div className="text-[#364E63] text-3xl font-bold font-['Bona_Nova_SC']">
         {title}
       </div>
       
       {/* Description */}
-      <div className="text-black text-xl font-normal font-['Bona_Nova']">
+      <div className="text-[#000000] text-xl font-normal font-['Bona_Nova']">
         {description}
       </div>
     </div>
@@ -76,17 +76,17 @@ const HomeTestimonials = () => {
         <Image 
           src={HorizontalRedStroke}
           alt=""
-          className="absolute mt-[-230px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
+          className="absolute mt-[-100px] sm:mt-[-130px] md:mt-[-160px] lg:mt-[-200px] xl:mt-[-230px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
         />
         <Image 
           src={HorizontalYellowStroke}
           alt=""
-          className="absolute mt-[-210px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
+          className="absolute mt-[-80px] sm:mt-[-110px] md:mt-[-140px] lg:mt-[-180px] xl:mt-[-210px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
         />
         <Image 
           src={HorizontalOrangeStroke}
           alt=""
-          className="absolute mt-[-205px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
+          className="absolute mt-[-75px] sm:mt-[-105px] md:mt-[-135px] lg:mt-[-175px] xl:mt-[-205px] z-[-5] w-screen max-w-none left-1/2 -translate-x-1/2"
         />
       </div>
     </div>
