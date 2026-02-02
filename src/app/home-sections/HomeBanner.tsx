@@ -20,7 +20,7 @@ const HomeBanner = ({
     <section className="w-full">
       <div className="relative">
         {/* Flex container for centering */}
-        <div className="relative flex min-h-[300px] sm:min-h-[380px] md:min-h-[520px] items-center justify-center overflow-hidden">
+        <div className="relative flex min-h-[85vh] sm:min-h-[90vh] items-center justify-center overflow-hidden">
           {/* Photo */}
           <div
             className="absolute inset-0 bg-cover"
@@ -36,20 +36,29 @@ const HomeBanner = ({
 
           {/* Content */}
           <div className="relative z-10 flex flex-col items-center justify-center px-4 sm:px-6 py-8 sm:py-12 md:py-16 text-center max-w-[1061px] w-full">
-            {/* Hardcoded title */}
-            <h1 className="text-[#9C0400] text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold font-['Bona_Nova_SC'] leading-[1.1]">
+            {/* Main title */}
+            <h1 className="text-[#9C0400] text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-bold font-['Bona_Nova_SC'] leading-[1.1] drop-shadow-sm">
               UVSA SOCAL
             </h1>
 
-            {/* Hardcoded subtitle */}
-            <div className="w-full max-w-[740px] text-center flex items-center justify-center text-[#587432] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mt-4 sm:mt-6 px-4">
+            {/* Subtitle */}
+            <div className="w-full max-w-[740px] text-center flex items-center justify-center text-[#587432] text-lg sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mt-4 sm:mt-6 px-4">
               Union of Vietnamese Student Associations of Southern California
             </div>
 
-            {/* Optional hardcoded year or extra text */}
-            <div className="text-center justify-start text-[#191919] text-lg sm:text-xl md:text-2xl font-normal font-['Bona_Nova'] mt-2">
-              est. 1982
+            {/* Year badge */}
+            <div className="mt-6 sm:mt-8 px-4 py-2 bg-[#9C0400]/10 rounded-full">
+              <span className="text-[#9C0400] text-base sm:text-lg md:text-xl font-semibold font-['Bona_Nova']">
+                Established 1982
+              </span>
             </div>
+          </div>
+
+          {/* Subtle scroll hint - just a small chevron */}
+          <div className="absolute bottom-6 sm:bottom-8 left-1/2 -translate-x-1/2 z-10 opacity-50">
+            <svg className="w-6 h-6 text-[#9C0400] animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+            </svg>
           </div>
         </div>
       </div>

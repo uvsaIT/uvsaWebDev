@@ -18,7 +18,7 @@ export default function Home() {
       />
 
       {/* Wrapper for vertical spacing */}
-      <div className="flex flex-col gap-12 md:gap-48 pb-80 md:pb-[16rem] lg:pb-[32rem] relative overflow-x-clip">
+      <div className="flex flex-col gap-8 sm:gap-12 md:gap-24 lg:gap-48 pb-20 sm:pb-40 md:pb-[16rem] lg:pb-[32rem] relative overflow-x-clip">
         {/* Lotus decoration */}
         <div className="absolute 2xl:right-10 xl:right-[-200px] lg:right-[-350px] top-[50px] md:top-[40px] lg:top-[25px] w-74 md:w-90 lg:w-120 h-auto pointer-events-none z-0 hidden lg:block">
           <Image
