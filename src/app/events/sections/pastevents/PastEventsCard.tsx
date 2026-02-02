@@ -8,9 +8,9 @@ interface PastEventsCardProps {
 
 const PastEventsCard: React.FC<PastEventsCardProps> = ({pastevents}) => {
     return (
-        <div className="w-96 h-72 relative">
+        <div className="w-full h-48 sm:h-56 md:h-64 lg:h-72 relative">
             {/* Image and Gradient wrapper */}
-            <div className="w-96 h-72 absolute inset-0 overflow-hidden">
+            <div className="w-full h-full absolute inset-0 overflow-hidden">
                 {/* Background Image */}
                 <Image
                     src={pastevents.imageSrc}
@@ -23,9 +23,9 @@ const PastEventsCard: React.FC<PastEventsCardProps> = ({pastevents}) => {
             </div>
 
             {/* Text Content - Bottom Left */}
-            <div className="left-[15px] top-[210px] absolute justify-center z-10">
-                <span className="text-white text-3xl font-bold font-['Bona_Nova_SC']">{pastevents.name}<br/></span>
-                <span className="text-white text-3xl font-normal font-['Bona_Nova_SC']">{pastevents.date}</span>
+            <div className="absolute bottom-4 left-4 z-10">
+                <span className="text-white text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] block">{pastevents.name}</span>
+                <span className="text-white text-xl sm:text-2xl md:text-3xl font-normal font-['Bona_Nova_SC']">{pastevents.date}</span>
             </div>
         </div>
     );

@@ -127,43 +127,43 @@ function Coordinators() {
     },
   ];
 
-  // Split members into rows of 5
+  // Split members into rows of 4
   const rows = [];
-  for (let i = 0; i < MEMBERS.length; i += 5) {
-    rows.push(MEMBERS.slice(i, i + 5));
+  for (let i = 0; i < MEMBERS.length; i += 4) {
+    rows.push(MEMBERS.slice(i, i + 4));
   }
 
   return (
-    <section className="relative mx-auto w-[1440px]">
+    <section className="relative mx-auto w-full max-w-[1440px]">
       {/* Title + description */}
       <div className="mx-auto max-w-[1246px] px-4">
-        <h2 className="text-center font-['Bona_Nova_SC'] text-3xl font-bold text-lime-700">
+        <h2 className="text-center font-['Bona_Nova_SC'] text-2xl sm:text-3xl font-bold text-lime-700">
           CABINET STAFF - Coordinators
         </h2>
 
-        <p className="mt-4 text-center font-['Bona_Nova'] text-xl text-zinc-900">
-          Coordinators support UVSA’s mission by leading specific areas of the organization such as public relations, finance, community outreach, and more!
-          Each coordinator is responsible for planning and executing projects, collaborating with team members, and contributing to the growth and sustainability of UVSA’s programs.
+        <p className="mt-4 text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900">
+          Coordinators support UVSA's mission by leading specific areas of the organization such as public relations, finance, community outreach, and more!
+          Each coordinator is responsible for planning and executing projects, collaborating with team members, and contributing to the growth and sustainability of UVSA's programs.
           Coordinators are selected by the Executive Board and serve as key members of the Cabinet Staff. All coordinator roles are non-paid volunteer positions and operate on a one-year term from June 1 to May 31.
         </p>
 
-        <p className="mt-4 text-center font-['Bona_Nova'] text-xl text-zinc-900">
+        <p className="mt-4 text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900">
           For role-specific responsibilities, click on the cards below to reveal their position descriptions!
         </p>
 
-        <h3 className="mt-6 text-center font-['Bona_Nova_SC'] text-2xl font-bold text-slate-600">
+        <h3 className="mt-6 text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl font-bold text-slate-600">
           2025–2026 Coordinators
         </h3>
       </div>
 
       {/* Member Rows */}
-      <div className="mt-8 mb-24 space-y-10">
+      <div className="mt-6 sm:mt-8 mb-12 sm:mb-24 space-y-8 sm:space-y-10">
         {rows.map((row, i) => (
           <div
             key={i}
-            className={`flex flex-wrap ${
-              row.length < 5 ? "justify-center gap-x-6" : "justify-between" // last row spacing
-            } gap-y-20 mx-auto max-w-[1246px] px-4`}
+            className={`flex flex-wrap justify-center ${
+              row.length < 5 ? "gap-x-4 sm:gap-x-6" : "gap-x-4 sm:gap-x-6"
+            } gap-y-12 sm:gap-y-20 mx-auto max-w-[1246px] px-4`}
           >
             {row.map((m) => (
               <CoordinatorCard

@@ -6,7 +6,7 @@ import HowToJoin from "./sections/HowToJoin";
 
 function ConstituentSchools() {
 	return (
-		<div className='bg-[#FFF9F3]'>
+		<div className='bg-[#FFF9F3] overflow-x-hidden'>
 			<MemberSchoolsHero />
 			<ActiveMembers />
 			<MeetOurICCs />

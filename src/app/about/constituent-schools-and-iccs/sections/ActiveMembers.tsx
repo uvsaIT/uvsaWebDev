@@ -266,14 +266,14 @@ function ActiveMembers() {
 
   return (
     <>
-      <div className="w-full pt-24 pb-24">
+      <div className="w-full pt-16 md:pt-24 pb-16 md:pb-24 px-4">
         {/* meet our active member section */}
-        <div className="space-y-8 mb-16">
-          <h1 className="self-stretch text-center text-[#587432] text-4xl font-bold">
+        <div className="space-y-6 md:space-y-8 mb-8 md:mb-16">
+          <h1 className="self-stretch text-center text-[#587432] text-2xl sm:text-3xl md:text-4xl font-bold">
             MEET OUR ACTIVE MEMBERS!
           </h1>
           <div
-            className="self-stretch text-[#191919] text-xl font-normal font-['Bona_Nova'] mx-60"
+            className="self-stretch text-[#191919] text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova'] mx-4 md:mx-12 lg:mx-60"
             style={{
               textAlign: "justify",
               textAlignLast: "center",
@@ -292,19 +292,19 @@ function ActiveMembers() {
 
         {/* Schools Grid */}
         <div className="flex flex-col items-center">
-          <h2 className="text-center text-[#364E63] text-2xl font-bold font-['Bona_Nova_SC'] leading-[100%] tracking-[0%] uppercase mb-12">
+          <h2 className="text-center text-[#364E63] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] leading-[100%] tracking-[0%] uppercase mb-8 md:mb-12">
             2025-2026 constituent schools
           </h2>
 
-          {/* Grid Layout - 3 columns */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-12 max-w-7xl">
+          {/* Grid Layout - responsive columns */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 md:gap-x-12 gap-y-8 md:gap-y-12 max-w-7xl">
             {schools.map((school, index) => (
               <div
                 key={index}
                 className={`${
                   schools.length % 3 !== 0 &&
                   index >= Math.floor(schools.length / 3) * 3
-                    ? "col-start-2"
+                    ? "md:col-start-2 lg:col-start-auto"
                     : ""
                 }`}
               >
