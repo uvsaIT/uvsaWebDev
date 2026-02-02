@@ -1,6 +1,6 @@
 /*
 
-This component is used for the team member sections for the website dev team page, media team page, and pr team page. 
+This component is used for the team member sections for the website dev team page, media team page, and pr team page.
 
 */
 
@@ -13,29 +13,29 @@ interface ProfileCardProps {
 
 const ProfileCard: React.FC<ProfileCardProps> = ({ profile }) => {
  return (
-    <div className="w-full max-w-[360px] h-[600px] relative">
+    <div className="w-full max-w-[320px] sm:max-w-[340px] md:max-w-[360px] h-auto min-h-[550px] sm:min-h-[580px] md:h-[600px] relative mx-auto">
       {/* Card Background */}
-      <div className="w-96 h-[475px] absolute top-[87px] left-0 bg-gradient-to-t from-white to-amber-500 overflow-hidden">
-        <div className="w-96 absolute top-[165px] left-0 flex flex-col items-center gap-4">
+      <div className="w-full h-[475px] absolute top-[70px] sm:top-[80px] md:top-[87px] left-0 bg-gradient-to-t from-white to-amber-500 overflow-hidden">
+        <div className="w-full absolute top-[140px] sm:top-[150px] md:top-[165px] left-0 flex flex-col items-center gap-2 sm:gap-3 md:gap-4 px-2">
           {/* Name */}
-          <div className="text-red-800 text-3xl font-bold text-center font-['Bona_Nova_SC']">
+          <div className="text-red-800 text-2xl sm:text-2xl md:text-3xl font-bold text-center font-['Bona_Nova_SC']">
             {profile.name}
           </div>
 
           {/* Position */}
-          <div className="text-zinc-900 text-xl text-center font-['Bona_Nova'] font-style: italic">
-            {profile.position} 
+          <div className="text-zinc-900 text-lg sm:text-xl text-center font-['Bona_Nova'] italic">
+            {profile.position}
           </div>
 
           {/* School & Major */}
-          <div className="w-72 text-center text-xl text-zinc-900 font-['Bona_Nova']">
+          <div className="w-full max-w-[280px] sm:max-w-[300px] text-center text-base sm:text-lg md:text-xl text-zinc-900 font-['Bona_Nova']">
             {profile.schoolAndMajor} <br />
             <span className="text-zinc-600">{profile.year}</span>
           </div>
 
           {/* Dream Job - Only render if it exists */}
           {profile.dreamJob && (
-            <div className="w-80 text-center text-xl text-zinc-900 font-['Bona_Nova'] mb-6">
+            <div className="w-full max-w-[280px] sm:max-w-[300px] text-center text-base sm:text-lg md:text-xl text-zinc-900 font-['Bona_Nova'] mb-4 sm:mb-6">
               <span className="font-bold">Dream Job</span>: {profile.dreamJob}
             </div>
           )}
@@ -44,7 +44,7 @@ const ProfileCard: React.FC<ProfileCardProps> = ({ profile }) => {
 
       {/* Profile Image */}
       <img
-        className="w-64 h-64 absolute left-[64px] rounded-full object-cover top-[-30px]"
+        className="w-48 sm:w-56 md:w-64 h-48 sm:h-56 md:h-64 absolute left-1/2 -translate-x-1/2 rounded-full object-cover top-[-20px] sm:top-[-25px] md:top-[-30px]"
         style={{ objectPosition: profile.imagePosition || '50% 30%' }}
         src={profile.imageUrl}
         alt={profile.name}

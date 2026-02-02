@@ -170,6 +170,7 @@ export default function WebDevTeamPage() {
 				position="IT/Web Development Coordinator"
 				schoolAndMajor="Informatics @ UCI, 2025 Alum"
 				image="/images/about/coordinators/Jocelyn.jpg"
+				imagePosition="50% 25%"
 				dreamJob="Digital Designer @ The Walt Disney Company"
 				message="Thank you so much for visiting our page! Before this year, the Website Development team was made up of 
 				no more than five members and lacked real coding opportunities for students. Seeing this gap, I was motivated to introduce a new 

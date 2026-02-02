@@ -49,57 +49,79 @@ const pastEventsData: PastEvents[] = [
 function ShowPastEvents() {
     const [currentIndex, setCurrentIndex] = useState(0);
 
+    // Calculate items per page based on screen size
+    const getItemsPerPage = () => {
+        if (typeof window !== 'undefined') {
+            if (window.innerWidth >= 1024) return 3; // lg
+            if (window.innerWidth >= 768) return 2; // md
+            return 1; // mobile
+        }
+        return 3;
+    };
+
+    const [itemsPerPage, setItemsPerPage] = useState(3);
+
+    // Update itemsPerPage on resize
+    React.useEffect(() => {
+        const handleResize = () => {
+            setItemsPerPage(getItemsPerPage());
+        };
+
+        window.addEventListener('resize', handleResize);
+        handleResize(); // Initial call
+
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
+
     const handlePrevious = () => {
-        setCurrentIndex((prev) => Math.max(0, prev - 1));
+        setCurrentIndex((prev) => Math.max(0, prev - itemsPerPage));
     };
 
     const handleNext = () => {
-        setCurrentIndex((prev) => Math.min(pastEventsData.length - 3, prev + 1));
+        setCurrentIndex((prev) => Math.min(pastEventsData.length - itemsPerPage, prev + itemsPerPage));
     };
 
     const isPrevDisabled = currentIndex === 0;
-    const isNextDisabled = currentIndex >= pastEventsData.length - 3;
+    const isNextDisabled = currentIndex >= pastEventsData.length - itemsPerPage;
+
     return (
-        <div className="w-[1284px] h-96 relative mx-auto mt-48 mb-48">
+        <div className="w-full max-w-[1284px] mx-auto mt-12 md:mt-24 lg:mt-48 mb-12 md:mb-24 lg:mb-48 px-4">
             {/* Title */}
-            <div className="left-[510px] top-0 absolute text-center justify-start text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">
+            <div className="text-center text-lime-700 text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] mb-8 md:mb-12">
                 PAST EVENTS
             </div>
 
-            {/* Left Arrow */}
-            <button
-                onClick={handlePrevious}
-                disabled={isPrevDisabled}
-                className="w-3 h-6 left-[12px] top-[235px] absolute origin-top-left rotate-180 outline outline-[5px] outline-offset-[-2.50px] outline-slate-600 hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
-            >
-            </button>
+            {/* Carousel Container */}
+            <div className="relative">
+                {/* Left Arrow */}
+                <button
+                    onClick={handlePrevious}
+                    disabled={isPrevDisabled}
+                    className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 md:-translate-x-4 z-10 w-6 h-8 md:w-8 md:h-10 outline outline-offset-[-2.50px] outline-[3px] md:outline-[5px] outline-slate-600 hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed origin-top-left rotate-180"
+                >
+                </button>
 
-            {/* Card 1 */}
-            <div className="w-96 h-72 left-[22px] top-[73px] absolute shadow-[0px_4px_8px_0px_rgba(0,0,0,0.25)]">
-                <PastEventsCard pastevents={pastEventsData[currentIndex]} />
+                {/* Cards Container */}
+                <div className="flex justify-center gap-4 md:gap-8 px-8 md:px-12 overflow-hidden">
+                    {pastEventsData.slice(currentIndex, currentIndex + itemsPerPage).map((event, index) => (
+                        <div key={currentIndex + index} className="flex-1 max-w-sm md:max-w-md lg:max-w-w-96">
+                            <PastEventsCard pastevents={event} />
+                        </div>
+                    ))}
+                </div>
+
+                {/* Right Arrow */}
+                <button
+                    onClick={handleNext}
+                    disabled={isNextDisabled}
+                    className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 md:translate-x-4 z-10 w-6 h-8 md:w-8 md:h-10 outline-[3px] md:outline-[5px] outline-offset-[-2.50px] outline-slate-600 hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
+                >
+                </button>
             </div>
-
-            {/* Card 2 */}
-            <div className="w-96 h-72 left-[442px] top-[73px] absolute shadow-[0px_4px_8px_0px_rgba(0,0,0,0.25)]">
-                <PastEventsCard pastevents={pastEventsData[currentIndex + 1]} />
-            </div>
-
-            {/* Card 3 */}
-            <div className="w-96 h-72 left-[862px] top-[73px] absolute shadow-[0px_4px_8px_0px_rgba(0,0,0,0.25)]">
-                <PastEventsCard pastevents={pastEventsData[currentIndex + 2]} />
-            </div>
-
-            {/* Right Arrow */}
-            <button
-                onClick={handleNext}
-                disabled={isNextDisabled}
-                className="w-3 h-6 left-[1272px] top-[210px] absolute outline outline-[5px] outline-offset-[-2.50px] outline-slate-600 hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
-            >
-            </button>
 
             {/* View All Button */}
-            <div className="left-[597px] top-[399px] absolute">
-                <a href="https://uvsa.smugmug.com/" target="_blank" rel="noopener noreferrer" className="justify-start text-pink-500 text-2xl font-normal font-['Bona_Nova'] leading-6 hover:text-pink-600 transition-colors cursor-pointer">
+            <div className="text-center mt-8 md:mt-12">
+                <a href="https://uvsa.smugmug.com/" target="_blank" rel="noopener noreferrer" className="text-pink-500 text-xl md:text-2xl font-normal font-['Bona_Nova'] leading-6 hover:text-pink-600 transition-colors cursor-pointer">
                     View All
                 </a>
             </div>

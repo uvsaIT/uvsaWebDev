@@ -44,27 +44,27 @@ function ExecutiveBoard() {
   ];
 
   return (
-    <section className="relative mx-auto w-[1440px] px-4">
+    <section className="relative mx-auto w-full max-w-[1440px] px-4">
       {/* Header */}
-      <div className="mx-auto max-w-[1000px] pt-10 space-y-6">
-        <h2 className="text-center font-['Bona_Nova_SC'] text-4xl font-bold text-lime-700">
+      <div className="mx-auto max-w-[1000px] pt-6 md:pt-10 space-y-4 md:space-y-6">
+        <h2 className="text-center font-['Bona_Nova_SC'] text-2xl sm:text-3xl md:text-4xl font-bold text-lime-700">
           EXECUTIVE BOARD
         </h2>
 
-        <p className="text-center font-['Bona_Nova'] text-xl text-zinc-900 leading-relaxed">
-          The Executive Board manages UVSA’s day-to-day internal and external affairs by approving the organization’s annual planning schedules and operating budgets and serving as official representatives of the organization in the community.
+        <p className="text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900 leading-relaxed px-2">
+          The Executive Board manages UVSA's day-to-day internal and external affairs by approving the organization's annual planning schedules and operating budgets and serving as official representatives of the organization in the community.
           Each officer oversees different aspects of the organization including administration, public relations, internal development, and all program and projects.
           Officers are elected by the General Staff and the Inter-Collegiate Council Representatives.
           Officers, like all other positions in UVSA, are non-paid volunteers. For a description of each position and duties, please refer to the UVSA Bylaws.
         </p>
 
-        <h3 className="text-center font-['Bona_Nova_SC'] text-3xl font-bold text-slate-600">
+        <h3 className="text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl md:text-3xl font-bold text-slate-600">
           2025–2027 Officers
         </h3>
       </div>
 
       {/* Cards */}
-      <div className="mt-10 flex justify-center gap-10 flex-wrap">
+      <div className="mt-6 md:mt-10 flex justify-center gap-4 md:gap-8 lg:gap-10 flex-wrap px-2">
         {MEMBERS.map((m) => (
           <BoardCard
             key={m.name}
@@ -78,7 +78,7 @@ function ExecutiveBoard() {
         ))}
       </div>
 
-      <div className="h-20" />
+      <div className="h-12 md:h-20" />
     </section>
   );
 }

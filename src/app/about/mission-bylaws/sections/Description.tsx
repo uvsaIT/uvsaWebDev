@@ -12,16 +12,16 @@ const uvsaActivites = [
 
 const Description = () => {
 	return (
-		<section className='w-full flex items-center justify-center mb-[4rem]'>
-			<div className='relative w-[75%] max-w-[1260px] py-[6rem] m-[3rem] flex flex-col items-center justify-center'>
+		<section className='w-full flex items-center justify-center mb-8 md:mb-[4rem] px-4'>
+			<div className='relative w-full max-w-[75%] md:w-[75%] max-w-[1260px] py-8 md:py-[6rem] mx-4 md:mx-[3rem] flex flex-col items-center justify-center'>
 				<Image
 					src='/images/ui/corner-tl.png'
 					width={200}
 					height={200}
 					alt='Corner decorator top left'
-					className='absolute top-0 left-0'
+					className='absolute top-0 left-0 w-24 md:w-auto'
 				/>
-				<p className='text-center max-w-[984px]'>
+				<p className='text-center max-w-[984px] text-base sm:text-lg md:text-xl'>
 					The{" "}
 					<span className='font-bold'>
 						Union of Vietnamese Student Associations
@@ -29,8 +29,8 @@ const Description = () => {
 					(UVSA) is a 501(c)(3) non-profit, non-partisan,
 					community-based and youth-oriented organization designed to
 					provide a united voice for youth and professional leaders
-					from across Southern California. UVSA was founded in 1982 as
-					a means for the Vietnamese diaspora community to organize
+					from across Southern California.{" "}
+					UVSA was founded in 1982 as a means for the Vietnamese diaspora community to organize
 					socially and politically. Committed to leadership
 					development, cultural awareness, civic engagement, and
 					community service, UVSA is comprised entirely of unpaid
@@ -43,7 +43,7 @@ const Description = () => {
 						Annual activities and programs that UVSA organize
 						include:
 					</p>
-					<ol className='list-decimal list-outside ml-10'>
+					<ol className='list-decimal list-outside ml-4 md:ml-10 text-left space-y-2'>
 						{uvsaActivites.map((act, index) => (
 							<li key={index}>{act}</li>
 						))}
@@ -54,7 +54,7 @@ const Description = () => {
 					width={180}
 					height={180}
 					alt='Corner decorator bottom right'
-					className='absolute bottom-0 right-0'
+					className='absolute bottom-0 right-0 w-20 md:w-auto'
 				/>
 			</div>
 		</section>

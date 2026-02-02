@@ -15,13 +15,13 @@ function MemberSchoolsHero() {
 
   return (
     <>
-      <div className="w-full min-h-[60vh] md:min-h-[75vh] lg:min-h-[85vh] bg-[#F19516]/90 flex flex-row">
-        <div className="flex justify-center flex-col">
-          <div className="ms-24 mb-4 text-8xl font-bold text-[#9C0400]">
+      <div className="w-full min-h-[40vh] md:min-h-[60vh] lg:min-h-[75vh] bg-[#F19516]/90 flex flex-col md:flex-row">
+        <div className="flex justify-center flex-col px-4 md:px-8 lg:px-24 py-12 md:py-0">
+          <div className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-[#9C0400]">
             <h1>MEMBER</h1>
             <h1>SCHOOLS</h1>
           </div>
-          <p className="ms-24 me-24 text-2xl">
+          <p className="text-base sm:text-lg md:text-xl lg:text-2xl mt-4 md:mt-0">
             Representing the Vietnamese collegiate community from various
             colleges across Southern California, Vietnamese Student Associations
             continue to strive towards their specific missions. UVSA provides a
@@ -34,7 +34,7 @@ function MemberSchoolsHero() {
           </p>
         </div>
         {/* Carousel */}
-        <div className="flex me-24">
+        <div className="flex px-4 md:px-8 lg:px-24 py-8 md:py-0">
           <ImageCarouselWithDots images={images} />
         </div>
       </div>
