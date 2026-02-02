@@ -6,73 +6,85 @@ const webDevProfiles: Profile[] = [
     { // 1
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 2
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 3
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 4
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 5
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 6
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 7
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 8
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 9
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 10
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 11
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
     { // 12
         name: "First and Last Name",
         position: "Position Title",
-        contact: "Contact Information",
+        schoolAndMajor: "School Name - Major",
+        year: "Year",
         imageUrl: "https://media.discordapp.net/attachments/1140709870115500072/1425519849991307377/image.png?ex=68e7e251&is=68e690d1&hm=619822eb3928f4c63bab8329f352a27a093506bceb0ed3b2b4f8c6b0aabe01c3&=&format=webp&quality=lossless&width=866&height=864"
     },
 ];

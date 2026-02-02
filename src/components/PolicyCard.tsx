@@ -1,8 +1,6 @@
 import React from "react";
 
-type Props = {};
-
-const PolicyCard = (props: Props) => {
+const PolicyCard = () => {
 	return (
 		<>
 			<div className='w-[1000px] h-[85px] bg-zinc-300 flex items-center justify-end'>

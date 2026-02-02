@@ -65,7 +65,7 @@ function OpenPositions() {
     <section
       id="open-positions"
       aria-labelledby="open-positions-title"
-      className="relative mx-auto w-[1440px] px-[100px] py-16 lg:pt-32 lg:pb-28 pt-24 pb-24 overflow-visible"
+      className="relative mx-auto w-full max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-[100px] py-12 md:py-16 lg:py-24 overflow-visible"
     >
       {/* Decorative Corner Borders */}
       <Image
@@ -86,17 +86,17 @@ function OpenPositions() {
       />
 
       {/* Main Content */}
-      <div className="relative z-10 grid grid-cols-12 gap-x-16 gap-y-10">
+      <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-x-8 lg:gap-x-16 gap-y-8 md:gap-y-10">
         {/* Left column */}
-        <div className="col-span-12 lg:col-span-5">
+        <div className="col-span-1 lg:col-span-5">
           <h2
             id="open-positions-title"
-            className="font-['Bona_Nova_SC'] text-4xl font-bold text-lime-700"
+            className="font-['Bona_Nova_SC'] text-2xl sm:text-3xl md:text-4xl font-bold text-lime-700"
           >
             OPEN POSITIONS
           </h2>
 
-          <p className="mt-6 max-w-[480px] font-['Bona_Nova'] text-xl text-zinc-900">
+          <p className="mt-4 md:mt-6 max-w-[480px] font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900">
             Current opportunities are posted as they become available. Reach out
             to a current staff member for more information on ways to get
             involved!
@@ -104,14 +104,14 @@ function OpenPositions() {
 
           <a
             href="#get-involved"
-            className="mt-8 inline-flex h-12 items-center justify-center rounded-md px-5 font-['Bona_Nova'] text-xl text-pink-500 outline outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 hover:bg-pink-50 transition-colors"
+            className="mt-6 md:mt-8 inline-flex h-12 items-center justify-center rounded-md px-5 font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-pink-500 outline outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 hover:bg-pink-50 transition-colors"
           >
             Get Involved
           </a>
         </div>
 
         {/* Right column */}
-        <div className="col-span-12 lg:col-span-7 space-y-6">
+        <div className="col-span-1 lg:col-span-7 space-y-4 md:space-y-6">
           {POSITIONS.map((item) => (
             <details
               key={item.id}
@@ -119,17 +119,17 @@ function OpenPositions() {
             >
               {/* Summary */}
               <summary
-                className="list-none grid w-full grid-cols-[1fr_auto] items-center gap-4 px-6 py-5 cursor-pointer"
+                className="list-none grid w-full grid-cols-[1fr_auto] items-center gap-4 px-4 sm:px-6 py-4 sm:py-5 cursor-pointer"
                 aria-controls={`${item.id}-panel`}
               >
-                <span className="font-['Bona_Nova'] text-2xl text-slate-600">
+                <span className="font-['Bona_Nova'] text-lg sm:text-xl md:text-2xl text-slate-600">
                   {item.title}
                 </span>
 
                 {/* Down Arrow */}
                 <span
                   aria-hidden
-                  className="relative inline-flex h-9 w-9 items-center justify-center rounded-full border-2 border-pink-500 transition-transform duration-300 group-open:rotate-180"
+                  className="relative inline-flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full border-2 border-pink-500 transition-transform duration-300 group-open:rotate-180"
                 >
                   <Image
                     src="/images/ui/pink_down_arrow.svg"
@@ -142,7 +142,7 @@ function OpenPositions() {
               </summary>
 
               {/* Panel */}
-              <div id={`${item.id}-panel`} className="px-6 pb-6">
+              <div id={`${item.id}-panel`} className="px-4 sm:px-6 pb-4 sm:pb-6">
                 {item.body}
               </div>
             </details>
@@ -150,7 +150,7 @@ function OpenPositions() {
         </div>
       </div>
 
-      <div className="h-24" />
+      <div className="h-16 md:h-24" />
     </section>
   );
 }

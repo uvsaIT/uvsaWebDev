@@ -7,21 +7,21 @@ import Image from "next/image";
 
 const MissionByLaws = () => {
 	return (
-		<div className='text-[24px]'>
+		<div className='text-base sm:text-lg md:text-xl'>
 			<Banner />
 			<Description />
 
 			<div className='relative'>
 				<Bylaws />
 
-				{/* Cloud Layer */}
-				<div className='relative w-full h-0 flex justify-between'>
+				{/* Cloud Layer - Hidden on mobile */}
+				<div className='relative w-full h-0 justify-between hidden sm:flex'>
 					<div className='absolute left-0 top-0 -translate-y-1/2 pointer-events-none z-0'>
 						<Image
 							src='/images/ui/left-clouds.png'
 							alt='left cloud decoration'
-							width={350}
-							height={350}
+							width={250}
+							height={250}
 						/>
 					</div>
 
@@ -29,8 +29,8 @@ const MissionByLaws = () => {
 						<Image
 							src='/images/ui/right-clouds.png'
 							alt='right cloud decoration'
-							width={350}
-							height={350}
+							width={250}
+							height={250}
 						/>
 					</div>
 				</div>
