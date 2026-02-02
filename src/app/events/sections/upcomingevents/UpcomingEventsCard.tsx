@@ -41,10 +41,7 @@ const UpcomingEventsCard: React.FC<UpcomingEventsCardProps> = ({upcomingevents})
                 href={upcomingevents.link}
                 className="w-36 sm:w-44 h-12 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 inline-flex justify-center items-center gap-3.5 flex-shrink-0"
             >
-                <div className="justify-start">
-                    <span className="text-pink-500 text-base sm:text-xl font-normal font-['Bona_Nova'] leading-6">Learn More </span>
-                    <span className="text-pink-500 text-base sm:text-xl font-medium font-['Inter'] leading-6">--&gt;</span>
-                </div>
+                <span className="text-pink-500 text-base sm:text-xl font-normal font-['Bona_Nova'] leading-6">Learn More →</span>
             </a>
         </div>
     );

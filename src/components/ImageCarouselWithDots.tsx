@@ -41,11 +41,11 @@ function ImageCarouselWithDots({
   return (
     <div className='flex flex-col justify-center items-center w-full'>
       {/* Image Container */}
-      <div className='w-full max-w-[400px] sm:max-w-[500px] h-[300px] sm:h-[400px] md:h-[440px] overflow-hidden relative'>
+      <div className='w-full max-w-[280px] sm:max-w-[350px] md:max-w-[450px] lg:max-w-[500px] h-[200px] sm:h-[280px] md:h-[340px] lg:h-[380px] overflow-hidden relative'>
         {images.map((image, index) => (
-          <img 
+          <img
             key={index}
-            src={image} 
+            src={image}
             alt={`Carousel image ${index + 1}`}
             className='absolute inset-0 w-full h-full object-cover'
             style={{
@@ -56,16 +56,16 @@ function ImageCarouselWithDots({
           />
         ))}
       </div>
-      
+
       {/* Progress Dots */}
-      <div className='flex gap-2 mt-4'>
+      <div className='flex gap-1.5 sm:gap-2 mt-3 sm:mt-4'>
         {images.map((_, index) => (
           <div
             key={index}
             onClick={() => handleDotClick(index)}
-            className={`w-3 h-3 rounded-full cursor-pointer transition-colors duration-500 ${
-              index === currentIndex 
-                ? 'bg-red-800' 
+            className={`w-2 h-2 sm:w-3 sm:h-3 rounded-full cursor-pointer transition-colors duration-500 ${
+              index === currentIndex
+                ? 'bg-red-800'
                 : 'bg-white/70'
             }`}
           />

@@ -35,8 +35,8 @@ function CoreValues() {
     return(
         <div className="relative w-full overflow-hidden mt-20 md:mt-32 lg:mt-40 flex flex-col items-center text-center">
             {/* Background Images */}
-            <div className="absolute w-full mt-16 md:mt-22 hidden sm:block">
-                <div className="grid grid-cols-3 w-full h-64 md:h-96">
+            <div className="absolute w-full mt-12 sm:mt-16 md:mt-22">
+                <div className="grid grid-cols-3 w-full h-40 sm:h-64 md:h-96">
                     {bgImages.map((src, index) => (
                         <div key={index} className="relative h-full overflow-hidden">
                             {/* Individually scaling each image to match the design is annoying
@@ -55,7 +55,7 @@ function CoreValues() {
             </div>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-['Bona_Nova_SC'] text-[#587432] z-10">OUR CORE VALUES</h2>
-            <div className="pt-24 md:pt-40 lg:pt-58 pb-8 md:pb-10 flex flex-col sm:flex-row text-center gap-6 z-10">
+            <div className="pt-16 sm:pt-24 md:pt-40 lg:pt-58 pb-8 md:pb-10 flex flex-col sm:flex-row text-center gap-6 z-10">
                 {valueInfo.map((card, index) => (
                     <CoreValueCard key={index} profile={card} />
                 ))}

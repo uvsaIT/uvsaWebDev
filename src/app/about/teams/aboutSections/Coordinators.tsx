@@ -127,10 +127,10 @@ function Coordinators() {
     },
   ];
 
-  // Split members into rows of 5
+  // Split members into rows of 4
   const rows = [];
-  for (let i = 0; i < MEMBERS.length; i += 5) {
-    rows.push(MEMBERS.slice(i, i + 5));
+  for (let i = 0; i < MEMBERS.length; i += 4) {
+    rows.push(MEMBERS.slice(i, i + 4));
   }
 
   return (
