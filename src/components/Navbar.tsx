@@ -106,6 +106,12 @@ const Navbar = () => {
                         <p className="text-sm text-gray-500">Photos, videos & content</p>
                       </Link>
                     </NavigationMenuLink>
+                    <NavigationMenuLink asChild>
+                      <Link href="/about/teams/pr-team" className="block p-2 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div className="font-semibold text-gray-900">PR Team</div>
+                        <p className="text-sm text-gray-500">Outreach & communications</p>
+                      </Link>
+                    </NavigationMenuLink>
                   </div>
                 </div>
               </NavigationMenuContent>
@@ -266,6 +272,13 @@ const Navbar = () => {
                         onClick={closeAllMenus}
                       >
                         Media Team
+                      </Link>
+                      <Link
+                        href="/about/teams/pr-team"
+                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                        onClick={closeAllMenus}
+                      >
+                        PR Team
                       </Link>
                     </div>
                   )}
