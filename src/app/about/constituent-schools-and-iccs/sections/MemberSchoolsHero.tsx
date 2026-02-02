@@ -1,9 +1,7 @@
 import React from "react";
 import ImageCarouselWithDots from "@/components/ImageCarouselWithDots";
 
-type Props = {};
-
-function MemberSchoolsHero(props: Props) {
+function MemberSchoolsHero() {
   const images = [
     "/images/about/constituent-schools-and-iccs/Banner Photos/banner 1.jpg",
     "/images/about/constituent-schools-and-iccs/Banner Photos/banner 2.jpg",

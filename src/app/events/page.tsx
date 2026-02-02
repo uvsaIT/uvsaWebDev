@@ -5,9 +5,7 @@ import ShowEvents from "@/app/events/sections/ShowEvents";
 import Calendar from "@/app/events/sections/Calendar";
 import ShowPastEvents from "@/app/events/sections/pastevents/ShowPastEvents";
 
-type Props = {};
-
-const Events = (props: Props) => {
+const Events = () => {
 	return (
 		<>
 			<div className='flex flex-col bg-orange-50 w-full'>

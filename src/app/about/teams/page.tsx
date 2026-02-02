@@ -7,9 +7,7 @@ import BoardOfDirectors from "./aboutSections/BoardOfDirectors";
 import OpenPositions from "./aboutSections/OpenPositions";
 import Footer from "@/components/Footer";
 
-type Props = {};
-
-function TeamsPage(props: Props) {
+function TeamsPage() {
   return (
     <main className="bg-orange-50 scroll-smooth pb-30">
       <div className="relative">

@@ -32,9 +32,7 @@ const upcomingEvents: Events[] = [
     }
 ]
 
-type Props = {}
-
-function OurEvents(props: Props) {
+function OurEvents() {
     return (
         <div className="w-[946px] inline-flex flex-col justify-start items-center gap-12 mx-auto mt-64">
             <div className="self-stretch text-center justify-start text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">UPCOMING EVENTS</div>

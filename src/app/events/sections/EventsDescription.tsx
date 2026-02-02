@@ -9,8 +9,8 @@ function EventsDescription() {
                 </div>
 
                 <div className="w-[803px] text-left text-zinc-900 text-2xl font-normal font-['Bona_Nova']">From UVSA programs
-                    to charity events hosted by our Constituent Schools, there's always something exciting happening throughout the year.
-                    Each week brings new chances to connect, lead, and give back to the community. Check out what's coming up and get involved!
+                    to charity events hosted by our Constituent Schools, there&apos;s always something exciting happening throughout the year.
+                    Each week brings new chances to connect, lead, and give back to the community. Check out what&apos;s coming up and get involved!
                 </div>
             </div>
         </div>

@@ -3,9 +3,7 @@
 import React from "react";
 import BoardCard from "@/components/BoardCard";
 
-type Props = {};
-
-function ExecutiveBoard(_props: Props) {
+function ExecutiveBoard() {
   const MEMBERS = [
     {
       name: "Harold Nguyen",
