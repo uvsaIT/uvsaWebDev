@@ -11,53 +11,26 @@ import {
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
 import Image from "next/image";
-import { NavItem } from "@/types/navItem";
-
-const navItems: NavItem[] = [
-  {
-    title: "Support Us",
-    link: "/support",
-  },
-  {
-    title: "About",
-    link: "/about",
-    subItems: [
-      { title: "What is UVSA", link: "/about/what-is-uvsa" },
-      {
-        title: "Mission Statement + By-Laws",
-        link: "/about/mission-bylaws",
-      },
-      {
-        title: "Member Schools",
-        link: "/about/constituent-schools-and-iccs",
-      },
-      { title: "Main Staff", link: "/about/teams" },
-      {
-        title: "Website Development Team",
-        link: "/about/teams/webdev-team",
-      },
-      { title: "Media Team", link: "/about/teams/media-team" },
-      { title: "PR Team", link: "/about/teams/pr-team" },
-    ],
-  },
-  {
-    title: "Events",
-    link: "/events",
-  },
-  {
-    title: "Resources",
-    link: "/resources",
-  },
-];
 
 const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [aboutDropdownOpen, setAboutDropdownOpen] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
+  const [teamsOpen, setTeamsOpen] = useState(false);
+
+  const closeAllMenus = () => {
+    setMobileMenuOpen(false);
+    setAboutOpen(false);
+    setTeamsOpen(false);
+  };
 
   return (
     <header className="flex items-center justify-between w-full h-20 sticky top-0 z-50 bg-background px-4 sm:px-6 lg:px-8">
       {/* Logo */}
-      <Link href="/" className="flex items-center">
+      <Link 
+        href="/" 
+        className="flex items-center"
+        onClick={closeAllMenus}
+      >
         <Image
           src="/uvsa-logo.png"
           alt="UVSA logo"
@@ -70,35 +43,95 @@ const Navbar = () => {
       {/* Desktop Nav Items */}
       <div className="hidden lg:flex items-center flex-1 justify-center">
         <NavigationMenu viewport={false}>
-          <NavigationMenuList>
-            {navItems.map(({ title, link, subItems }, index) => (
-              <NavigationMenuItem key={index}>
-                {subItems?.length ? (
-                  <>
-                    <NavigationMenuTrigger className="bg-transparent text-black font-bona-nova-sc text-lg sm:text-xl font-bold cursor-pointer">
-                      {title}
-                    </NavigationMenuTrigger>
-                    <NavigationMenuContent>
-                      {subItems?.map(({ title, link }, index) => (
-                        <NavigationMenuLink asChild key={index}>
-                          <Link href={link}>
-                            <div className="font-medium">{title}</div>
-                          </Link>
-                        </NavigationMenuLink>
-                      ))}
-                    </NavigationMenuContent>
-                  </>
-                ) : (
-                  <NavigationMenuLink asChild className="!bg-transparent">
-                    <Link href={link}>
-                      <div className="text-black font-bona-nova-sc text-lg sm:text-xl font-bold bg-transparent">
-                        {title}
-                      </div>
-                    </Link>
-                  </NavigationMenuLink>
-                )}
-              </NavigationMenuItem>
-            ))}
+          <NavigationMenuList className="gap-2">
+            {/* Support Us */}
+            <NavigationMenuItem>
+              <NavigationMenuLink asChild className="!bg-transparent">
+                <Link href="/support">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-lime-700 transition-colors">
+                    Support Us
+                  </div>
+                </Link>
+              </NavigationMenuLink>
+            </NavigationMenuItem>
+
+            {/* About Dropdown */}
+            <NavigationMenuItem>
+              <NavigationMenuTrigger className="bg-transparent text-black font-bona-nova-sc text-lg xl:text-xl font-bold">
+                About
+              </NavigationMenuTrigger>
+              <NavigationMenuContent className="!w-[480px] p-6">
+                <div className="grid grid-cols-2 gap-6">
+                  {/* Left Column - Main Pages */}
+                  <div className="space-y-1">
+                    <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Learn About Us</p>
+                    <NavigationMenuLink asChild>
+                      <Link href="/about/what-is-uvsa" className="block p-2 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div className="font-semibold text-gray-900">What is UVSA</div>
+                        <p className="text-sm text-gray-500">Our story and purpose</p>
+                      </Link>
+                    </NavigationMenuLink>
+                    <NavigationMenuLink asChild>
+                      <Link href="/about/mission-bylaws" className="block p-2 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div className="font-semibold text-gray-900">Mission & By-Laws</div>
+                        <p className="text-sm text-gray-500">Our guidelines and policies</p>
+                      </Link>
+                    </NavigationMenuLink>
+                    <NavigationMenuLink asChild>
+                      <Link href="/about/constituent-schools-and-iccs" className="block p-2 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div className="font-semibold text-gray-900">Member Schools</div>
+                        <p className="text-sm text-gray-500">Our partner organizations</p>
+                      </Link>
+                    </NavigationMenuLink>
+                  </div>
+                  
+                  {/* Right Column - Teams */}
+                  <div className="space-y-1 border-l border-gray-100 pl-6">
+                    <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Our Teams</p>
+                    <NavigationMenuLink asChild>
+                      <Link href="/about/teams" className="block p-2 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div className="font-semibold text-gray-900">Main Staff</div>
+                        <p className="text-sm text-gray-500">Executive board & coordinators</p>
+                      </Link>
+                    </NavigationMenuLink>
+                    <NavigationMenuLink asChild>
+                      <Link href="/about/teams/webdev-team" className="block p-2 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div className="font-semibold text-gray-900">Web Dev Team</div>
+                        <p className="text-sm text-gray-500">Building our digital presence</p>
+                      </Link>
+                    </NavigationMenuLink>
+                    <NavigationMenuLink asChild>
+                      <Link href="/about/teams/media-team" className="block p-2 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div className="font-semibold text-gray-900">Media Team</div>
+                        <p className="text-sm text-gray-500">Photos, videos & content</p>
+                      </Link>
+                    </NavigationMenuLink>
+                  </div>
+                </div>
+              </NavigationMenuContent>
+            </NavigationMenuItem>
+
+            {/* Events */}
+            <NavigationMenuItem>
+              <NavigationMenuLink asChild className="!bg-transparent">
+                <Link href="/events">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-lime-700 transition-colors">
+                    Events
+                  </div>
+                </Link>
+              </NavigationMenuLink>
+            </NavigationMenuItem>
+
+            {/* Resources */}
+            <NavigationMenuItem>
+              <NavigationMenuLink asChild className="!bg-transparent">
+                <Link href="/resources">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-lime-700 transition-colors">
+                    Resources
+                  </div>
+                </Link>
+              </NavigationMenuLink>
+            </NavigationMenuItem>
           </NavigationMenuList>
         </NavigationMenu>
       </div>
@@ -106,7 +139,7 @@ const Navbar = () => {
       {/* Desktop Get Involved Button */}
       <Link
         href="/get-involved"
-        className="hidden lg:inline-flex w-40 h-11 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 text-pink-500 hover:bg-pink-500 hover:text-background transition-colors duration-300 justify-center items-center gap-3.5 cursor-pointer text-xl"
+        className="hidden lg:inline-flex w-40 h-11 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 text-pink-500 hover:bg-pink-500 hover:text-background transition-colors duration-300 justify-center items-center cursor-pointer text-xl"
       >
         Get Involved
       </Link>
@@ -125,7 +158,6 @@ const Navbar = () => {
           strokeWidth="2"
           viewBox="0 0 24 24"
           stroke="currentColor"
-          style={{ transform: mobileMenuOpen ? 'rotate(90deg)' : 'rotate(0deg)' }}
         >
           {mobileMenuOpen ? (
             <path d="M6 18L18 6M6 6l12 12" />
@@ -135,77 +167,140 @@ const Navbar = () => {
         </svg>
       </button>
 
-      {/* Mobile Menu with Smooth Animations */}
+      {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="absolute top-20 left-0 right-0 bg-background border-b border-gray-200 lg:hidden shadow-lg transition-all duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] max-h-screen opacity-100 pointer-events-auto animate-[slideDown_0.3s_ease-out]">
-          <nav className="flex flex-col p-4 space-y-3">
-            {navItems.map(({ title, link, subItems }, index) => (
-              <div
-                key={index}
-                className="transition-all duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] opacity-100 translate-y-0 animate-[fadeInUp_0.3s_ease-out]"
-                style={{ animationDelay: `${index * 40 + 80}ms` }}
-              >
-                {subItems?.length ? (
-                  <div>
-                    <button
-                      onClick={() => setAboutDropdownOpen(!aboutDropdownOpen)}
-                      className="w-full text-left text-black font-bona-nova-sc text-lg font-bold flex items-center justify-between hover:text-lime-700 transition-colors duration-200"
-                    >
-                      {title}
-                      <svg
-                        className={`w-4 h-4 transition-transform duration-300 ${aboutDropdownOpen ? 'rotate-180' : ''}`}
-                        fill="none"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                      >
-                        <path d="M19 9l-7 7-7-7" />
-                      </svg>
-                    </button>
-                    {aboutDropdownOpen && (
-                      <div className="mt-2 ml-4 space-y-2 overflow-hidden">
-                        {subItems.map(({ title, link }, index) => (
-                          <Link
-                            key={index}
-                            href={link}
-                            className="block text-gray-700 hover:text-pink-500 font-medium transition-all duration-250 transform hover:translate-x-0.5"
-                            style={{
-                              opacity: aboutDropdownOpen ? 1 : 0,
-                              transform: aboutDropdownOpen ? 'translateX(0)' : 'translateX(-5px)',
-                              transitionDelay: `${index * 35}ms`
-                            }}
-                            onClick={() => {
-                              setMobileMenuOpen(false);
-                              setAboutDropdownOpen(false);
-                            }}
-                          >
-                            {title}
-                          </Link>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                ) : (
-                  <Link
-                    href={link}
-                    className="text-black font-bona-nova-sc text-lg font-bold block hover:text-lime-700 transition-colors duration-200"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {title}
-                  </Link>
-                )}
-              </div>
-            ))}
+        <div className="absolute top-20 left-0 right-0 bg-background border-b border-gray-200 lg:hidden shadow-lg max-h-[85vh] overflow-y-auto">
+          <nav className="flex flex-col py-2">
+            {/* Support Us */}
             <Link
-              href="/get-involved"
-              className="w-full text-center px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 text-pink-500 hover:bg-pink-500 hover:text-background transition-all duration-250 font-bona-nova-sc text-lg font-bold hover:scale-[1.01] active:scale-[0.99] animate-[fadeInUp_0.3s_ease-out]"
-              style={{ animationDelay: `${navItems.length * 40 + 120}ms` }}
-              onClick={() => setMobileMenuOpen(false)}
+              href="/support"
+              className="px-6 py-4 text-black font-bona-nova-sc text-lg font-bold hover:bg-gray-50 transition-colors"
+              onClick={closeAllMenus}
             >
-              Get Involved
+              Support Us
             </Link>
+
+            {/* About Section */}
+            <div className="border-t border-gray-100">
+              <button
+                onClick={() => setAboutOpen(!aboutOpen)}
+                className="w-full px-6 py-4 text-left text-black font-bona-nova-sc text-lg font-bold flex items-center justify-between hover:bg-gray-50 transition-colors"
+              >
+                About
+                <svg
+                  className={`w-5 h-5 text-gray-400 transition-transform duration-300 ${aboutOpen ? 'rotate-180' : ''}`}
+                  fill="none"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="2"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              
+              {aboutOpen && (
+                <div className="bg-gray-50/50">
+                  {/* About Links */}
+                  <Link
+                    href="/about/what-is-uvsa"
+                    className="block px-8 py-3 text-gray-700 hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                    onClick={closeAllMenus}
+                  >
+                    What is UVSA
+                  </Link>
+                  <Link
+                    href="/about/mission-bylaws"
+                    className="block px-8 py-3 text-gray-700 hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                    onClick={closeAllMenus}
+                  >
+                    Mission & By-Laws
+                  </Link>
+                  <Link
+                    href="/about/constituent-schools-and-iccs"
+                    className="block px-8 py-3 text-gray-700 hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                    onClick={closeAllMenus}
+                  >
+                    Member Schools
+                  </Link>
+
+                  {/* Teams Subsection */}
+                  <button
+                    onClick={() => setTeamsOpen(!teamsOpen)}
+                    className="w-full px-8 py-3 text-left text-gray-700 flex items-center justify-between hover:bg-gray-100 transition-colors"
+                  >
+                    <span className="font-medium">Our Teams</span>
+                    <svg
+                      className={`w-4 h-4 text-gray-400 transition-transform duration-300 ${teamsOpen ? 'rotate-180' : ''}`}
+                      fill="none"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth="2"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </button>
+
+                  {teamsOpen && (
+                    <div className="bg-white/50">
+                      <Link
+                        href="/about/teams"
+                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                        onClick={closeAllMenus}
+                      >
+                        Main Staff
+                      </Link>
+                      <Link
+                        href="/about/teams/webdev-team"
+                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                        onClick={closeAllMenus}
+                      >
+                        Web Dev Team
+                      </Link>
+                      <Link
+                        href="/about/teams/media-team"
+                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                        onClick={closeAllMenus}
+                      >
+                        Media Team
+                      </Link>
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+
+            {/* Events */}
+            <Link
+              href="/events"
+              className="px-6 py-4 text-black font-bona-nova-sc text-lg font-bold border-t border-gray-100 hover:bg-gray-50 transition-colors"
+              onClick={closeAllMenus}
+            >
+              Events
+            </Link>
+
+            {/* Resources */}
+            <Link
+              href="/resources"
+              className="px-6 py-4 text-black font-bona-nova-sc text-lg font-bold border-t border-gray-100 hover:bg-gray-50 transition-colors"
+              onClick={closeAllMenus}
+            >
+              Resources
+            </Link>
+
+            {/* Get Involved Button */}
+            <div className="px-6 py-4 border-t border-gray-100">
+              <Link
+                href="/get-involved"
+                className="block w-full text-center px-5 py-3 rounded-lg bg-pink-500 text-white font-bona-nova-sc text-lg font-bold hover:bg-pink-600 transition-colors"
+                onClick={closeAllMenus}
+              >
+                Get Involved
+              </Link>
+            </div>
           </nav>
         </div>
       )}
