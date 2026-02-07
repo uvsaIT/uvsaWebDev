@@ -1,5 +1,5 @@
 import React from "react";
-import UpcomingEventsCard from './UpcomingEventsCard';
+import UpcomingEventsCard from '@/app/events/sections/upcomingevents/UpcomingEventsCard';
 import { Events } from '@/types/events';
 
 const upcomingEvents: Events[] = [
@@ -9,7 +9,7 @@ const upcomingEvents: Events[] = [
         year: "2025",
         title: "SoCal Social",
         organizer: "UVSA Fall Event",
-        description: "WHO’S READY TO RACE TO THE FINISH LINE? U-V-S-A! Get ready to rev your engines with UVSA at SoCal Socail: Mario Kart Edition!",
+        description: "WHO'S READY TO RACE TO THE FINISH LINE? U-V-S-A! Get ready to rev your engines with UVSA at SoCal Socail: Mario Kart Edition!",
         link: "https://www.instagram.com/p/DPpMuUAASoj/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
     },
     {
@@ -32,16 +32,17 @@ const upcomingEvents: Events[] = [
     }
 ]
 
-type Props = {}
-
-function OurEvents(props: Props) {
+function OurEvents() {
     return (
-        <div className="flex flex-col gap-24 p-8 bg-white max-w-7xl mx-auto mt-64">
-            <h2 className="text-4xl font-bold font-['Inter'] text-black">
-                Upcoming Events
-            </h2>
+        <div className="w-full max-w-[946px] inline-flex flex-col justify-start items-center gap-6 md:gap-12 mx-auto mt-16 md:mt-32 lg:mt-64 px-4">
+            <div className="self-stretch text-center justify-start text-lime-700 text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC']">UPCOMING EVENTS</div>
             {upcomingEvents.map((event, index) => (
-                <UpcomingEventsCard key={index} upcomingevents={event} />
+                <div key={index} className="contents">
+                    <UpcomingEventsCard upcomingevents={event} />
+                    {index < upcomingEvents.length - 1 && (
+                        <div className="self-stretch h-0 outline outline-1 outline-offset-[-0.50px] outline-slate-600"></div>
+                    )}
+                </div>
             ))}
         </div>
     );
