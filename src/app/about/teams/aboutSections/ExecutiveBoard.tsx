@@ -12,7 +12,7 @@ function ExecutiveBoard(_props: Props) {
       roleShort: "Internal Vice President",
       roleFull: "Internal Vice President",
       email: "ivp@uvsa.org",
-      imgSrc: "/images/uvsa-logo.png",
+      imgSrc: "/images/about/executive-board/Harold Nguyen.jpg",
       description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta,
       Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
     },
