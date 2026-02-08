@@ -25,7 +25,7 @@ function GetInvolved() {
 	];
 
 	return (
-		<div className='mt-12 md:mt-24 lg:mt-50 flex flex-col justify-center items-center text-center px-4'>
+		<div id="GetInvolved" className='mt-12 md:mt-24 lg:mt-50 flex flex-col justify-center items-center text-center px-4'>
 			<h1 className='text-3xl sm:text-4xl md:text-5xl font-bold font-["Bona_Nova_SC"] text-[#587432]'>
 				HOW TO GET INVOLVED
 			</h1>
@@ -35,7 +35,7 @@ function GetInvolved() {
 				yourself in Vietnamese culture or a community member looking for
 				ways to support us, we welcome everyone to take part in making
 				an impact.
-			</p>
+			</h2>
 
 			{/* Screenwide Gradient */}
 			<div className='flex flex-col md:flex-row mt-8 md:mt-12 w-full'>

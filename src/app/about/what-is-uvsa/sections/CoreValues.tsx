@@ -9,7 +9,7 @@ function CoreValues() {
             image: "/images/about/whatisuvsa/leadership.svg",
             alt: "",
             description: "We represent the diverse and dynamic Vietnamese youth population by encouraging civic engagement and leadership development.",
-            href: "/support", // Should this redirect to /support or somewhere else?
+            href: "#GetInvolved", // Should this redirect to /support or somewhere else?
             link: "Get Involved",
         },
         {
