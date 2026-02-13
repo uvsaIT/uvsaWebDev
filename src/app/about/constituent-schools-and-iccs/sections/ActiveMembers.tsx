@@ -1,9 +1,7 @@
 import React from "react";
 import ActiveMembersCard from "@/components/ActiveMembersCard";
 
-type Props = {};
-
-function ActiveMembers(props: Props) {
+function ActiveMembers() {
   const schools = [
     {
       logo: "/images/about/constituent-schools-and-iccs/Chapman Photos/Chapman Logo.jpg",

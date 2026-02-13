@@ -1,8 +1,6 @@
 import React from "react";
 
-type Props = {}
-
-function Resources(props: Props) {
+function Resources() {
   return (
 
     <main className="bg-white text-black">

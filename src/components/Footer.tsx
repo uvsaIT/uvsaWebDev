@@ -2,9 +2,7 @@
 
 import React from "react";
 
-type Props = {};
-
-const Footer = (props: Props) => {
+const Footer = () => {
   return (
     <footer className="w-full h-96 bg-slate-600 flex flex-col justify-center items-center relative">
       {/* Content wrapper */}

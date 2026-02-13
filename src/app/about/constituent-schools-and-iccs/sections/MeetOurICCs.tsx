@@ -149,9 +149,7 @@ const iccProfiles: ICCProfile[] = [
   },
 ];
 
-type Props = {}
-
-function MeetOurICCs(props: Props) {
+function MeetOurICCs() {
   return (
     <>
         <div className="self-stretch text-center justify-start text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">

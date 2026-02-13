@@ -1,8 +1,6 @@
 import React from "react";
 
-type Props = {};
-
-const ImageCarousel = (props: Props) => {
+const ImageCarousel = () => {
 	return (
 		<>
 			<div className='w-[570px] h-[600px] bg-zinc-300 flex items-center justify-between'>

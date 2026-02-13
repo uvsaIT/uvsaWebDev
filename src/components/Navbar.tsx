@@ -3,16 +3,13 @@ import React from "react";
 import {
   NavigationMenu,
   NavigationMenuContent,
-  NavigationMenuIndicator,
   NavigationMenuItem,
   NavigationMenuLink,
   NavigationMenuList,
   NavigationMenuTrigger,
-  NavigationMenuViewport,
 } from "@/components/ui/navigation-menu";
 import Image from "next/image";
 import { NavItem } from "@/types/navItem";
-import { Button } from "./ui/button";
 
 const navItems: NavItem[] = [
   {

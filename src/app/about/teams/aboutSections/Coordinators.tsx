@@ -1,9 +1,7 @@
 import React from "react";
 import CoordinatorCard from "@/components/CoordinatorCard";
 
-type Props = {};
-
-function Coordinators(_props: Props) {
+function Coordinators() {
   const MEMBERS = [
     {
       name: "Khang Vu",

@@ -32,9 +32,7 @@ const upcomingEvents: Events[] = [
     }
 ]
 
-type Props = {}
-
-function OurEvents(props: Props) {
+function OurEvents() {
     return (
         <div className="flex flex-col gap-24 p-8 bg-white max-w-7xl mx-auto mt-64">
             <h2 className="text-4xl font-bold font-['Inter'] text-black">

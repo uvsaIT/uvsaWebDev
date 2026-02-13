@@ -8,14 +8,14 @@ function HowToJoin() {
             </div>
             <div className="text-center leading-relaxed">
                 <span className="text-zinc-900 text-xl font-normal font-['Bona_Nova']">
-                    Looking to join UVSA as a member school?! We're always looking for potential
+                    Looking to join UVSA as a member school?! We&apos;re always looking for potential
                     partnerships to grow our mission in serving the schools that make up our community.
                     Becoming an official constituent school of the Union is a process primarily overseen
                     by the IVP, IRC, and Inter-Collegiate Council (ICC). Before a formal vote takes place,
-                    prospective schools enter a minimum two-year observation period, during which they're
+                    prospective schools enter a minimum two-year observation period, during which they&apos;re
                     observed as part of the union and supported as they grow.
                     <br/><br/>
-                    At UVSA, we believe in mutual respect and shared purpose. We're looking for VSA
+                    At UVSA, we believe in mutual respect and shared purpose. We&apos;re looking for VSA
                     organizations eager to grow, collaborate, and contribute back to our community. In return,
                     member schools are granted a variety of benefits such as a complimentary booth at our
                     annual Tết Festival, funding for ICC events, and direct access to a supportive network

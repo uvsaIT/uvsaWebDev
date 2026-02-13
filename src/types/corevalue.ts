@@ -1,6 +1,6 @@
 export interface CoreValue {
     name: string,
-    image: any,
+    image: string,
     alt: string,
     description?: string,
     href: string,

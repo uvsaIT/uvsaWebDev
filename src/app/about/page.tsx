@@ -1,9 +1,7 @@
 import Link from "next/link";
 import React from "react";
 
-type Props = {};
-
-const About = (props: Props) => {
+const About = () => {
 	return (
 		<div className='flex flex-col items-center justify-center m-6 h-screen'>
 			<h1 className='mb-8 text-xl'>**temporary nav for about page</h1>

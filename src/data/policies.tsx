@@ -321,7 +321,7 @@ export const policyItems: PolicyItem[] = [
 					</li>
 					<li>
 						With reference to employee safety or health, unsafe
-						working conditions or work practices in the employee's
+						working conditions or work practices in the employee&apos;s
 						employment or place of employment.
 					</li>
 				</ol>

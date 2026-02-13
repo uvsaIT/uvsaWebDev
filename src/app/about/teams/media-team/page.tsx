@@ -6,12 +6,20 @@ import { Profile } from "../../../../types/profile";
 
 const mediaTeamProfiles: Profile[] = [
 	{
+		name: "BRANDON DUONG",
+		position: "Photographer",
+		schoolAndMajor: "Business Accountancy @ CSULB",
+		year: "3rd yr",
+		imageUrl: "/images/about/media-team/Brandon Duong.jpg",
+		dreamJob: "Assurance Partner @ Deloitte"
+	},
+	{
 		name: "MARTIN PHAM",
 		position: "Photographer",
 		schoolAndMajor: "Computer Science @ UCLA",
 		year: "Nth yr",
 		imageUrl: "/images/about/media-team/Martin Pham.jpg",
-		dreamJob: "____ @ ____"
+		dreamJob: "___ @ ___"
 	},
 	{
 		name: "PHIVAN NGUYEN",
@@ -22,27 +30,19 @@ const mediaTeamProfiles: Profile[] = [
 		dreamJob: "Wedding Planner"
 	},
 	{
-		name: "YVONNE TA",
-		position: "Photographer",
-		schoolAndMajor: "Major @ School",
-		year: "Nth yr",
-		imageUrl: "/images/about/media-team/Yvonne_Ta.jpg",
-		dreamJob: "___ @ ___"
-	},
-	{
-		name: "BRANDON DUONG",
-		position: "Photographer",
-		schoolAndMajor: "Business Accountancy @ CSULB",
-		year: "3rd yr",
-		imageUrl: "/images/about/media-team/Brandon Duong.jpg",
-		dreamJob: "Assurance Partner @ Deloitte"
-	},
-	{
 		name: "SUNNY LE",
 		position: "Photographer",
 		schoolAndMajor: "Business @ CSUF",
 		year: "1st yr",
 		imageUrl: "/images/about/media-team/Sunny Le.jpg",
+		dreamJob: "___ @ ___"
+	},
+	{
+		name: "YVONNE TA",
+		position: "Photographer",
+		schoolAndMajor: "Major @ School",
+		year: "Nth yr",
+		imageUrl: "/images/about/media-team/Yvonne_Ta.jpg",
 		dreamJob: "___ @ ___"
 	},
 	{
@@ -63,9 +63,11 @@ const mediaTeamProfiles: Profile[] = [
 	},
 ];
 
+const ARROW = "\u2192";
+
 export default function MediaTeamPage() {
 	return (
-		<div className='bg-orange-50 overflow-hidden scroll-smooth pb-30'>
+		<div className="bg-orange-50 overflow-hidden scroll-smooth pb-30">
 			<Banner
 				title="MEDIA TEAM"
 			/>
@@ -79,16 +81,13 @@ export default function MediaTeamPage() {
 
 					{/* Description */}
 					<p className="text-center text-zinc-900 text-base md:text-xl font-normal font-['Bona_Nova'] leading-relaxed">
-						Hello World! We&apos;re the Website Development Team. We make sure that the UVSA digital space reflects the heart of our community. From updating event pages
-						to making sure everything runs smoothly behind the scenes, we create with purpose and pride. We&apos;re dedicated to helping students, alumni, and partners
-						find what they need, feel welcomed, and stay engaged with all that we have to offer throughout the year! Our team immerses ourselves in culture while building
-						technical skill for our career. <br /><br />
-						This website was built from from scratch with a dedicated team who worked endlessly meeting with clients, brainstorming designs,
-						and eventually developing it with pure code! Our team is split into 2 sub-teams: designers who create the look, and developers who make the look come to life. We&apos;ll run into
-						issues here and there but we&apos;re always determined to fix those bugs. Read more about our original case study on Medium!<br /><br />
-						For any inquires, fill out the IT Request form below or contact{' '}
-						<a href="mailto:it@uvsa.org" className="text-pink-500">
-							it@uvsa.org
+						Hello! We&apos;re UVSA&apos;s Media Team. You&apos;ll see us at every internal and external event, capturing moments full of energy, laughter, milestones, and the quiet
+						in-between moments that define our community. We&apos;re in charge of preserving the history of the organization through photos and videos that future generations
+						of leaders can look back on. We take pride in highlighting the people who make our organization thrive, and showcase the growth of UVSA year after year. Behind the
+						lens, we dedicate ourselves to making sure every celebration and achievement is remembered and shared.<br /><br />
+						For any inquires, fill out the Media Request form below or contact{' '}
+						<a href="mailto:media@uvsa.org" className="text-pink-500">
+							media@uvsa.org
 						</a>{' '}
 						with any questions.
 					</p>
@@ -100,7 +99,7 @@ export default function MediaTeamPage() {
 				<RequestCard
 					title="Media Request Form"
 					description="Use this if you have any social media requests."
-					buttonText="Fill Out Form →"
+					buttonText={`Fill Out Form ${ARROW}`}
 					link="#"
 					image="/images/ui/media.png"
 				/>
@@ -121,15 +120,7 @@ export default function MediaTeamPage() {
 
 					{/* Button */}
 					<div>
-						<a
-							href="https://uvsa.smugmug.com/"
-							target="_blank"
-							rel="noopener noreferrer"
-							className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-500
-							transition hover:bg-pink-500 hover:text-white"
-						>
-							Event Gallery →
-						</a>
+						<a href="https://uvsa.smugmug.com/" target="_blank" rel="noopener noreferrer" className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base transition hover:bg-pink-500 hover:text-white">{`Event Gallery ${ARROW}`}</a>
 					</div>
 				</div>
 			</div>
@@ -144,15 +135,10 @@ export default function MediaTeamPage() {
 				<NoteFromCoordCard
 					name="VICTOR DAO"
 					position="Media Coordinator"
-					schoolAndMajor="Major @ School, year"
+					schoolAndMajor="CSUF Alum"
 					image="/images/about/media-team/Victor Dao.jpg"
-					dreamJob="___ @ ___"
-					message="Thank you so much for visiting our page! Before this year, the Website Development team was made up of
-					no more than five members and lacked real coding opportunities for students. Seeing this gap, I was motivated to introduce a new
-					career pathway into UVSA with a project that would allow Computer Science-focused students to lead and gain experience with. I've been
-					incredibly lucky to work with such a wonderful team whose dedications have created a meaningful project that will help many others in the future!
-					Each team member is driven, passionate, and is the main reason why this project was able to come together. To get in touch with any of the team members,
-					please don't hesitate to contact it@uvsa.org to get connected."
+					dreamJob=""
+					message="Being part of UVSA has been one of the most rewarding experiences of my creative journey. Through this organization, I've had the honor of working alongside some of the most talented, passionate, and inspiring individuals in the media space (within and beyond SoCal). Each shoot, project, and late-night edit session has reminds me of why I fell in love with a camera in the first place. UVSA gave me the space and support to follow my passion for creating, a safe place to experiment, grow, and believe in the impact of visual storytelling. Surrounding myself with people within this organization gave me the confidence to embrace my desired path as a creative, even if it meant straying away from the traditional university route. I'm endlessly grateful for my team for trusting me to lead them towards a successful season full of growth and unforgettable memories. To get in touch please don't hesitate to contact media@uvsa.org!"
 				/>
 			</div>
 
@@ -165,23 +151,23 @@ export default function MediaTeamPage() {
 				</div>
 			</div>
 
-			<div className='max-w-[1440px] mx-auto py-20 px-4'>
+			<div className="max-w-[1440px] mx-auto py-20 px-4">
 				{/* Row 1: 2 members */}
-				<div className='flex justify-center gap-x-12 gap-y-12 mb-12'>
+				<div className="flex justify-center gap-x-12 gap-y-12 mb-12">
 					{mediaTeamProfiles.slice(0, 2).map((profile, index) => (
 						<ProfileCard key={index} profile={profile} />
 					))}
 				</div>
 
 				{/* Row 2: 3 members */}
-				<div className='flex justify-center gap-x-12 gap-y-12 mb-12'>
+				<div className="flex justify-center gap-x-12 gap-y-12 mb-12">
 					{mediaTeamProfiles.slice(2, 5).map((profile, index) => (
 						<ProfileCard key={index + 2} profile={profile} />
 					))}
 				</div>
 
 				{/* Row 3: 2 members */}
-				<div className='flex justify-center gap-x-12 gap-y-12'>
+				<div className="flex justify-center gap-x-12 gap-y-12">
 					{mediaTeamProfiles.slice(5, 7).map((profile, index) => (
 						<ProfileCard key={index + 5} profile={profile} />
 					))}
