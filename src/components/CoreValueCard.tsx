@@ -24,7 +24,7 @@ const CoreValueCard: React.FC<CoreValueCardProps> = ({profile}) => {
     }
     
     return(
-        <div className="mx-7 w-81.25 text-center bg-white shadow-[0px_4px_8px_0px_rgba(0,0,0,0.25)]">
+        <div className="w-81.25 text-center bg-white shadow-[0px_4px_8px_0px_rgba(0,0,0,0.25)]">
             <div className="flex flex-col justify-center items-center my-12.5">
                 <Image
                     src={profile.image}
