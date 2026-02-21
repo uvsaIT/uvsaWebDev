@@ -40,12 +40,12 @@ const Banner = ({
 
           {/* Content */}
           <div className="relative z-10 flex flex-col items-center justify-center px-6 py-16 text-center max-w-[1061px]">
-            <h1 className="text-red-800 text-5xl md:text-7xl lg:text-8xl font-bold font-['Bona_Nova_SC'] leading-[1.1]">
+            <h1 className="text-[#9C0400] text-5xl md:text-7xl lg:text-8xl font-bold font-['Bona_Nova_SC'] leading-[1.1]">
               {title}
             </h1>
 
             {subtitle && (
-              <p className="mt-6 text-zinc-900 text-xl md:text-2xl font-normal font-['Bona_Nova'] leading-[1.45]">
+              <p className="mt-6 text-[#191919] text-xl md:text-2xl font-normal font-['Bona_Nova'] leading-[1.45]">
                 {subtitle}
               </p>
             )}

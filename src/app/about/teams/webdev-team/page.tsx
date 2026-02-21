@@ -116,7 +116,7 @@ const webDevProfiles: Profile[] = [
 
 export default function WebDevTeamPage() {
 	return (
-		<div className='bg-orange-50 overflow-hidden scroll-smooth pb-30'>
+		<div className='bg-[#FFF9F3] overflow-hidden scroll-smooth pb-30'>
 			<Banner
       		title="WEBSITE DEVELOPMENT TEAM"
     		/>
@@ -124,12 +124,12 @@ export default function WebDevTeamPage() {
 			<section className="mx-auto px-4 py-20 max-w-[984px]">
 			<div className="flex flex-col items-center gap-6">
 				{/* Section Title */}
-				<h2 className="text-center font-['Bona_Nova_SC'] text-3xl md:text-4xl font-bold text-lime-700">
+				<h2 className="text-center font-['Bona_Nova_SC'] text-3xl md:text-4xl font-bold text-[#587432]">
 				WHAT WE DO
 				</h2>
 
 				{/* Description */}
-				<p className="text-center text-zinc-900 text-base md:text-xl font-normal font-['Bona_Nova'] leading-relaxed">
+				<p className="text-center text-[#191919] text-base md:text-xl font-normal font-['Bona_Nova'] leading-relaxed">
 				Hello World! We’re the Website Development Team. We make sure that the UVSA digital space reflects the heart of our community. From updating event pages
 				to making sure everything runs smoothly behind the scenes, we create with purpose and pride. We’re dedicated to helping students, alumni, and partners
 				find what they need, feel welcomed, and stay engaged with all that we have to offer throughout the year! Our team immerses ourselves in culture while building
@@ -138,7 +138,7 @@ export default function WebDevTeamPage() {
 				and eventually developing it with pure code! Our team is split into 2 sub-teams: designers who create the look, and developers who make the look come to life. We’ll run into
 				issues here and there but we’re always determined to fix those bugs. Read more about our original case study on Medium!<br /><br />
 				For any inquiries, fill out the IT Request form below or contact{' '}
-				<a href="mailto:it@uvsa.org" className="text-pink-500">
+				<a href="mailto:it@uvsa.org" className="text-[#D75B82]">
 					it@uvsa.org
 				</a>{' '}
 				with any questions.
@@ -161,7 +161,7 @@ export default function WebDevTeamPage() {
 			{/* Note from Coordinator */}
 			<div className="mx-auto px-4 py-24 max-w-[1000px]">
 			{/* Title */}
-			<h2 className="text-center text-lime-700 text-4xl font-bold font-['Bona_Nova_SC'] mb-10">
+			<h2 className="text-center text-[#587432] text-4xl font-bold font-['Bona_Nova_SC'] mb-10">
 				NOTE FROM THE COORDINATOR
 			</h2>
 
@@ -182,10 +182,10 @@ export default function WebDevTeamPage() {
 			</div>
 
 			<div className="flex flex-col items-center gap-[25px] pt-24">
-			<div className="text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">
+			<div className="text-[#587432] text-4xl font-bold font-['Bona_Nova_SC']">
 				TEAM MEMBERS
 			</div>
-			<div className="text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
+			<div className="text-[#364E63] text-3xl font-bold font-['Bona_Nova_SC']">
 				2025-2026
 			</div>
 			</div>

@@ -35,7 +35,7 @@ const RequestCard: React.FC<RequestCardProps> = ({
 
       {/* Text content */}
       <div className="flex-1 flex flex-col gap-2">
-        <h2 className="text-lime-700 text-2xl md:text-3xl font-bold font-['Bona_Nova_SC']">
+        <h2 className="text-[#587432] text-2xl md:text-3xl font-bold font-['Bona_Nova_SC']">
           {title}
         </h2>
         <p className="text-black text-base md:text-xl font-normal font-['Bona_Nova']">
@@ -50,14 +50,14 @@ const RequestCard: React.FC<RequestCardProps> = ({
             href={link}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-500 
-            transition hover:bg-pink-500 hover:text-white"
+            className="inline-block px-6 py-3 rounded-md outline outline-2 outline-[#D75B82] text-[#D75B82] font-['Bona_Nova'] font-medium text-base hover:bg-[#D75B82] 
+            transition hover:bg-[#D75B82] hover:text-white"
           >
             {buttonText}
           </a>
         ) : (
-          <button className="inline-block px-6 py-3 rounded-md outline outline-2 outline-pink-500 text-pink-500 font-['Bona_Nova'] font-medium text-base hover:bg-pink-500 
-          transition hover:bg-pink-500 hover:text-white">
+          <button className="inline-block px-6 py-3 rounded-md outline outline-2 outline-[#D75B82] text-[#D75B82] font-['Bona_Nova'] font-medium text-base hover:bg-[#D75B82] 
+          transition hover:bg-[#D75B82] hover:text-white">
             {buttonText}
           </button>
         )}

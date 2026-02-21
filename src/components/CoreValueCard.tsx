@@ -18,7 +18,7 @@ const CoreValueCard: React.FC<CoreValueCardProps> = ({profile}) => {
                     height={150}
                 />
 
-                <h2 className='mt-6 text-4xl font-bold font-["Bona_Nova_SC"] text-slate-600'>
+                <h2 className='mt-6 text-4xl font-bold font-["Bona_Nova_SC"] text-[#364E63]'>
                     {profile.name}
                 </h2>
 

@@ -74,7 +74,7 @@ function CoordinatorCard({
         <div
           className="
             absolute top-0 left-0 w-full h-full
-            bg-amber-500 overflow-hidden
+            bg-[#F19516] overflow-hidden
             rounded-tl-[44px] rounded-br-[44px]
             p-3 sm:p-4 md:p-6 flex items-center justify-center
             [backface-visibility:hidden]

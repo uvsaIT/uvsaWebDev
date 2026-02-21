@@ -47,8 +47,8 @@ const Navbar = () => {
             {/* Support Us */}
             <NavigationMenuItem>
               <NavigationMenuLink asChild className="!bg-transparent">
-                <Link href="/support">
-                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-lime-700 transition-colors">
+                <Link href="https://www.paypal.com/donate/?hosted_button_id=DWK7DMBHYDM3U">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#587432] transition-colors">
                     Support Us
                   </div>
                 </Link>
@@ -121,7 +121,7 @@ const Navbar = () => {
             <NavigationMenuItem>
               <NavigationMenuLink asChild className="!bg-transparent">
                 <Link href="/events">
-                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-lime-700 transition-colors">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#587432] transition-colors">
                     Events
                   </div>
                 </Link>
@@ -132,7 +132,7 @@ const Navbar = () => {
             <NavigationMenuItem>
               <NavigationMenuLink asChild className="!bg-transparent">
                 <Link href="/resources">
-                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-lime-700 transition-colors">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#587432] transition-colors">
                     Resources
                   </div>
                 </Link>
@@ -144,8 +144,8 @@ const Navbar = () => {
 
       {/* Desktop Get Involved Button */}
       <Link
-        href="/get-involved"
-        className="hidden lg:inline-flex w-40 h-11 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 text-pink-500 hover:bg-pink-500 hover:text-background transition-colors duration-300 justify-center items-center cursor-pointer text-xl"
+        href="https://docs.google.com/forms/d/e/1FAIpQLSdJ1y62K444EIlluM_vuLRqi3Ttnvg-UhX3qjNBiinU09fEIQ/viewform"
+        className="hidden lg:inline-flex w-40 h-11 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-[#D75B82] text-[#D75B82] hover:bg-[#D75B82] hover:text-background transition-colors duration-300 justify-center items-center cursor-pointer text-xl"
       >
         Get Involved
       </Link>
@@ -179,7 +179,7 @@ const Navbar = () => {
           <nav className="flex flex-col py-2">
             {/* Support Us */}
             <Link
-              href="/support"
+              href="https://www.paypal.com/donate/?hosted_button_id=DWK7DMBHYDM3U"
               className="px-6 py-4 text-black font-bona-nova-sc text-lg font-bold hover:bg-gray-50 transition-colors"
               onClick={closeAllMenus}
             >
@@ -211,21 +211,21 @@ const Navbar = () => {
                   {/* About Links */}
                   <Link
                     href="/about/what-is-uvsa"
-                    className="block px-8 py-3 text-gray-700 hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                    className="block px-8 py-3 text-gray-700 hover:text-[#D75B82] hover:bg-gray-100 transition-colors"
                     onClick={closeAllMenus}
                   >
                     What is UVSA
                   </Link>
                   <Link
                     href="/about/mission-bylaws"
-                    className="block px-8 py-3 text-gray-700 hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                    className="block px-8 py-3 text-gray-700 hover:text-[#D75B82] hover:bg-gray-100 transition-colors"
                     onClick={closeAllMenus}
                   >
                     Mission & By-Laws
                   </Link>
                   <Link
                     href="/about/constituent-schools-and-iccs"
-                    className="block px-8 py-3 text-gray-700 hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                    className="block px-8 py-3 text-gray-700 hover:text-[#D75B82] hover:bg-gray-100 transition-colors"
                     onClick={closeAllMenus}
                   >
                     Member Schools
@@ -254,28 +254,28 @@ const Navbar = () => {
                     <div className="bg-white/50">
                       <Link
                         href="/about/teams"
-                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-[#D75B82] hover:bg-gray-100 transition-colors"
                         onClick={closeAllMenus}
                       >
                         Main Staff
                       </Link>
                       <Link
                         href="/about/teams/webdev-team"
-                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-[#D75B82] hover:bg-gray-100 transition-colors"
                         onClick={closeAllMenus}
                       >
                         Web Dev Team
                       </Link>
                       <Link
                         href="/about/teams/media-team"
-                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-[#D75B82] hover:bg-gray-100 transition-colors"
                         onClick={closeAllMenus}
                       >
                         Media Team
                       </Link>
                       <Link
                         href="/about/teams/pr-team"
-                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-pink-500 hover:bg-gray-100 transition-colors"
+                        className="block px-10 py-2.5 text-gray-600 text-sm hover:text-[#D75B82] hover:bg-gray-100 transition-colors"
                         onClick={closeAllMenus}
                       >
                         PR Team
@@ -307,8 +307,8 @@ const Navbar = () => {
             {/* Get Involved Button */}
             <div className="px-6 py-4 border-t border-gray-100">
               <Link
-                href="/get-involved"
-                className="block w-full text-center px-5 py-3 rounded-lg bg-pink-500 text-white font-bona-nova-sc text-lg font-bold hover:bg-pink-600 transition-colors"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSdJ1y62K444EIlluM_vuLRqi3Ttnvg-UhX3qjNBiinU09fEIQ/viewform"
+                className="block w-full text-center px-5 py-3 rounded-lg bg-[#D75B82] text-white font-bona-nova-sc text-lg font-bold hover:bg-pink-600 transition-colors"
                 onClick={closeAllMenus}
               >
                 Get Involved
