@@ -58,7 +58,7 @@ const mediaTeamProfiles: Profile[] = [
 
 export default function MediaTeamPage() {
 	return (
-		<div className='bg-orange-50 overflow-hidden scroll-smooth pb-30'>
+		<div className='bg-[#FFF5EB] overflow-hidden scroll-smooth pb-30'>
 			<Banner
       		title="MEDIA TEAM"
     		/>
@@ -66,17 +66,17 @@ export default function MediaTeamPage() {
 			<section className="mx-auto px-4 py-20 max-w-[984px]">
 			<div className="flex flex-col items-center gap-6">
 				{/* Section Title */}
-				<h2 className="text-center font-['Bona_Nova_SC'] text-3xl md:text-4xl font-bold text-lime-700">
+				<h2 className="text-center font-['Bona_Nova_SC'] text-3xl md:text-4xl font-bold text-[#587432]">
 				WHAT WE DO
 				</h2>
 
 				{/* Description */}
-				<p className="text-center text-zinc-900 text-base md:text-xl font-normal font-['Bona_Nova'] leading-relaxed">
+				<p className="text-center text-[#191919] text-base md:text-xl font-normal font-['Bona_Nova'] leading-relaxed">
 				Hello! We’re UVSA’s Media Team. You’ll see us at every internal and external event, capturing moments full of energy, laughter, milestones, and the quiet in-between moments that define our community. 
                 We’re in charge of preserving the history of the organization through photos and videos that future generations of leaders can look back on. We take pride in highlighting the people who make our organization 
                 thrive, and showcase the growth of UVSA year after year. Behind the lens, we dedicate ourselves to making sure every celebration and achievement is remembered and shared.  <br /><br />
 				For any inquires, fill out the Media Request form below or contact media@uvsa.org with any questions.{' '}
-				<a href="mailto:media@uvsa.org" className="text-pink-500">
+				<a href="mailto:media@uvsa.org" className="text-[#D75B82]">
 					media@uvsa.org
 				</a>{' '}
 				with any questions.
@@ -105,7 +105,7 @@ export default function MediaTeamPage() {
 			{/* Note from Coordinator */}
 			<div className="mx-auto px-4 py-24 max-w-[1000px]">
 			{/* Title */}
-			<h2 className="text-center text-lime-700 text-4xl font-bold font-['Bona_Nova_SC'] mb-10">
+			<h2 className="text-center text-[#587432] text-4xl font-bold font-['Bona_Nova_SC'] mb-10">
 				NOTE FROM THE COORDINATOR
 			</h2>
 
@@ -125,10 +125,10 @@ export default function MediaTeamPage() {
 			</div>
 
 			<div className="flex flex-col items-center gap-[25px] pt-24">
-			<div className="text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">
+			<div className="text-[#587432] text-4xl font-bold font-['Bona_Nova_SC']">
 				TEAM MEMBERS
 			</div>
-			<div className="text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
+			<div className="text-[#364E63] text-3xl font-bold font-['Bona_Nova_SC']">
 				2025-2026
 			</div>
 			</div>

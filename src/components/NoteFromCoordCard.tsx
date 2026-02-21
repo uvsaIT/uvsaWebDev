@@ -39,7 +39,7 @@ const NoteFromCoordCard: React.FC<NoteFromCoordCardProps> = ({
             <a
                 key={index}
                 href={`mailto:${part}`}
-                className="text-pink-500"
+                className="text-[#D75B82]"
             >
                 {part}
             </a>
@@ -77,25 +77,25 @@ const NoteFromCoordCard: React.FC<NoteFromCoordCardProps> = ({
         {/* Coordinator Info + Message */}
         <div className="flex-1 flex flex-col gap-2">
             <div className="text-center md:text-left">
-                <h3 className="text-red-800 text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC']">
+                <h3 className="text-[#9C0400] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC']">
                     {name}
                 </h3>
-                <p className="text-zinc-900 text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova']">
+                <p className="text-[#191919] text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova']">
                     {position}
                 </p>
-                <p className="text-zinc-900 text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova']">
+                <p className="text-[#191919] text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova']">
                     {schoolAndMajor}
                 </p>
 
                 {/* Render Dream Job only if it exists */}
                 {dreamJob && (
-                    <p className="text-zinc-900 text-sm sm:text-base md:text-lg font-bold font-['Bona_Nova']">
+                    <p className="text-[#191919] text-sm sm:text-base md:text-lg font-bold font-['Bona_Nova']">
                         Dream Job: <span className="font-normal">{dreamJob}</span>
                     </p>
                 )}
             </div>
 
-            <p className="text-zinc-900 text-sm sm:text-base md:text-lg font-normal font-['Bona_Nova']">
+            <p className="text-[#191919] text-sm sm:text-base md:text-lg font-normal font-['Bona_Nova']">
                 {parseMessageWithEmail(message)}
             </p>
 </div>

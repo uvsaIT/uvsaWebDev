@@ -59,7 +59,7 @@ const prTeamProfiles: Profile[] = [
 
 export default function PrTeamPage() {
 	return (
-		<div className='bg-orange-50 overflow-hidden scroll-smooth pb-30'>
+		<div className='bg-[#FFF5EB] overflow-hidden scroll-smooth pb-30'>
 			<Banner
       		title="PR TEAM"
     		/>
@@ -67,12 +67,12 @@ export default function PrTeamPage() {
 			<section className="mx-auto px-4 py-20 max-w-[984px]">
 			<div className="flex flex-col items-center gap-6">
 				{/* Section Title */}
-				<h2 className="text-center font-['Bona_Nova_SC'] text-3xl md:text-4xl font-bold text-lime-700">
+				<h2 className="text-center font-['Bona_Nova_SC'] text-3xl md:text-4xl font-bold text-[#587432]">
 				WHAT WE DO
 				</h2>
 
 				{/* Description */}
-				<p className="text-center text-zinc-900 text-base md:text-xl font-normal font-['Bona_Nova'] leading-relaxed">
+				<p className="text-center text-[#191919] text-base md:text-xl font-normal font-['Bona_Nova'] leading-relaxed">
 				Hello! We are the PR & Communications Team. We help keep everyone informed, connected, and engaged through social media. We’re behind the posts you see on your feed, the newsletters in your inbox, and the announcements that help the community stay on the 
                 same page. Our responsibility is to make sure UVSA’s voice stays clear across every platform!
                 <br /><br />
@@ -81,7 +81,7 @@ export default function PrTeamPage() {
                 as a community!
                 <br /><br />
 				For any inquiries, please contact{' '}
-				<a href="mailto:public.relations@uvsa.org" className="text-pink-500">
+				<a href="mailto:public.relations@uvsa.org" className="text-[#D75B82]">
 					public.relations@uvsa.org
 				</a>{' '}
 				with any questions.
@@ -93,7 +93,7 @@ export default function PrTeamPage() {
 			{/* Note from Coordinator */}
 			<div className="mx-auto px-4 py-24 max-w-[1000px]">
 			{/* Title */}
-			<h2 className="text-center text-lime-700 text-4xl font-bold font-['Bona_Nova_SC'] mb-16">
+			<h2 className="text-center text-[#587432] text-4xl font-bold font-['Bona_Nova_SC'] mb-16">
             COORDINATOR
             </h2>
 
@@ -102,10 +102,10 @@ export default function PrTeamPage() {
 			</div>
 
 			<div className="flex flex-col items-center gap-[25px] pt-24">
-			<div className="text-lime-700 text-4xl font-bold font-['Bona_Nova_SC']">
+			<div className="text-[#587432] text-4xl font-bold font-['Bona_Nova_SC']">
 				TEAM MEMBERS
 			</div>
-			<div className="text-slate-600 text-3xl font-bold font-['Bona_Nova_SC']">
+			<div className="text-[#364E63] text-3xl font-bold font-['Bona_Nova_SC']">
 				2025-2026
 			</div>
 			</div>
