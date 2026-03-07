@@ -107,7 +107,7 @@ export default function OffScreenCarousel({ images }: Props) {
         <Image
             src="/images/ui/chevron-left.svg"
             alt="left button"
-            className="absolute left-[5%] sm:left-[15%] md:left-[20%] lg:left-[18%] xl:left-[20%] top-1/2 -translate-y-1/2 z-30 cursor-pointer w-8 h-8 sm:w-10 sm:h-10 md:w-[50px] md:h-[50px] lg:w-[60px] lg:h-[60px]"
+            className="absolute left-[5%] sm:left-[10%] md:left-[5%] lg:left-[18%] xl:left-[15%] top-1/2 -translate-y-1/2 z-30 cursor-pointer w-8 h-8 sm:w-10 sm:h-10 md:w-[50px] md:h-[50px] lg:w-[60px] lg:h-[60px]"
             width={60}
             height={60}
             onClick={prev}
@@ -117,7 +117,7 @@ export default function OffScreenCarousel({ images }: Props) {
         <Image
             src="/images/ui/chevron-right.svg"
             alt="right button"
-            className="absolute right-[5%] sm:right-[15%] md:right-[20%] lg:right-[18%] xl:right-[20%] top-1/2 -translate-y-1/2 z-30 cursor-pointer w-8 h-8 sm:w-10 sm:h-10 md:w-[50px] md:h-[50px] lg:w-[60px] lg:h-[60px]"
+            className="absolute right-[5%] sm:right-[10%] md:right-[5%] lg:right-[18%] xl:right-[15%] top-1/2 -translate-y-1/2 z-30 cursor-pointer w-8 h-8 sm:w-10 sm:h-10 md:w-[50px] md:h-[50px] lg:w-[60px] lg:h-[60px]"
             width={60}
             height={60}
             onClick={next}
