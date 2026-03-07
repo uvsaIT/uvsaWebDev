@@ -103,7 +103,9 @@ function OpenPositions() {
           </p>
 
           <a
-            href="#get-involved"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfk61wjDLP0dyXucb3hYEkhuUXZ-i-f2PoItXU6Fe_tQ4LDRg/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-6 md:mt-8 inline-flex h-12 items-center justify-center rounded-md px-5 font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-[#D75B82] outline outline-[2.61px] outline-offset-[-2.61px] outline-[#D75B82] hover:bg-[#D75B82] hover:text-white transition-colors"
           >
             Get Involved

@@ -22,23 +22,25 @@ const RequestCard: React.FC<RequestCardProps> = ({
 
 }) => {
   return (
-      <div className="bg-white overflow-hidden p-6 w-full max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center gap-6">
-      
+      <div className="bg-[#FFFFFF] overflow-hidden p-6 w-full max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center gap-6">
+  
       {/* Computer Image */}
-      <div className="hidden md:block w-20 h-20 relative">
-        <img
-          src={image}
-          alt="Computer"
-          className="w-full h-full object-contain"
-        />
-      </div>
+      {image && (
+        <div className="hidden md:block w-20 h-20 relative">
+          <img
+            src={image}
+            alt="Computer"
+            className="w-full h-full object-contain"
+          />
+        </div>
+      )}
 
       {/* Text content */}
       <div className="flex-1 flex flex-col gap-2">
         <h2 className="text-[#587432] text-2xl md:text-3xl font-bold font-['Bona_Nova_SC']">
           {title}
         </h2>
-        <p className="text-black text-base md:text-xl font-normal font-['Bona_Nova']">
+        <p className="text-[#000000] text-base md:text-xl font-normal font-['Bona_Nova']">
           {description}
         </p>
       </div>
@@ -63,6 +65,7 @@ const RequestCard: React.FC<RequestCardProps> = ({
         )}
       </div>
     </div>
+
   );
    
 };
