@@ -146,7 +146,7 @@ const iccProfiles: ICCProfile[] = [
 function MeetOurICCs() {
   return (
     <>
-        <div className="self-stretch text-center justify-start text-lime-700 text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] px-4">
+        <div className="self-stretch text-center justify-start text-[#587432] text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] px-4">
           MEET THE INTER-COLLEGIATE COUNCIL!
         </div>
         <div className="w-full max-w-[1057px] mx-auto text-center justify-start text-black text-sm sm:text-base md:text-lg lg:text-xl font-normal mt-6 md:mt-10 px-4">
@@ -156,7 +156,7 @@ function MeetOurICCs() {
           The ICC select a Chair and Vice Chair who will be responsible for the council's coordination for the year. For a description of each position and duties,
           please refer to the UVSA Bylaws.
         </div>
-        <div className="self-stretch text-center justify-start text-slate-600 text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mt-8 md:mt-15 px-4">2025-2026 REPRESENTATIVES</div>
+        <div className="self-stretch text-center justify-start text-[#364E63] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mt-8 md:mt-15 px-4">2025-2026 REPRESENTATIVES</div>
 
       {/* Profiles Grid */}
 			<div className='max-w-[1440px] mx-auto my-12 md:my-20 px-4'>

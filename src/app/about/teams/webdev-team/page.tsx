@@ -116,7 +116,7 @@ const webDevProfiles: Profile[] = [
 
 export default function WebDevTeamPage() {
 	return (
-		<div className='bg-[#FFF5EB] overflow-hidden scroll-smooth pb-30'>
+		<div className='bg-[#FFF9F3] overflow-hidden scroll-smooth pb-30'>
 			<Banner
       		title="WEBSITE DEVELOPMENT TEAM"
     		/>

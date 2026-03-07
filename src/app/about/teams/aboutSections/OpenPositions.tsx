@@ -91,12 +91,12 @@ function OpenPositions() {
         <div className="col-span-1 lg:col-span-5">
           <h2
             id="open-positions-title"
-            className="font-['Bona_Nova_SC'] text-2xl sm:text-3xl md:text-4xl font-bold text-lime-700"
+            className="font-['Bona_Nova_SC'] text-2xl sm:text-3xl md:text-4xl font-bold text-[#587432]"
           >
             OPEN POSITIONS
           </h2>
 
-          <p className="mt-4 md:mt-6 max-w-[480px] font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900">
+          <p className="mt-4 md:mt-6 max-w-[480px] font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-[#191919]">
             Current opportunities are posted as they become available. Reach out
             to a current staff member for more information on ways to get
             involved!
@@ -106,7 +106,7 @@ function OpenPositions() {
             href="https://docs.google.com/forms/d/e/1FAIpQLSfk61wjDLP0dyXucb3hYEkhuUXZ-i-f2PoItXU6Fe_tQ4LDRg/viewform"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-flex h-12 items-center justify-center rounded-md px-5 font-['Bona_Nova'] text-xl text-pink-500 outline outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 hover:bg-pink-50 transition-colors"
+            className="mt-6 md:mt-8 inline-flex h-12 items-center justify-center rounded-md px-5 font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-[#D75B82] outline outline-[2.61px] outline-offset-[-2.61px] outline-[#D75B82] hover:bg-[#D75B82] hover:text-white transition-colors"
           >
             Get Involved
           </a>
@@ -117,21 +117,21 @@ function OpenPositions() {
           {POSITIONS.map((item) => (
             <details
               key={item.id}
-              className="group rounded-md bg-white outline outline-1 outline-offset-[-1px] outline-lime-700 open:shadow-[0_0_0_2px_rgba(124,166,113,0.35)] transition-all"
+              className="group rounded-md bg-white outline outline-1 outline-offset-[-1px] outline-[#587432] open:shadow-[0_0_0_2px_rgba(124,166,113,0.35)] transition-all"
             >
               {/* Summary */}
               <summary
                 className="list-none grid w-full grid-cols-[1fr_auto] items-center gap-4 px-4 sm:px-6 py-4 sm:py-5 cursor-pointer"
                 aria-controls={`${item.id}-panel`}
               >
-                <span className="font-['Bona_Nova'] text-lg sm:text-xl md:text-2xl text-slate-600">
+                <span className="font-['Bona_Nova'] text-lg sm:text-xl md:text-2xl text-[#364E63]">
                   {item.title}
                 </span>
 
                 {/* Down Arrow */}
                 <span
                   aria-hidden
-                  className="relative inline-flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full border-2 border-pink-500 transition-transform duration-300 group-open:rotate-180"
+                  className="relative inline-flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full border-2 border-[#D75B82] transition-transform duration-300 group-open:rotate-180"
                 >
                   <Image
                     src="/images/ui/pink_down_arrow.svg"

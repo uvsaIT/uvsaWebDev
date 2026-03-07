@@ -195,7 +195,7 @@ const ActiveMembersCard = ({
           {/* Contact Section */}
           {contact && (
             <div className="mb-4 p-4 -m-2" onClick={(e) => e.stopPropagation()}>
-              <h4 className="text-zinc-900 text-base font-bold font-['Bona_Nova'] mb-2">
+              <h4 className="text-[#191919] text-base font-bold font-['Bona_Nova'] mb-2">
                 Contact
               </h4>
               <ul className="list-none">
@@ -206,7 +206,7 @@ const ActiveMembersCard = ({
                       href={contact.instagram}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-pink-500 underline"
+                      className="text-[#D75B82] underline"
                       onClick={(e) => e.stopPropagation()}
                     >
                       Instagram
@@ -220,7 +220,7 @@ const ActiveMembersCard = ({
                       href={contact.facebook}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-pink-500 underline"
+                      className="text-[#D75B82] underline"
                       onClick={(e) => e.stopPropagation()}
                     >
                       Facebook
@@ -234,7 +234,7 @@ const ActiveMembersCard = ({
                       href={contact.website}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-pink-500 underline"
+                      className="text-[#D75B82] underline"
                       onClick={(e) => e.stopPropagation()}
                     >
                       Website
@@ -246,7 +246,7 @@ const ActiveMembersCard = ({
                     •{" "}
                     <a
                       href={`mailto:${contact.email}`}
-                      className="text-pink-500 underline"
+                      className="text-[#D75B82] underline"
                       onClick={(e) => e.stopPropagation()}
                     >
                       Email

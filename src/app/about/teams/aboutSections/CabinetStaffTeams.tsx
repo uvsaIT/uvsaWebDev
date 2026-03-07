@@ -7,11 +7,11 @@ function CabinetStaffTeams() {
     <section id="teams" className="relative mx-auto w-full max-w-[1440px] mb-16 md:mb-24 lg:mb-[140px] px-4">
       {/* Header */}
       <div className="text-center mb-12 md:mb-16">
-        <div className="text-lime-700 text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC']">
+        <div className="text-[#587432] text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC']">
           CABINET STAFF – Teams
         </div>
 
-        <div className="mt-4 md:mt-[18px] text-zinc-900 text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova']">
+        <div className="mt-4 md:mt-[18px] text-[#191919] text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova']">
           UVSA's Cabinet Staff includes supporting members who assist in
           upholding the organization's programs, events, and operations. From
           the Inter-Collegiate Council to project teams, these individuals
@@ -22,10 +22,10 @@ function CabinetStaffTeams() {
           <br />
           <br />
           {/* Separated section */}
-          <div className="text-slate-600 text-base sm:text-lg md:text-xl font-bold font-['Bona_Nova'] mt-4 md:mt-6">
+          <div className="text-[#364E63] text-base sm:text-lg md:text-xl font-bold font-['Bona_Nova'] mt-4 md:mt-6">
             Interested in joining a team?
           </div>
-          <div className="text-zinc-900 text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova']">
+          <div className="text-[#191919] text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova']">
             We're always looking for dedicated volunteers who want to grow,
             collaborate, and make an impact. Whether you're new to UVSA or a
             returning member, there's a place for you! Reach out to a current
@@ -33,7 +33,7 @@ function CabinetStaffTeams() {
             open positions{" "}
             <Link
               href="#open-positions"
-              className="text-pink-500 text-base sm:text-lg md:text-xl font-bold font-['Bona_Nova'] underline decoration-pink-500/50 underline-offset-2"
+              className="text-[#D75B82] text-base sm:text-lg md:text-xl font-bold font-['Bona_Nova'] underline decoration-[#D75B82]/50 underline-offset-2"
             >
               here.
             </Link>
@@ -43,7 +43,7 @@ function CabinetStaffTeams() {
 
       {/* General Staff Section */}
       <div className="mb-12 md:mb-16">
-        <div className="text-center text-slate-600 text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mb-6 md:mb-8">
+        <div className="text-center text-[#364E63] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mb-6 md:mb-8">
           General Staff
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 place-items-center gap-4 md:gap-x-[22px]">
@@ -86,7 +86,7 @@ function CabinetStaffTeams() {
 
       {/* Event Staff Section */}
       <div>
-        <div className="text-center text-slate-600 text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mb-6 md:mb-8">
+        <div className="text-center text-[#364E63] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mb-6 md:mb-8">
           Event Staff
         </div>
         <div className="grid grid-cols-2 place-items-center gap-4 md:gap-x-[22px] max-w-2xl mx-auto">

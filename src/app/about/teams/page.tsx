@@ -7,7 +7,7 @@ import OpenPositions from "./aboutSections/OpenPositions";
 
 export default function TeamsPage() {
   return (
-    <main className="bg-orange-50 scroll-smooth pb-30">
+    <main className="bg-[#FFF9F3] scroll-smooth pb-30">
       <div className="relative">
         <div><Headline /></div>
         <div className="py-12"><ExecutiveBoard /></div>

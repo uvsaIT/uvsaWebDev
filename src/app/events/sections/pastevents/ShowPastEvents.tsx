@@ -87,7 +87,7 @@ function ShowPastEvents() {
     return (
         <div className="w-full max-w-[1284px] mx-auto mt-12 md:mt-24 lg:mt-48 mb-12 md:mb-24 lg:mb-48 px-4">
             {/* Title */}
-            <div className="text-center text-lime-700 text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] mb-8 md:mb-12">
+            <div className="text-center text-[#587432] text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] mb-8 md:mb-12">
                 PAST EVENTS
             </div>
 
@@ -97,7 +97,7 @@ function ShowPastEvents() {
                 <button
                     onClick={handlePrevious}
                     disabled={isPrevDisabled}
-                    className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 md:-translate-x-4 z-10 w-6 h-8 md:w-8 md:h-10 outline outline-offset-[-2.50px] outline-[3px] md:outline-[5px] outline-slate-600 hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed origin-top-left rotate-180"
+                    className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 md:-translate-x-4 z-10 w-6 h-8 md:w-8 md:h-10 outline outline-offset-[-2.50px] outline-[3px] md:outline-[5px] outline-[#364E63] hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed origin-top-left rotate-180"
                 >
                 </button>
 
@@ -114,14 +114,14 @@ function ShowPastEvents() {
                 <button
                     onClick={handleNext}
                     disabled={isNextDisabled}
-                    className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 md:translate-x-4 z-10 w-6 h-8 md:w-8 md:h-10 outline-[3px] md:outline-[5px] outline-offset-[-2.50px] outline-slate-600 hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
+                    className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 md:translate-x-4 z-10 w-6 h-8 md:w-8 md:h-10 outline-[3px] md:outline-[5px] outline-offset-[-2.50px] outline-[#364E63] hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
                 >
                 </button>
             </div>
 
             {/* View All Button */}
             <div className="text-center mt-8 md:mt-12">
-                <a href="https://uvsa.smugmug.com/" target="_blank" rel="noopener noreferrer" className="text-pink-500 text-xl md:text-2xl font-normal font-['Bona_Nova'] leading-6 hover:text-pink-600 transition-colors cursor-pointer">
+                <a href="https://uvsa.smugmug.com/" target="_blank" rel="noopener noreferrer" className="text-[#D75B82] text-xl md:text-2xl font-normal font-['Bona_Nova'] leading-6 hover:text-pink-600 transition-colors cursor-pointer">
                     View All
                 </a>
             </div>

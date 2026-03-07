@@ -40,7 +40,7 @@ function GetInvolved() {
 			{/* Screenwide Gradient */}
 			<div className='flex flex-col md:flex-row mt-8 md:mt-12 w-full'>
 				{/* Left Side */}
-				<div className='relative w-full md:w-[50%] h-auto md:h-128 flex flex-col items-center bg-gradient-to-b from-white from-30% to-amber-500/75 p-4 md:p-0'>
+				<div className='relative w-full md:w-[50%] h-auto md:h-128 flex flex-col items-center bg-gradient-to-b from-white from-30% to-[#F19516]/75 p-4 md:p-0'>
 					<h3 className="mt-4 md:mt-7 text-2xl md:text-3xl text-[#364E63] font-bold font-['Bona_Nova_SC']">
 						Student Engagement
 					</h3>
@@ -58,7 +58,7 @@ function GetInvolved() {
 				</div>
 
 				{/* Right Side */}
-				<div className='relative w-full md:w-[50%] h-auto md:h-128 flex flex-col items-center bg-gradient-to-b from-amber-500/75 to-70% to-white p-4 md:p-0'>
+				<div className='relative w-full md:w-[50%] h-auto md:h-128 flex flex-col items-center bg-gradient-to-b from-[#F19516]/75 to-70% to-white p-4 md:p-0'>
 					<h3 className="mt-4 md:mt-7 text-2xl md:text-3xl text-[#364E63] font-bold font-['Bona_Nova_SC']">
 						Donations and Sponsors
 					</h3>
@@ -77,8 +77,8 @@ function GetInvolved() {
 					</p>
 
 					<Link
-						className='w-36 md:w-44 h-10 md:h-12 my-6 md:my-8 px-3 md:px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 flex justify-center items-center gap-3.5 text-pink-500 text-base md:text-xl cursor-pointer
-                                    hover:bg-pink-500 hover:text-background transition-colors duration-300'
+						className='w-36 md:w-44 h-10 md:h-12 my-6 md:my-8 px-3 md:px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-[#D75B82] flex justify-center items-center gap-3.5 text-[#D75B82] text-base md:text-xl cursor-pointer
+                                    hover:bg-[#D75B82] hover:text-background transition-colors duration-300'
 						href='/support'
 					>
 						Support Us!
@@ -88,7 +88,7 @@ function GetInvolved() {
 						To learn more about becoming a sponsor, please email us
 						at{" "}
 						<Link
-							className="text-pink-500 text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova'] underline"
+							className="text-[#D75B82] text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova'] underline"
 							href='mailto:contact@uvsa.org'
 							target='_blank'
 						>

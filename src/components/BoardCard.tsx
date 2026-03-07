@@ -76,7 +76,7 @@ function BoardCard({
           className="
             absolute inset-0
             rounded-tl-[50px] rounded-br-[50px]
-            bg-red-800
+            bg-[#9C0400]
             overflow-hidden p-5
             [backface-visibility:hidden]
             [transform:rotateY(180deg)]
