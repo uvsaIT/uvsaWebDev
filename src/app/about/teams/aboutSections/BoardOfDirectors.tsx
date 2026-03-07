@@ -45,12 +45,12 @@ function BoardOfDirectors() {
       <div className="mx-auto max-w-[1000px] space-y-4 md:space-y-6">
 
         {/* Title */}
-        <h2 className="text-center font-['Bona_Nova_SC'] text-2xl sm:text-3xl md:text-4xl font-bold text-lime-700">
+        <h2 className="text-center font-['Bona_Nova_SC'] text-2xl sm:text-3xl md:text-4xl font-bold text-[#587432]">
           BOARD OF DIRECTORS
         </h2>
 
         {/* Description */}
-        <p className="text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900 leading-relaxed px-2">
+        <p className="text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-[#191919] leading-relaxed px-2">
           The Board of Directors provides governance to the organization and is responsible for
           ensuring that short-term goals align with UVSA's mission, strategic planning for the
           organization's long-term growth and stability, and providing fiduciary responsibility
@@ -64,38 +64,38 @@ function BoardOfDirectors() {
         </p>
 
         {/* Structure section title */}
-        <h3 className="text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl md:text-3xl font-bold text-slate-600 pt-4">
+        <h3 className="text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl md:text-3xl font-bold text-[#364E63] pt-4">
           STRUCTURE OF THE BOARD
         </h3>
 
         {/* Structure text */}
-        <p className="text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900 leading-relaxed px-2">
+        <p className="text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-[#191919] leading-relaxed px-2">
           The Board of Directors consists of 9 members which includes 6 ex-officio directors
           and 3 elected directors.
         </p>
 
         {/* Board of Directors description */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-10 mx-auto max-w-[1100px] pt-2">
-          <p className="text-base sm:text-lg md:text-xl text-zinc-900 font-['Bona_Nova'] leading-snug">
+          <p className="text-base sm:text-lg md:text-xl text-[#191919] font-['Bona_Nova'] leading-snug">
             From the Executive Board, the President and Secretary. Officers are elected by the
             General Staff and Inter-Collegiate Council Representatives.
           </p>
-          <p className="text-base sm:text-lg md:text-xl text-zinc-900 font-['Bona_Nova'] leading-snug">
+          <p className="text-base sm:text-lg md:text-xl text-[#191919] font-['Bona_Nova'] leading-snug">
             From the Inter-Collegiate Council, the Chair and Vice Chair. The Chairs are elected
             from the Inter-Collegiate Council Representatives.
           </p>
-          <p className="text-base sm:text-lg md:text-xl text-zinc-900 font-['Bona_Nova'] leading-snug">
+          <p className="text-base sm:text-lg md:text-xl text-[#191919] font-['Bona_Nova'] leading-snug">
             From the General Staff, the Administrative and Development Coordinators. Coordinators
             are appointed by the Executive Board Officers.
           </p>
-          <p className="text-base sm:text-lg md:text-xl text-zinc-900 font-['Bona_Nova'] leading-snug">
+          <p className="text-base sm:text-lg md:text-xl text-[#191919] font-['Bona_Nova'] leading-snug">
             The 3 elected directors are chosen by the existing 6 ex-officio directors for 3-year
             terms. Terms of elected directors are renewable.
           </p>
         </div>
 
         {/* Subheader */}
-        <h3 className="text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl md:text-3xl font-bold text-slate-600 pt-6">
+        <h3 className="text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl md:text-3xl font-bold text-[#364E63] pt-6">
           2025–2027 Directors
         </h3>
       </div>

@@ -19,7 +19,7 @@ const PastEventsCard: React.FC<PastEventsCardProps> = ({pastevents}) => {
                     className="object-cover"
                 />
                 {/* Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-bl from-amber-500/0 via-amber-500/50 to-amber-500"></div>
+                <div className="absolute inset-0 bg-gradient-to-bl from-[#F19516]/0 via-[#F19516]/50 to-[#F19516]"></div>
             </div>
 
             {/* Text Content - Bottom Left */}

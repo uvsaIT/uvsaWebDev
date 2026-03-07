@@ -91,7 +91,7 @@ function GetInvolved() {
 							To learn more about becoming a sponsor, please email us
 							at{" "}
 							<Link
-								className="text-pink-500 text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova'] underline"
+								className="text-[#D75B82] text-base sm:text-lg md:text-xl font-normal font-['Bona_Nova'] underline"
 								href='mailto:contact@uvsa.org'
 								target='_blank'
 							>

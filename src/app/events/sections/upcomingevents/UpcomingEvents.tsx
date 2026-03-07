@@ -35,12 +35,12 @@ const upcomingEvents: Events[] = [
 function OurEvents() {
     return (
         <div className="w-full max-w-[946px] inline-flex flex-col justify-start items-center gap-6 md:gap-12 mx-auto mt-16 md:mt-32 lg:mt-64 px-4">
-            <div className="self-stretch text-center justify-start text-lime-700 text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC']">UPCOMING EVENTS</div>
+            <div className="self-stretch text-center justify-start text-[#587432] text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC']">UPCOMING EVENTS</div>
             {upcomingEvents.map((event, index) => (
                 <div key={index} className="contents">
                     <UpcomingEventsCard upcomingevents={event} />
                     {index < upcomingEvents.length - 1 && (
-                        <div className="self-stretch h-0 outline outline-1 outline-offset-[-0.50px] outline-slate-600"></div>
+                        <div className="self-stretch h-0 outline outline-1 outline-offset-[-0.50px] outline-[#364E63]"></div>
                     )}
                 </div>
             ))}

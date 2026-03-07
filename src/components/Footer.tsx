@@ -4,7 +4,7 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <footer className="w-full min-h-[500px] md:h-96 bg-slate-600 flex flex-col justify-center items-center relative py-8 px-4">
+    <footer className="w-full min-h-[500px] md:h-96 bg-[#364E63] flex flex-col justify-center items-center relative py-8 px-4">
       {/* Content wrapper */}
       <div className="flex flex-col md:flex-row justify-between items-start w-full max-w-[1200px] gap-8 md:gap-4">
         {/* Subscribe section */}
@@ -28,7 +28,7 @@ const Footer = () => {
             />
             <button
               type="submit"
-              className="w-24 sm:w-36 h-11 bg-pink-500 rounded-3xl text-white text-sm sm:text-base font-normal font-['Bona_Nova_SC'] hover:opacity-90 mr-1"
+              className="w-24 sm:w-36 h-11 bg-[#D75B82] rounded-3xl text-white text-sm sm:text-base font-normal font-['Bona_Nova_SC'] hover:opacity-90 mr-1"
             >
               Subscribe
             </button>
@@ -104,7 +104,7 @@ const Footer = () => {
       </div>
 
       {/* Copyright */}
-      <div className="absolute bottom-4 text-orange-50 text-xs font-normal font-['Bona_Nova_SC'] text-center">
+      <div className="absolute bottom-4 text-[#FFF9F3] text-xs font-normal font-['Bona_Nova_SC'] text-center">
         © 2025 UVSA SoCal
       </div>
     </footer>

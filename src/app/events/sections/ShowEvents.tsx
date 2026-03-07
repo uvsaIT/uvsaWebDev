@@ -7,11 +7,12 @@ function ShowEvents() {
         <div className="w-full max-w-[1341px] mx-auto mt-12 md:mt-24 px-4 relative">
             {/* Cards Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 lg:gap-12 relative z-10">
-                {/* Card 1 - Project LEAD */}
+               {/* Card 1 - Project LEAD */}
                 <div className="flex justify-center">
                     <ShowEventsCard
                         title="Project LEAD"
                         imageSrc="/images/show-events-pics/projectlead.png"
+                        link="/events/project-lead"
                     />
                 </div>
 
@@ -21,6 +22,7 @@ function ShowEvents() {
                         title="Tết Festival"
                         imageSrc="/images/show-events-pics/Tet Festival.jpg"
                         titleClassName="text-center text-white text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] relative z-10"
+                        link="https://tetfestival.org/"
                     />
                 </div>
 
@@ -58,4 +60,3 @@ function ShowEvents() {
 };
 
 export default ShowEvents;
-

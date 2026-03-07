@@ -1,7 +1,7 @@
-import React from "react";
+import ComingSoon from '@/components/ComingSoon';
 
 const Support = () => {
-	return <div className='h-screen'>Support</div>;
+	return <ComingSoon />;
 };
 
 export default Support;

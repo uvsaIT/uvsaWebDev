@@ -65,7 +65,7 @@ function ImageCarouselWithDots({
             onClick={() => handleDotClick(index)}
             className={`w-2 h-2 sm:w-3 sm:h-3 rounded-full cursor-pointer transition-colors duration-500 ${
               index === currentIndex
-                ? 'bg-red-800'
+                ? 'bg-[#9C0400]'
                 : 'bg-white/70'
             }`}
           />

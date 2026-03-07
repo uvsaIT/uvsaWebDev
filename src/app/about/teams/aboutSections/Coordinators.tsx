@@ -137,21 +137,21 @@ function Coordinators() {
     <section className="relative mx-auto w-full max-w-[1440px]">
       {/* Title + description */}
       <div className="mx-auto max-w-[1246px] px-4">
-        <h2 className="text-center font-['Bona_Nova_SC'] text-2xl sm:text-3xl font-bold text-lime-700">
+        <h2 className="text-center font-['Bona_Nova_SC'] text-2xl sm:text-3xl font-bold text-[#587432]">
           CABINET STAFF - Coordinators
         </h2>
 
-        <p className="mt-4 text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900">
+        <p className="mt-4 text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-[#191919]">
           Coordinators support UVSA's mission by leading specific areas of the organization such as public relations, finance, community outreach, and more!
           Each coordinator is responsible for planning and executing projects, collaborating with team members, and contributing to the growth and sustainability of UVSA's programs.
           Coordinators are selected by the Executive Board and serve as key members of the Cabinet Staff. All coordinator roles are non-paid volunteer positions and operate on a one-year term from June 1 to May 31.
         </p>
 
-        <p className="mt-4 text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-zinc-900">
+        <p className="mt-4 text-center font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-[#191919]">
           For role-specific responsibilities, click on the cards below to reveal their position descriptions!
         </p>
 
-        <h3 className="mt-6 text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl font-bold text-slate-600">
+        <h3 className="mt-6 text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl font-bold text-[#364E63]">
           2025–2026 Coordinators
         </h3>
       </div>
