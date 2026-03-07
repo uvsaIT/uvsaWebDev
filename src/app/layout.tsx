@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bona_Nova, Bona_Nova_SC } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
@@ -16,9 +16,16 @@ const bonaNovaSC = Bona_Nova_SC({
 	weight: ["400", "700"],
 });
 
-
 export const metadata: Metadata = {
 	title: "UVSA",
+};
+
+export const viewport: Viewport = {
+	width: "device-width",
+	initialScale: 1,
+	minimumScale: 0.5,
+	maximumScale: 3,
+	userScalable: true,
 };
 
 export default function RootLayout({
@@ -29,7 +36,7 @@ export default function RootLayout({
 	return (
 		<html lang='en'>
 			<body
-				className={` ${bonaNova.variable} ${bonaNovaSC.variable} antialiased`}
+				className={`${bonaNova.className} ${bonaNova.variable} ${bonaNovaSC.variable} antialiased`}
 			>
 				<Navbar />
 				{children}

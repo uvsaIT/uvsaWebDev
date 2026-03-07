@@ -24,7 +24,7 @@ function BoardCard({
 
   return (
     <div
-      className="group [perspective:1100px] w-60 h-89 cursor-pointer"
+      className="group [perspective:1100px] w-52 sm:w-60 h-80 sm:h-89 cursor-pointer"
       onClick={() => setFlipped(!flipped)}
     >
       <div
@@ -64,10 +64,10 @@ function BoardCard({
           />
 
           {/* Text */}
-          <div className="absolute bottom-2 left-3 right-3 text-white font-['Bona_Nova'] text-[17px]">
-            <p className="font-bold leading-tight">{name}</p>
-            <p className="leading-tight">{roleShort}</p>
-            <p className="leading-tight italic">{email}</p>
+          <div className="absolute bottom-2 left-3 right-3 text-white font-['Bona_Nova'] text-[15px] sm:text-[17px]">
+            <p className="font-bold leading-tight text-sm sm:text-base">{name}</p>
+            <p className="leading-tight text-xs sm:text-sm">{roleShort}</p>
+            <p className="leading-tight italic text-xs sm:text-sm">{email}</p>
           </div>
         </div>
 
@@ -84,10 +84,10 @@ function BoardCard({
             flex items-center justify-center
           "
         >
-          <div className="text-white font-['Bona_Nova'] text-base leading-snug text-left">
-            <p className="font-bold mb-2">{roleFull}</p>
+          <div className="text-white font-['Bona_Nova'] text-sm sm:text-base leading-snug text-left px-2 sm:px-4">
+            <p className="font-bold mb-2 text-sm sm:text-base">{roleFull}</p>
 
-            <p className="whitespace-pre-line">{description}</p>
+            <p className="whitespace-pre-line text-xs sm:text-sm">{description}</p>
           </div>
         </div>
       </div>
