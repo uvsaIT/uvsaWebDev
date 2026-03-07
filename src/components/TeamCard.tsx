@@ -7,9 +7,18 @@ type TeamCardProps = {
   imgSrc?: string;
   alt?: string;
   href?: string;
+  target?: React.HTMLAttributeAnchorTarget;
+  rel?: string;
 };
 
-function TeamCard({ title, imgSrc, alt = "", href }: TeamCardProps) {
+function TeamCard({
+  title,
+  imgSrc,
+  alt = "",
+  href,
+  target,
+  rel,
+}: TeamCardProps) {
   const amberGradient =
     "linear-gradient(180deg, rgba(245,158,11,0) 10%, rgba(245,158,11,0.4) 40%, rgba(245,158,11,0.8) 80%)";
 
@@ -21,7 +30,7 @@ function TeamCard({ title, imgSrc, alt = "", href }: TeamCardProps) {
     transition-all duration-300
     origin-top-left
     hover:scale-[1.10]
-    hover:translate-x-[4px] sm:hover:translate-x-[6px] md:hover:translate-x-[8px] hover:translate-y-[4px] sm:hover:translate-y-[6px] md:hover:translate-y-[8px]
+     hover:translate-x-[4px] sm:hover:translate-x-[6px] md:hover:translate-x-[8px] hover:translate-y-[4px] sm:hover:translate-y-[6px] md:hover:translate-y-[8px]
     hover:shadow-[0px_4px_14px_rgba(0,0,0,0.28)]
   "
     >
@@ -54,7 +63,7 @@ function TeamCard({ title, imgSrc, alt = "", href }: TeamCardProps) {
   );
 
   return href ? (
-    <Link href={href} className="block">
+    <Link href={href} className="block" target={target} rel={rel}>
       {Card}
     </Link>
   ) : (

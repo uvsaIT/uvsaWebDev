@@ -103,8 +103,10 @@ function OpenPositions() {
           </p>
 
           <a
-            href="#get-involved"
-            className="mt-6 md:mt-8 inline-flex h-12 items-center justify-center rounded-md px-5 font-['Bona_Nova'] text-base sm:text-lg md:text-xl text-pink-500 outline outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 hover:bg-pink-50 transition-colors"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfk61wjDLP0dyXucb3hYEkhuUXZ-i-f2PoItXU6Fe_tQ4LDRg/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8 inline-flex h-12 items-center justify-center rounded-md px-5 font-['Bona_Nova'] text-xl text-pink-500 outline outline-[2.61px] outline-offset-[-2.61px] outline-pink-500 hover:bg-pink-50 transition-colors"
           >
             Get Involved
           </a>

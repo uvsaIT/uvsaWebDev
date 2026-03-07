@@ -96,8 +96,10 @@ function CabinetStaffTeams() {
             title={<>Project LEAD</>}
           />
           <TeamCard
-            href="/tet-fest" // Change link for tet fest page
+            href="https://tetfestival.org/tet-directors/"
             imgSrc="/images/about/general-staff/Tet Festival.jpg"
+            target="_blank"
+            rel="noopener noreferrer" // External link to Tết Festival page to new tab
             title={<>Tết Festival</>}
           />
         </div>
