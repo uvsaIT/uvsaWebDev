@@ -25,7 +25,7 @@ const iccProfiles: ICCProfile[] = [
     imageURL: "/images/icc-profiles/jonathan-le-cpp-icc.png",
     name: "Jonathan Le",
     school: "Cal Poly Pomona",
-    email: "cp.icc@uvsa.org",
+    email: "cpp.icc@uvsa.org",
   },
   {
     imageURL: "/images/icc-profiles/ryan-truong-cpp-icc.png",
