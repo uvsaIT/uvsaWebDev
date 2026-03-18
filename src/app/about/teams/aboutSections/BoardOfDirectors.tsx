@@ -23,8 +23,8 @@ function BoardOfDirectors() {
 * 2011 & 2012 Tết Festival Marketing Director
 * 2010-2011 UVSA External Vice-President
 * 2011-2013 UVSA President
-* 2016, 2014, 2013 Tet Festival Chairman
-* 2022 Tet Festival Volunteers Director
+* 2016, 2014, 2013 Tết Festival Chairman
+* 2022 Tết Festival Volunteers Director
 * 2025-2026 UVSA Board of Directors`,
     },
     {
