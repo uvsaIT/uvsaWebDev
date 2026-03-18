@@ -28,9 +28,7 @@ function TeamCard({
     relative w-40 sm:w-52 md:w-64 h-36 sm:h-48 md:h-56 overflow-hidden
     shadow-[0px_2.657px_5.314px_rgba(0,0,0,0.25)]
     transition-all duration-300
-    origin-top-left
     hover:scale-[1.10]
-     hover:translate-x-[4px] sm:hover:translate-x-[6px] md:hover:translate-x-[8px] hover:translate-y-[4px] sm:hover:translate-y-[6px] md:hover:translate-y-[8px]
     hover:shadow-[0px_4px_14px_rgba(0,0,0,0.28)]
   "
     >
