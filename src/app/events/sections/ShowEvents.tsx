@@ -11,7 +11,7 @@ function ShowEvents() {
                 <div className="flex justify-center">
                     <ShowEventsCard
                         title="Project LEAD"
-                        imageSrc="/images/home/Project_LEAD_Camp.jpg"
+                        imageSrc="/images/show-events-pics/projectlead.png"
                         link="/events/project-lead"
                     />
                 </div>
@@ -20,7 +20,7 @@ function ShowEvents() {
                 <div className="flex justify-center">
                     <ShowEventsCard
                         title="Tết Festival"
-                        imageSrc="/images/home/TetFest_LVN.jpg"
+                        imageSrc="/images/show-events-pics/Tet Festival.jpg"
                         titleClassName="text-center text-white text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] relative z-10"
                         link="https://tetfestival.org/"
                     />
@@ -30,7 +30,7 @@ function ShowEvents() {
                 <div className="flex justify-center">
                     <ShowEventsCard
                         title="School Events"
-                        imageSrc="/images/home/School Event - USC.jpg"
+                        imageSrc="/images/show-events-pics/USC 1.jpg"
                     />
                 </div>
             </div>

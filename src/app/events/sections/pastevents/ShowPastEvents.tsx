@@ -5,45 +5,44 @@ import { PastEvents } from '@/types/pastevents';
 
 const pastEventsData: PastEvents[] = [
     {
-        // MOST RECENT EVENT AT THE TOP HERE
-        name: "CSULB Lip Sync",
-        date: "march 14, 2026",
-        imageSrc: "/images/past-events-pics/CSULB Lip Sync 2025.jpg"
+        name: "CSUN VCN",
+        date: "may 3, 2025",
+        imageSrc: "/images/past-events-pics/chiller.png"
     },
     {
-        name: "UCSB Pho King",
-        date: "february 21, 2026",
-        imageSrc: "/images/past-events-pics/UCSB Pho King 2025.jpg"
+        name: "UCR VCN 36",
+        date: "april 26, 2025",
+        imageSrc: "/images/past-events-pics/chiller.png"
     },
     {
-        name: "UVSA Tết Festival",
-        date: "febuary 13-15, 2026",
-        imageSrc: "/images/past-events-pics/Tet Fest 2024.jpg"
+        name: "UCSD VCN 28",
+        date: "april 19, 2025",
+        imageSrc: "/images/past-events-pics/chiller.png"
     },
     {
-        name: "UCSD Wild N' Culture",
-        date: "febuary 7, 2026",
-        imageSrc: "/images/past-events-pics/UCSD Wild n Culture 2025.jpg"
+        name: "UCI VCN 25",
+        date: "april 12, 2025",
+        imageSrc: "/images/past-events-pics/chiller.png"
     },
     {
-        name: "USC Finding Yeu",
-        date: "january 31, 2026",
-        imageSrc: "/images/past-events-pics/USC Finding Yeu 2025.jpg"
+        name: "UCSB VCN 15",
+        date: "march 29, 2025",
+        imageSrc: "/images/past-events-pics/chiller.png"
     },
     {
-        name: "UCR Viet Idol",
-        date: "january 25, 2026",
-        imageSrc: "/images/past-events-pics/UCR Viet Idol 2025.jpg"
+        name: "SDSU VCN 20",
+        date: "march 22, 2025",
+        imageSrc: "/images/past-events-pics/chiller.png"
     },
     {
-        name: "UCI Rose Pageant",
-        date: "january 17, 2026",
-        imageSrc: "/images/past-events-pics/UCI RP 2025.jpg"
+        name: "CSUF VCN",
+        date: "march 15, 2025",
+        imageSrc: "/images/past-events-pics/chiller.png"
     },
     {
-        name: "CPP Viet Wit",
-        date: "november 22 2026",
-        imageSrc: "/images/past-events-pics/CPP_2025_VietWit.jpg"
+        name: "CPP VCN 18",
+        date: "march 8, 2025",
+        imageSrc: "/images/past-events-pics/chiller.png"
     }
 ];
 

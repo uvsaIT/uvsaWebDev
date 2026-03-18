@@ -11,8 +11,8 @@ function ExecutiveBoard() {
       roleFull: "Internal Vice President",
       email: "ivp@uvsa.org",
       imgSrc: "/images/about/executive-board/Harold Nguyen.jpg",
-      description: `The Internal Vice President is in charge of all inter-organizational issues, such as clarifying roles and 
-      responsibilities of officers, overseeing Inter-Collegiate activities, and assisting in the development of the General Staff.`,
+      description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta,
+      Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
     },
     {
       name: "Jolynna Dang",
@@ -20,8 +20,8 @@ function ExecutiveBoard() {
       roleFull: "External Vice President",
       email: "evp@uvsa.org",
       imgSrc: "/images/about/executive-board/Jolynna Dang.jpg",
-      description: `The External Vice President acts as the official liaison of the organization to the community and media, oversees 
-      community service projects, and is in charge of all public relation issues.`,
+      description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta,
+      Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
     },
     {
       name: "Victor Phan",
@@ -29,8 +29,8 @@ function ExecutiveBoard() {
       roleFull: "Secretary",
       email: "secretary@uvsa.org",
       imgSrc: "/images/uvsa-logo.png",
-      description: `The Secretary serves as the organization’s official record keeper, maintaining the bylaws, manage the minute book, 
-      track attendance for all meetings and activities, safeguard corporate records and the organizational seal, and support the Executive Board with additional administrative duties.`,
+      description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta,
+      Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
     },
     {
       name: "Nha Nha Bui",
@@ -38,8 +38,8 @@ function ExecutiveBoard() {
       roleFull: "Treasurer",
       email: "treasurer@uvsa.org",
       imgSrc: "/images/about/executive-board/Nha Nha Bui.jpg",
-      description: `The Treasurer manages all financial operations by maintaining accurate accounting records, preparing certified financial reports, overseeing deposits and disbursements, 
-      and providing transparent financial updates to organizational leadership.`,
+      description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta,
+      Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
     },
   ];
 

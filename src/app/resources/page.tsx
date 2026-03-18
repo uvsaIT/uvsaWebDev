@@ -1,12 +1,3 @@
-import ComingSoon from '@/components/ComingSoon';
-
-const Resources = () => {
-	return <ComingSoon />;
-};
-
-export default Resources;
-
-{/* 
 import React from "react";
 
 function Resources() {
@@ -109,4 +100,3 @@ function Resources() {
 };
 
 export default Resources;
-*/}

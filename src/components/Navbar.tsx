@@ -48,7 +48,7 @@ const Navbar = () => {
             <NavigationMenuItem>
               <NavigationMenuLink asChild className="!bg-transparent">
                 <Link href="https://www.paypal.com/donate/?hosted_button_id=DWK7DMBHYDM3U">
-                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#D75B82] transition-colors">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#587432] transition-colors">
                     Support Us
                   </div>
                 </Link>
@@ -121,7 +121,7 @@ const Navbar = () => {
             <NavigationMenuItem>
               <NavigationMenuLink asChild className="!bg-transparent">
                 <Link href="/events">
-                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#D75B82] transition-colors">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#587432] transition-colors">
                     Events
                   </div>
                 </Link>
@@ -132,7 +132,7 @@ const Navbar = () => {
             <NavigationMenuItem>
               <NavigationMenuLink asChild className="!bg-transparent">
                 <Link href="/resources">
-                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#D75B82] transition-colors">
+                  <div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#587432] transition-colors">
                     Resources
                   </div>
                 </Link>

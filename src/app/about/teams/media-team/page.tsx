@@ -90,7 +90,7 @@ export default function MediaTeamPage() {
                 title="Media Request Form"
                 description="Use this if you have any social media requests."
                 buttonText="Fill Out Form →"
-                link="https://docs.google.com/forms/d/e/1FAIpQLSe95wsSTe8xi1nLStX9PK5TF_wGJcE4idbK63U7JZICg91gYA/viewform"
+                link=""
                 image="/images/ui/picture_icon.png"
             />
             <RequestCard

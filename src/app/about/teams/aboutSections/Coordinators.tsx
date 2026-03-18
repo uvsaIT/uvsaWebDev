@@ -63,7 +63,7 @@ function Coordinators() {
       name: "Emily Yu",
       roleShort: "PR Coordinator",
       roleFull: "Public Relations Coordinator",
-      email: "public.relations@uvsa.org",
+      email: "publicrelations@uvsa.org",
       photo: "/images/uvsa-logo.png",
       description: `Leads UVSA’s strategy for communications, social media, and public relations to ensure clear, consistent messaging.
       Oversees the annual communications plan, online content creation and marketing data collection to position UVSA as the community’s primary info source.`,
@@ -110,7 +110,7 @@ function Coordinators() {
       name: "Bryan Dinh",
       roleShort: "Data Coord.",
       roleFull: "Data Analysis Coordinator",
-      email: "data.analysis@uvsa.org",
+      email: "@uvsa.org",
       photo: "/images/uvsa-logo.png",
       description: `Manages organizational data across projects, events, and finances.
       Cleans, analyzes, and presents insights through dashboards in Power BI and Google Data Studio.
@@ -120,7 +120,7 @@ function Coordinators() {
       name: "Victoria Vo",
       roleShort: "HR Coord.",
       roleFull: "Human Resources Coordinator",
-      email: "human.resources@uvsa.org",
+      email: "@uvsa.org",
       photo: "/images/uvsa-logo.png",
       description: `Assists the Secretary and Internal VP in screening, recruiting, and training department volunteer staff.
       Reviews and updates existing training protocols to meet industry standards.`,
