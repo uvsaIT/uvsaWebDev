@@ -45,19 +45,19 @@ const TestimonialCard = ({ name, role, quote }: TestimonialCardProps) => {
 const HomeTestimonials = () => {
   const testimonials = [
     {
-      name: "First Last",
-      role: "Position, School",
-      quote: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+      name: "Jenny Cao",
+      role: "Project LEAD Camp Chair 2025 | UCSB '24 Alum",
+      quote: 'UVSA SoCal has given me so many opportunities to not only grow as a leader, but also as a participant of community-building and as an individual. I’m so grateful for the memories and friendships that I’ve created within the space and hope to see future generations discover that spark as well!'
     },
     {
-      name: "First Last",
-      role: "Position, School",
-      quote: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+      name: "",
+      role: "",
+      quote: "Coming soon!"
     },
     {
-      name: "First Last",
-      role: "Position, School",
-      quote: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+      name: "",
+      role: "",
+      quote: "Coming soon!"
     }
   ];
 
