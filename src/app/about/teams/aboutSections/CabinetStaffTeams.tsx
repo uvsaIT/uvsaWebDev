@@ -46,7 +46,7 @@ function CabinetStaffTeams() {
         <div className="text-center text-[#364E63] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mb-6 md:mb-8">
           General Staff
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 place-items-center gap-4 md:gap-x-[22px]">
+        <div className="grid grid-cols-2 lg:grid-cols-4 place-items-center gap-4 md:gap-x-[22px]">
           <TeamCard
             href="/about/constituent-schools-and-iccs"
             imgSrc="/images/about/general-staff/iccs.jpg"

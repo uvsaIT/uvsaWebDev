@@ -64,7 +64,7 @@ function ExecutiveBoard() {
       </div>
 
       {/* Cards */}
-      <div className="mt-6 md:mt-10 flex justify-center gap-4 md:gap-8 lg:gap-10 flex-wrap px-2">
+      <div className="mt-6 md:mt-10 mx-auto flex flex-wrap justify-center md:max-w-[72%] lg:max-w-none gap-4 md:gap-8 lg:gap-10 px-2">
         {MEMBERS.map((m) => (
           <BoardCard
             key={m.name}
