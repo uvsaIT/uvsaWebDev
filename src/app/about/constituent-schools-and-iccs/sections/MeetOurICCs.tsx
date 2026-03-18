@@ -46,8 +46,8 @@ const iccProfiles: ICCProfile[] = [
     email: "chapman.icc@uvsa.org",
   },
   {
-    imageURL: "/images/icc-profiles/jean-luc-nguyen-csuf-icc.png",
-    name: "Jean-Luc Nguyen",
+    imageURL: "/images/icc-profiles/milo-mooshagian-csuf-icc.jpg",
+    name: "Milo Mooshagian",
     school: "CSU Fullerton",
     email: "csuf.icc@uvsa.org",
   },
@@ -153,7 +153,7 @@ function MeetOurICCs() {
           The Inter-Collegiate Council, or ICC, consists of representatives from each member school of UVSA who are responsible for the planning of inter-collegiate activities and
           providing their respective member schools the opportunity to network with students at other campuses. Member schools consist of officially
           recognized Vietnamese student organizations from colleges across Southern California who are admitted or removed by simple majority vote of the council.
-          The ICC select a Chair and Vice Chair who will be responsible for the council's coordination for the year. For a description of each position and duties,
+          The ICC select a <strong>Chair**</strong> and <strong>Vice Chair*</strong> who will be responsible for the council's coordination for the year. For a description of each position and duties,
           please refer to the UVSA Bylaws.
         </div>
         <div className="self-stretch text-center justify-start text-[#364E63] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mt-8 md:mt-15 px-4">2025-2026 REPRESENTATIVES</div>

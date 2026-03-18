@@ -8,34 +8,52 @@ function BoardOfDirectors() {
     {
       name: "Tony Nguyen",
       roleShort: "Board of Directors",
-      roleFull: "Board of Directors",
+      roleFull: "Qualifications",
       email: "bod@uvsa.org",
       imgSrc: "/images/about/board-of-directors/Tony Nguyen.png",
-      description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta, Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
+      description: `More details coming soon.`,
     },
     {
       name: "Billy Le",
       roleShort: "Board of Directors",
-      roleFull: "Board of Directors",
+      roleFull: "Qualifications",
       email: "bod@uvsa.org",
       imgSrc: "/images/about/board-of-directors/Billy Vu.png",
-      description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta, Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
+      description: `* 2010 Tết Festival Operations Traffic Lead
+* 2011 & 2012 Tết Festival Marketing Director
+* 2010-2011 UVSA External Vice-President
+* 2011-2013 UVSA President
+* 2016, 2014, 2013 Tết Festival Chairman
+* 2022 Tết Festival Volunteers Director
+* 2025-2026 UVSA Board of Directors`,
     },
     {
       name: "Louis Bru",
       roleShort: "Board of Directors",
-      roleFull: "Board of Directors",
+      roleFull: "Qualifications",
       email: "bod@uvsa.org",
       imgSrc: "/images/about/board-of-directors/Louis Bru.png",
-      description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta, Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
+      description: `* 2013-2014 - Golden West College VSA President
+* 2017 Tết Festival Operations Front Gate Lead
+* 2018-2019 UVSA Internal Vice President
+* 2018 Tết Festival Decoration Director
+* 2019 Tết Festival Operations Director
+* 2020 Tết Festival Decoration Director
+* 2023-Present UVSA Board of Directors`,
     },
     {
       name: "Helen Nguyen",
       roleShort: "Board of Directors",
-      roleFull: "Board of Directors",
+      roleFull: "Qualifications",
       email: "bod@uvsa.org",
       imgSrc: "/images/uvsa-logo.png",
-      description: `Systems administrator for backend platforms, such as Google Workspace for Nonprofits, Workplace by Meta, Webhosting by DigitalOcean, Customer Relationship Management by Salesforce, and more.`,
+      description: `* 2018 Tết Festival Volunteer Committee  
+* 2022 Tết Festival Contest Committee  
+* 2023 Tết Festival Contest Intern 
+* 2024 Project LEAD Prog & Logs Director 
+* 2023-2025 UVSA Secretary; Interim Treasurer 2024 
+* 2024 Tết Festival Contest Director
+* 2025-2026 UVSA Board of Directors`,
     },
   ];
 

@@ -95,23 +95,23 @@ const HomeEvents = () => {
             <div className="max-w-[1300px] mx-auto flex flex-col lg:flex-row gap-8 lg:gap-16 items-start">
                 <Card 
                     title="NEXT EVENT"
-                    date="18-OCT-2025"
-                    eventLink="/events"
+                    date="21-MAR-2026"
+                    eventLink="https://www.instagram.com/p/DVosVgGktTM/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA=="
                     eventLinkDesc="Learn More"
-                    header="SoCal Social"
-                    subHeader="UVSA Fall Event"
-                    description="WHO'S READY TO RACE TO THE FINISH LINE? U-V-S-A! Get ready to rev your engines with UVSA at SoCal Social: Mario Kart Edition!"
+                    header="Gettin Hot"
+                    subHeader="CSUSM VSA External"
+                    description="Get ready to style up your feed with a wonderland at CSUSM’s tripped out “Gettin Hot” 🔥, our hot sauce eating competition external!"
                     isUpcoming={true}
                 />
                 
                 <Card 
                     title="PAST EVENT"
-                    date="18-OCT-2025"
+                    date="14-MAR-2026"
                     eventLink="/events"
                     eventLinkDesc="See All Events"
-                    header="SoCal Social"
-                    subHeader="UVSA Fall Event"
-                    description="WHO'S READY TO RACE TO THE FINISH LINE? U-V-S-A! Get ready to rev your engines with UVSA at SoCal Social: Mario Kart Edition!"
+                    header="Long Beach Lip Sync"
+                    subHeader="CSULB VSA External"
+                    description="🎥 Lights! Camera! Action!🎤Broadway lights awaits and welcomes you all to LBVSA's 4th annual LONG BEACH LIP SYNC!!!! 👄"
                     isUpcoming={false}
                 />
             </div>
