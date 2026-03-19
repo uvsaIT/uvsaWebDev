@@ -119,7 +119,7 @@ function BoardOfDirectors() {
       </div>
 
       {/* Cards */}
-      <div className="mt-6 flex justify-center gap-10 flex-wrap">
+      <div className="mt-6 mx-auto flex justify-center md:max-w-[72%] lg:max-w-none gap-10 flex-wrap">
         {MEMBERS.map((m) => (
           <BoardCard key={m.name} {...m} />
         ))}
