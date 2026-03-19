@@ -50,9 +50,9 @@ const HomeTestimonials = () => {
       quote: 'UVSA SoCal has given me so many opportunities to not only grow as a leader, but also as a participant of community-building and as an individual. I’m so grateful for the memories and friendships that I’ve created within the space and hope to see future generations discover that spark as well!'
     },
     {
-      name: "",
-      role: "",
-      quote: "Coming soon!"
+      name: "Alvin Pham",
+      role: "UVSA Treasurer 2023-2025 | SDSU '23 Alum",
+      quote: 'Coming into UVSA, I was looking for a community, but what I found was a home. It has been a rare space where I’ve felt consistently welcomed, safe, and seen. Beyond the events and the late nights, it is the people who have made this journey unforgettable. I will always cherish the lifelong friendships and memories I’ve made, as well as the personal growth that has helped me become a more confident version of myself. I am deeply grateful for every moment of development this organization has provided.'
     },
     {
       name: "",
