@@ -51,7 +51,7 @@ const Navbar = () => {
 								className="!bg-transparent"
 							>
 								<Link href="/">
-									<div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#587432] transition-colors">
+									<div className="text-black font-bona-nova-sc text-lg xl:text-xl font-bold px-3 py-2 hover:text-[#D75B82] transition-colors">
 										Home
 									</div>
 								</Link>
