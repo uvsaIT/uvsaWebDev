@@ -46,7 +46,7 @@ function CabinetStaffTeams() {
         <div className="text-center text-[#364E63] text-xl sm:text-2xl md:text-3xl font-bold font-['Bona_Nova_SC'] mb-6 md:mb-8">
           General Staff
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 place-items-center gap-4 md:gap-x-[22px]">
+        <div className="grid grid-cols-2 lg:grid-cols-4 place-items-center gap-4 md:gap-x-[22px]">
           <TeamCard
             href="/about/constituent-schools-and-iccs"
             imgSrc="/images/about/general-staff/iccs.jpg"
@@ -91,7 +91,7 @@ function CabinetStaffTeams() {
         </div>
         <div className="grid grid-cols-2 place-items-center gap-4 md:gap-x-[22px] max-w-2xl mx-auto">
           <TeamCard
-            href="/project-lead" // Change link for project lead page
+            href="/events/project-lead" // Change link for project lead page
             imgSrc="/images/about/general-staff/Project LEAD.jpg"
             title={<>Project LEAD</>}
           />

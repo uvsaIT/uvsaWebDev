@@ -90,21 +90,21 @@ const HomeDirectory = () => {
       {/* Cards */}
       <div className="flex flex-col md:flex-row w-full md:h-[500px]">
         <Card
-          image="/images/about/general-staff/Tet Festival.jpg"
-          text="Project Lead"
-          subtext="Lead initiatives"
+          image="/images/home/Project_LEAD_Camp.jpg"
+          text="Project LEAD"
+          subtext="Summer Leadership Initiative"
           link="/events"
         />
         <Card
-          image="/images/about/general-staff/Tet Festival.jpg"
+          image="/images/home/TetFest_LVN.jpg"
           text="Tết Festival"
-          subtext="Our signature event"
-          link="/events"
+          subtext="Our Signature Event"
+          link="https://tetfestival.org/"
         />
         <Card
-          image="/images/about/general-staff/Tet Festival.jpg"
+          image="/images/home/School Event - USC.jpg"
           text="School Events"
-          subtext="Campus activities"
+          subtext="Member School Cultural and Charity Events"
           link="/events"
         />
       </div>
