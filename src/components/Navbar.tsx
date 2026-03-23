@@ -222,7 +222,7 @@ const Navbar = () => {
 
 			{/* Desktop Get Involved Button */}
 			<Link
-				href="https://docs.google.com/forms/d/e/1FAIpQLSdJ1y62K444EIlluM_vuLRqi3Ttnvg-UhX3qjNBiinU09fEIQ/viewform"
+				href="https://docs.google.com/forms/d/e/1FAIpQLSfk61wjDLP0dyXucb3hYEkhuUXZ-i-f2PoItXU6Fe_tQ4LDRg/viewform?fbclid=IwY2xjawQpDppleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAEwAAEeMBfkkGOMCXx-st_9FbFJzstyHCcbJhSjyiSHAWEqxHhHeSqrZ2XAA7-Ioy4_aem_fgix0UzUgbfihsl9ilThDQ"
 				className="hidden lg:inline-flex w-40 h-11 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-[#D75B82] text-[#D75B82] hover:bg-[#D75B82] hover:text-background transition-colors duration-300 justify-center items-center cursor-pointer text-xl"
 			>
 				Get Involved

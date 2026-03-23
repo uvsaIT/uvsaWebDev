@@ -4,15 +4,6 @@ import { Events } from '@/types/events';
 
 const upcomingEvents: Events[] = [
     {
-        day: "21",
-        month: "MAR",
-        year: "2026",
-        title: "Gettin Hot",
-        organizer: "CSUSM VSA External",
-        description: "Get ready to style up your feed with a wonderland at CSUSM’s tripped out “Gettin Hot” 🔥, our hot sauce eating competition external!",
-        link: "https://www.instagram.com/p/DVosVgGktTM/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA=="
-    },
-    {
         day: "12",
         month: "APR",
         year: "2026",
@@ -29,6 +20,15 @@ const upcomingEvents: Events[] = [
         organizer: "UCSD VSA Vietnamese Culture Night",
         description: "UCSD VSA proudly presents our 29th Annual Vietnamese Culture Night (VCN)—a night of storytelling, culture, and unforgettable performances.",
         link: "https://www.instagram.com/p/DUtroJVEuh9/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+    },
+    {
+        day: "19",
+        month: "APR",
+        year: "2026",
+        title: "Chapman VCN: “Đừng Quên Bà Nhé – I’ll Never Forget You”",
+        organizer: "Chapman VSA Vietnamese Culture Night",
+        description: "Chapman VSA Presents: “Đừng Quên Bà Nhé” | “I’ll Never Forget You” for our first ever Vietnamese Culture Night.",
+        link: "https://www.instagram.com/p/DVcmw7EkRuL/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
     }
 ]
 
