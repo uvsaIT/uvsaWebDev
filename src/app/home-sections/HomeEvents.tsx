@@ -95,23 +95,23 @@ const HomeEvents = () => {
             <div className="max-w-[1300px] mx-auto flex flex-col lg:flex-row gap-8 lg:gap-16 items-start">
                 <Card 
                     title="NEXT EVENT"
-                    date="21-MAR-2026"
-                    eventLink="https://www.instagram.com/p/DVosVgGktTM/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA=="
+                    date="12-APR-2026"
+                    eventLink="https://www.instagram.com/p/DVZC-Y7FIlg/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
                     eventLinkDesc="Learn More"
-                    header="Gettin Hot"
-                    subHeader="CSUSM VSA External"
-                    description="Get ready to style up your feed with a wonderland at CSUSM’s tripped out “Gettin Hot” 🔥, our hot sauce eating competition external!"
+                    header='UCR VCN: "Những Lời Không Nói – The Unspoken Words"'
+                    subHeader="UCR VSA Vietnamese Culture Night"
+                    description="THE COUNTDOWN STARTS NOW!! 🌸✨ VCN 37 is officially on the way so be ready to SAVE THE DATE!!"
                     isUpcoming={true}
                 />
                 
                 <Card 
                     title="PAST EVENT"
-                    date="14-MAR-2026"
+                    date="21-MAR-2026"
                     eventLink="/events"
                     eventLinkDesc="See All Events"
-                    header="Long Beach Lip Sync"
-                    subHeader="CSULB VSA External"
-                    description="🎥 Lights! Camera! Action!🎤Broadway lights awaits and welcomes you all to LBVSA's 4th annual LONG BEACH LIP SYNC!!!! 👄"
+                    header="Gettin Hot"
+                    subHeader="CSUSM VSA External"
+                    description="Get ready to style up your feed with a wonderland at CSUSM’s tripped out “Gettin Hot” 🔥, our hot sauce eating competition external!"
                     isUpcoming={false}
                 />
             </div>

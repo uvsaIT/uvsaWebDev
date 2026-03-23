@@ -37,7 +37,7 @@ function Coordinators() {
       roleShort: "Co-IRC",
       roleFull: "Internal Relations Coordinator",
       email: "irc@uvsa.org",
-      photo: "/images/about/coordinators/Lindsay bae.PNG",
+      photo: "/images/about/coordinators/Lindsay Bae.png",
       description: `Assists the Internal VP in managing event administration of Inter-Collegiate Council events.
       Ensures that ICC meetings and minutes are properly recorded and provides training to ICC in UVSA procedures.`,
     },

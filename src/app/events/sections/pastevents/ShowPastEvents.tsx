@@ -4,8 +4,13 @@ import PastEventsCard from "./PastEventsCard";
 import { PastEvents } from '@/types/pastevents';
 
 const pastEventsData: PastEvents[] = [
-    {
+     {
         // MOST RECENT EVENT AT THE TOP HERE
+        name: "CSUSM Gettin Hot",
+        date: "march 21, 2026",
+        imageSrc: "/images/past-events-pics/CSUSM Gettin Hot 2024.jpg"
+    },   
+    {
         name: "CSULB Lip Sync",
         date: "march 14, 2026",
         imageSrc: "/images/past-events-pics/CSULB Lip Sync 2025.jpg"
@@ -39,11 +44,6 @@ const pastEventsData: PastEvents[] = [
         name: "UCI Rose Pageant",
         date: "january 17, 2026",
         imageSrc: "/images/past-events-pics/UCI RP 2025.jpg"
-    },
-    {
-        name: "CPP Viet Wit",
-        date: "november 22 2026",
-        imageSrc: "/images/past-events-pics/CPP_2025_VietWit.jpg"
     }
 ];
 
@@ -122,7 +122,7 @@ function ShowPastEvents() {
 
             {/* View All Button */}
             <div className="text-center mt-8 md:mt-12">
-                <a href="https://uvsa.smugmug.com/" target="_blank" rel="noopener noreferrer" className="text-[#D75B82] text-xl md:text-2xl font-normal font-['Bona_Nova'] leading-6 hover:text-pink-600 transition-colors cursor-pointer">
+                <a href="https://uvsa.smugmug.com/" target="_blank" rel="noopener noreferrer" className="text-[#D75B82] text-xl md:text-2xl font-normal font-['Bona_Nova'] leading-6 hover:font-semibold hover:underline transition-colors cursor-pointer">
                     View All
                 </a>
             </div>

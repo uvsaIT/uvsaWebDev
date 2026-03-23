@@ -39,9 +39,10 @@ const UpcomingEventsCard: React.FC<UpcomingEventsCardProps> = ({upcomingevents})
             {/* Learn More Button */}
             <a
                 href={upcomingevents.link}
-                className="w-36 sm:w-44 h-12 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-[#D75B82] inline-flex justify-center items-center gap-3.5 flex-shrink-0"
+                className="w-36 sm:w-44 h-12 px-5 py-2.5 rounded-md outline-[2.61px] outline-offset-[-2.61px] outline-[#D75B82] inline-flex justify-center items-center gap-3.5 flex-shrink-0 text-[#D75B82] hover:bg-[#D75B82] hover:text-white
+             transition-all duration-300"
             >
-                <span className="text-[#D75B82] text-base sm:text-xl font-normal font-['Bona_Nova'] leading-6">Learn More →</span>
+                <span className="text-base sm:text-xl font-normal font-['Bona_Nova'] leading-6">Learn More →</span>
             </a>
         </div>
     );
