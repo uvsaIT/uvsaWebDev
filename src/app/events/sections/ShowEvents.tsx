@@ -37,19 +37,20 @@ function ShowEvents() {
 
             {/* Decorative images - hidden on mobile, shown on larger screens */}
             <div className="hidden lg:block">
-                {/* Decorative image - bottom right */}
+
+                {/* Decorative image - top left */}
                 <Image
-                    className="absolute w-52 h-52 right-0 bottom-0"
-                    src="/images/ui/corner-br.png"
+                    className="absolute w-52 h-52 left-0 top-0"
+                    src="/images/ui/corner-tl.png"
                     alt=""
                     width={208}
                     height={208}
                 />
 
-                {/* Decorative image - top left */}
-                <Image
-                    className="absolute w-52 h-52 left-0 top-0 transform"
-                    src="/images/ui/corner-tl.png"
+                {/* Decorative image - bottom right */}
+                    <Image
+                    className="absolute w-52 h-52 right-0 bottom-0"
+                    src="/images/ui/corner-br.png"
                     alt=""
                     width={208}
                     height={208}

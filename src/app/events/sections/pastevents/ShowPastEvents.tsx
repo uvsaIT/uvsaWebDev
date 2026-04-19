@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import PastEventsCard from "./PastEventsCard";
 import { PastEvents } from '@/types/pastevents';
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const pastEventsData: PastEvents[] = [
      {
@@ -93,30 +94,41 @@ function ShowPastEvents() {
             </div>
 
             {/* Carousel Container */}
-            <div className="relative">
+            <div className="flex items-center gap-2 md:gap-4">
                 {/* Left Arrow */}
                 <button
                     onClick={handlePrevious}
                     disabled={isPrevDisabled}
-                    className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 md:-translate-x-4 z-10 w-6 h-8 md:w-8 md:h-10 outline outline-offset-[-2.50px] outline-[3px] md:outline-[5px] outline-[#364E63] hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed origin-top-left rotate-180"
+                    className="flex-shrink-0 text-[#364E63] hover:text-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
                 >
+                    <ChevronLeft className="w-8 h-8 md:w-10 md:h-10" />
                 </button>
 
                 {/* Cards Container */}
-                <div className="flex justify-center gap-4 md:gap-8 px-8 md:px-12 overflow-hidden">
-                    {pastEventsData.slice(currentIndex, currentIndex + itemsPerPage).map((event, index) => (
-                        <div key={currentIndex + index} className="flex-1 max-w-sm md:max-w-md lg:max-w-w-96">
-                            <PastEventsCard pastevents={event} />
-                        </div>
-                    ))}
+                <div className="overflow-hidden flex-1 min-w-0">
+                    <div
+                        className="flex transition-transform duration-500 ease-in-out"
+                        style={{ transform: `translateX(-${currentIndex * (100 / itemsPerPage)}%)` }}
+                    >
+                        {pastEventsData.map((event, index) => (
+                            <div
+                                key={index}
+                                className="flex-shrink-0 px-2 md:px-4"
+                                style={{ width: `${100 / itemsPerPage}%` }}
+                            >
+                                <PastEventsCard pastevents={event} />
+                            </div>
+                        ))}
+                    </div>
                 </div>
 
                 {/* Right Arrow */}
                 <button
                     onClick={handleNext}
                     disabled={isNextDisabled}
-                    className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 md:translate-x-4 z-10 w-6 h-8 md:w-8 md:h-10 outline-[3px] md:outline-[5px] outline-offset-[-2.50px] outline-[#364E63] hover:outline-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
+                    className="flex-shrink-0 text-[#364E63] hover:text-slate-800 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
                 >
+                    <ChevronRight className="w-8 h-8 md:w-10 md:h-10" />
                 </button>
             </div>
 

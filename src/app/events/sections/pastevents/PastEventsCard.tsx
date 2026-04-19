@@ -8,7 +8,7 @@ interface PastEventsCardProps {
 
 const PastEventsCard: React.FC<PastEventsCardProps> = ({pastevents}) => {
     return (
-        <div className="w-full h-48 sm:h-56 md:h-64 lg:h-72 relative">
+        <div className="w-full h-48 sm:h-56 md:h-64 lg:h-72 relative overflow-hidden group cursor-pointer">
             {/* Image and Gradient wrapper */}
             <div className="w-full h-full absolute inset-0 overflow-hidden">
                 {/* Background Image */}
@@ -16,10 +16,10 @@ const PastEventsCard: React.FC<PastEventsCardProps> = ({pastevents}) => {
                     src={pastevents.imageSrc}
                     alt={pastevents.name}
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 {/* Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-bl from-[#F19516]/0 via-[#F19516]/80 to-[#F19516]"></div>
+                <div className="absolute inset-0 bg-gradient-to-bl from-[#F19516]/0 via-[#F19516]/80 to-[#F19516] transition-opacity duration-500 group-hover:opacity-70"></div>
             </div>
 
             {/* Text Content - Bottom Left */}
