@@ -11,7 +11,7 @@ interface ShowEventsCardProps {
 
 const ShowEventsCard: React.FC<ShowEventsCardProps> = ({ title, imageSrc, titleClassName, link }) => {
     const content = (
-        <div data-property-1="Default" className="w-full max-w-sm h-64 sm:h-72 md:h-80 relative shadow-[0px_4px_8px_0px_rgba(0,0,0,0.25)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
+        <div data-property-1="Default" className="w-full lg:flex-1 aspect-square h-full relative shadow-[0px_4px_8px_0px_rgba(0,0,0,0.25)] inline-flex justify-center items-center gap-2.5 overflow-hidden hover:scale-105 duration-300">
             <Image
                 src={imageSrc}
                 alt=""
@@ -24,7 +24,7 @@ const ShowEventsCard: React.FC<ShowEventsCardProps> = ({ title, imageSrc, titleC
     );
 
     if (link) {
-        return <Link href={link} className="w-full max-w-sm">{content}</Link>;
+        return <Link href={link} className="w-full h-full aspect-square lg:flex-1">{content}</Link>;
     }
 
     return content;
