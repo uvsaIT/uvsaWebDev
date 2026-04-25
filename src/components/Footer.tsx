@@ -105,7 +105,7 @@ const Footer = () => {
 
       {/* Copyright */}
       <div className="absolute bottom-4 text-[#FFF9F3] text-xs font-normal font-['Bona_Nova_SC'] text-center">
-        © 2025 UVSA SoCal
+        © 2026 UVSA SoCal
       </div>
     </footer>
   );

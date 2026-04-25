@@ -91,7 +91,7 @@ function CabinetStaffTeams() {
         </div>
         <div className="grid grid-cols-2 place-items-center gap-4 md:gap-x-[22px] max-w-2xl mx-auto">
           <TeamCard
-            href="/project-lead" // Change link for project lead page
+            href="/events/project-lead" // Change link for project lead page
             imgSrc="/images/about/general-staff/Project LEAD.jpg"
             title={<>Project LEAD</>}
           />

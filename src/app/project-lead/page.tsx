@@ -1,5 +1,8 @@
 import Link from "next/link";
 
+// WE MAY BE ABLE TO SAFELY DELETE THIS PAGE AS I DON'T THINK IT'S IN USE
+// THERE IS ANOTHER CAMP PAGE UNDER /EVENTS/PROJECT-LEAD
+
 // Temporary placeholder route for Project LEAD.
 // This page is intentionally not linked in the UVSA top navigation tabs yet.
 // Replace with the fully designed/developed Camp page before broad deployment.

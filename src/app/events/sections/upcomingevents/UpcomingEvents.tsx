@@ -4,31 +4,31 @@ import { Events } from '@/types/events';
 
 const upcomingEvents: Events[] = [
     {
+        day: "12",
+        month: "APR",
+        year: "2026",
+        title: "UCR VCN: \"Những Lời Không Nói – The Unspoken Words\"",
+        organizer: "UCR VSA Vietnamese Culture Night",
+        description: "THE COUNTDOWN STARTS NOW!! 🌸✨ VCN 37 is officially on the way so be ready to SAVE THE DATE!!",
+        link: "https://www.instagram.com/p/DVZC-Y7FIlg/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA=="
+    },
+    {
         day: "18",
-        month: "OCT",
-        year: "2025",
-        title: "SoCal Social",
-        organizer: "UVSA Fall Event",
-        description: "WHO'S READY TO RACE TO THE FINISH LINE? U-V-S-A! Get ready to rev your engines with UVSA at SoCal Socail: Mario Kart Edition!",
-        link: "https://www.instagram.com/p/DPpMuUAASoj/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+        month: "APR",
+        year: "2026",
+        title: "UCSD VCN: “Tình Yêu Thầm Lặng”",
+        organizer: "UCSD VSA Vietnamese Culture Night",
+        description: "UCSD VSA proudly presents our 29th Annual Vietnamese Culture Night (VCN)—a night of storytelling, culture, and unforgettable performances.",
+        link: "https://www.instagram.com/p/DUtroJVEuh9/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
     },
     {
-        day: "25",
-        month: "OCT",
-        year: "2025",
-        title: "Survey Says",
-        organizer: "Chapman VSA External",
-        description: "Survey Says is a game show where schools will compete to guess the most popular answers from a survey.",
-        link: "https://www.instagram.com/p/DPpMuUAASoj/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
-    },
-    {
-        day: "01",
-        month: "NOV",
-        year: "2025",
-        title: "Back to the Jamprov",
-        organizer: "SDSU VSA External",
-        description: "Where schools from across SoCal compete in improv with a dash of music and a sprinkle of Vietnamese-American Culture.",
-        link: "https://www.instagram.com/p/DPpMuUAASoj/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+        day: "19",
+        month: "APR",
+        year: "2026",
+        title: "Chapman VCN: “Đừng Quên Bà Nhé – I’ll Never Forget You”",
+        organizer: "Chapman VSA Vietnamese Culture Night",
+        description: "Chapman VSA Presents: “Đừng Quên Bà Nhé” | “I’ll Never Forget You” for our first ever Vietnamese Culture Night.",
+        link: "https://www.instagram.com/p/DVcmw7EkRuL/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
     }
 ]
 

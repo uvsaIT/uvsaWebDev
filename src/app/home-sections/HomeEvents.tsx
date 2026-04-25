@@ -95,23 +95,23 @@ const HomeEvents = () => {
             <div className="max-w-[1300px] mx-auto flex flex-col lg:flex-row gap-8 lg:gap-16 items-start">
                 <Card 
                     title="NEXT EVENT"
-                    date="18-OCT-2025"
-                    eventLink="/events"
+                    date="12-APR-2026"
+                    eventLink="https://www.instagram.com/p/DVZC-Y7FIlg/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
                     eventLinkDesc="Learn More"
-                    header="SoCal Social"
-                    subHeader="UVSA Fall Event"
-                    description="WHO'S READY TO RACE TO THE FINISH LINE? U-V-S-A! Get ready to rev your engines with UVSA at SoCal Social: Mario Kart Edition!"
+                    header='UCR VCN: "Những Lời Không Nói – The Unspoken Words"'
+                    subHeader="UCR VSA Vietnamese Culture Night"
+                    description="THE COUNTDOWN STARTS NOW!! 🌸✨ VCN 37 is officially on the way so be ready to SAVE THE DATE!!"
                     isUpcoming={true}
                 />
                 
                 <Card 
                     title="PAST EVENT"
-                    date="18-OCT-2025"
+                    date="21-MAR-2026"
                     eventLink="/events"
                     eventLinkDesc="See All Events"
-                    header="SoCal Social"
-                    subHeader="UVSA Fall Event"
-                    description="WHO'S READY TO RACE TO THE FINISH LINE? U-V-S-A! Get ready to rev your engines with UVSA at SoCal Social: Mario Kart Edition!"
+                    header="Gettin Hot"
+                    subHeader="CSUSM VSA External"
+                    description="Get ready to style up your feed with a wonderland at CSUSM’s tripped out “Gettin Hot” 🔥, our hot sauce eating competition external!"
                     isUpcoming={false}
                 />
             </div>

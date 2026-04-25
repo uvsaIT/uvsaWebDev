@@ -11,14 +11,14 @@ function ShowEvents() {
                     {/* Card 1 - Project LEAD */}
                     <ShowEventsCard
                         title="Project LEAD"
-                        imageSrc="/images/show-events-pics/projectlead.png"
+                        imageSrc="/images/home/Project_LEAD_Camp.jpg"
                         link="/events/project-lead"
                     />
 
                     {/* Card 2 - Tết Festival */}
                     <ShowEventsCard
                         title="Tết Festival"
-                        imageSrc="/images/show-events-pics/Tet Festival.jpg"
+                        imageSrc="/images/home/TetFest_LVN.jpg"
                         titleClassName="text-center text-white text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] relative z-10"
                         link="https://tetfestival.org/"
                     />
@@ -26,8 +26,7 @@ function ShowEvents() {
                     {/* Card 3 - School Events */}
                     <ShowEventsCard
                         title="School Events"
-                        imageSrc="/images/show-events-pics/USC 1.jpg"
-                        link="/"
+                        imageSrc="/images/home/School Event - USC.jpg"
                     />
                 </div>
 
