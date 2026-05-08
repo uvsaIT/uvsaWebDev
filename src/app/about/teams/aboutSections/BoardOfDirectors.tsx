@@ -94,10 +94,6 @@ function BoardOfDirectors() {
           </p>
         </div>
 
-        {/* Subheader */}
-        <h3 className="text-center font-['Bona_Nova_SC'] text-xl sm:text-2xl md:text-3xl font-bold text-[#364E63] pt-6">
-          2025–2027 Directors
-        </h3>
       </div>
 
       {/* Cards */}
