@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import PastEventsCard from "./PastEventsCard";
 import { PastEvents } from '@/types/pastevents';
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import Image from "next/image";
 
 const pastEventsData: PastEvents[] = [
      {
@@ -87,10 +88,33 @@ function ShowPastEvents() {
     const isNextDisabled = currentIndex >= pastEventsData.length - itemsPerPage;
 
     return (
-        <div className="w-full max-w-[1284px] mx-auto mt-12 md:mt-24 lg:mt-48 mb-12 md:mb-24 lg:mb-48 px-4">
-            {/* Title */}
-            <div className="text-center text-[#587432] text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC'] mb-8 md:mb-12">
-                PAST EVENTS
+        <section className="relative w-full mt-12 md:mt-24 lg:mt-48 mb-12 md:mb-24 lg:mb-48 py-12 md:py-20 overflow-hidden bg-gradient-to-b from-transparent via-[#FCE9D6]/80 to-transparent">
+            {/* Decorative cloud swirls - desktop only */}
+            <Image
+                src="/images/ui/left-clouds.png"
+                alt=""
+                width={318}
+                height={368}
+                className="hidden lg:block absolute left-0 top-6 w-48 xl:w-64 h-auto opacity-70 pointer-events-none z-0"
+            />
+            <Image
+                src="/images/ui/right-clouds.png"
+                alt=""
+                width={297}
+                height={255}
+                className="hidden lg:block absolute right-0 bottom-6 w-48 xl:w-64 h-auto opacity-70 pointer-events-none z-0"
+            />
+
+        <div className="relative z-10 w-full max-w-[1284px] mx-auto px-4">
+            {/* Title with lotus dividers */}
+            <div className="flex items-center justify-center gap-3 md:gap-5 mb-8 md:mb-12">
+                <span className="hidden sm:block h-px w-12 md:w-24 bg-[#D75B82]/50" />
+                <Image src="/images/ui/flower.png" alt="" width={40} height={40} className="w-7 md:w-10 h-auto" />
+                <h2 className="text-center text-[#587432] text-2xl sm:text-3xl md:text-4xl font-bold font-['Bona_Nova_SC']">
+                    PAST EVENTS
+                </h2>
+                <Image src="/images/ui/flower.png" alt="" width={40} height={40} className="w-7 md:w-10 h-auto" />
+                <span className="hidden sm:block h-px w-12 md:w-24 bg-[#D75B82]/50" />
             </div>
 
             {/* Carousel Container */}
@@ -139,6 +163,7 @@ function ShowPastEvents() {
                 </a>
             </div>
         </div>
+        </section>
     );
 }
 
