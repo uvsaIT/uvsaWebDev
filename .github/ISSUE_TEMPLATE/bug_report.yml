@@ -1,0 +1,60 @@
+name: 🐛 Bug Report
+description: Something on the website is broken or looks wrong
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please fill out the details below so we can fix it quickly.
+
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Which page is the bug on?
+      placeholder: e.g. Home page, /events, /about/teams
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What's wrong?
+      description: A clear description of the bug.
+      placeholder: e.g. The Next Event and Past Event cards are different heights.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen instead?
+      placeholder: e.g. Both cards should be the same height and line up.
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop screenshots here if you can.
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      description: Where does the bug happen?
+      options:
+        - Desktop
+        - Mobile
+        - Both
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: Suggested fix, related files, or anything else helpful.
