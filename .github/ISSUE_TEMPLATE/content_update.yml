@@ -1,0 +1,56 @@
+name: 📝 Content Update
+description: Add or change events, board members, photos, or text on the site
+title: "[Content]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for updates that don't need new features, like adding an event or swapping a photo.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of update?
+      options:
+        - Add / update an upcoming event
+        - Add a past event
+        - Board / staff member change
+        - Photo update
+        - Text change
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: e.g. /events, /about/teams
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs to change?
+      description: Include all the info needed (names, dates, titles, descriptions, links).
+      placeholder: |
+        Event: UCR VCN
+        Date: April 12, 2026
+        Organizer: UCR VSA
+        Link: https://instagram.com/...
+    validations:
+      required: true
+
+  - type: textarea
+    id: files
+    attributes:
+      label: Photos / Files
+      description: Drag in any photos. Image filenames are case-sensitive on the live site, so use lowercase extensions (.jpg, not .JPG).
+
+  - type: input
+    id: deadline
+    attributes:
+      label: Needed by
+      description: When does this need to be live? (optional)
+      placeholder: e.g. Before April 1
