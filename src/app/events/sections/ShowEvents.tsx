@@ -4,16 +4,29 @@ import Image from "next/image";
 
 function ShowEvents() {
     return (
-        <div className="w-full max-w-[1341px] mx-auto mt-12 md:mt-24 px-4 relative">
+        <div className="w-full max-w-[1341px] mx-auto mt-12 md:mt-24 px-4">
             {/* Cards Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 lg:gap-12 relative z-10">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 lg:gap-12">
                {/* Card 1 - Project LEAD */}
                 <div className="flex justify-center">
-                    <ShowEventsCard
-                        title="Project LEAD"
-                        imageSrc="/images/home/Project_LEAD_Camp.jpg"
-                        link="/events/project-lead"
-                    />
+                    {/* Wrapper sized to the card so the corner stays anchored to its edge */}
+                    <div className="relative w-full max-w-sm">
+                        {/* Decorative corner - top left (desktop only) */}
+                        <Image
+                            className="hidden lg:block absolute -left-14 -top-16 w-40 h-auto z-0 pointer-events-none"
+                            src="/images/ui/corner-tl.png"
+                            alt=""
+                            width={194}
+                            height={210}
+                        />
+                        <div className="relative z-10">
+                            <ShowEventsCard
+                                title="Project LEAD"
+                                imageSrc="/images/home/Project_LEAD_Camp.jpg"
+                                link="/events/project-lead"
+                            />
+                        </div>
+                    </div>
                 </div>
 
                 {/* Card 2 - Tết Festival */}
@@ -28,33 +41,23 @@ function ShowEvents() {
 
                 {/* Card 3 - School Events */}
                 <div className="flex justify-center">
-                    <ShowEventsCard
-                        title="School Events"
-                        imageSrc="/images/home/School Event - USC.jpg"
-                    />
+                    <div className="relative w-full max-w-sm">
+                        {/* Decorative corner - bottom right (desktop only) */}
+                        <Image
+                            className="hidden lg:block absolute -right-14 -bottom-16 w-40 h-auto z-0 pointer-events-none"
+                            src="/images/ui/corner-br.png"
+                            alt=""
+                            width={194}
+                            height={210}
+                        />
+                        <div className="relative z-10">
+                            <ShowEventsCard
+                                title="School Events"
+                                imageSrc="/images/home/School Event - USC.jpg"
+                            />
+                        </div>
+                    </div>
                 </div>
-            </div>
-
-            {/* Decorative images - hidden on mobile, shown on larger screens */}
-            <div className="hidden lg:block">
-
-                {/* Decorative image - top left */}
-                <Image
-                    className="absolute w-52 h-52 left-0 top-0"
-                    src="/images/ui/corner-tl.png"
-                    alt=""
-                    width={208}
-                    height={208}
-                />
-
-                {/* Decorative image - bottom right */}
-                    <Image
-                    className="absolute w-52 h-52 right-0 bottom-0"
-                    src="/images/ui/corner-br.png"
-                    alt=""
-                    width={208}
-                    height={208}
-                />
             </div>
         </div>
     );

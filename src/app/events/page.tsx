@@ -8,7 +8,7 @@ import ShowPastEvents from "@/app/events/sections/pastevents/ShowPastEvents";
 const Events = () => {
 	return (
 		<>
-			<div className='flex flex-col bg-[#FFF9F3] w-full'>
+			<div className='flex flex-col bg-[#FFF9F3] w-full overflow-x-clip'>
 				<EventsDescription/>
 				<ShowEvents/>
 				<OurEvents/>
